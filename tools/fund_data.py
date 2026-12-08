@@ -62,7 +62,7 @@ F('phillips2009', 'ag', 'Centro de Investigación en Salud del Departamento de D
 F('sakaguchi1996', 'ag', 'Instituto Nacional de Salud (Tokio, Japón).')
 F('hviid2003', 'ag', 'Statens Serum Institut (Dinamarca).')
 F('hviid2019', 'ag', 'Statens Serum Institut (Dinamarca) y otros.')
-F('andersson2025', 'ag', 'Statens Serum Institut y hospitales universitarios (Dinamarca).', None, 'Los formularios de conflictos están publicados con el artículo (no los hemos abierto: pendiente).')
+F('andersson2025', 'ag', 'Statens Serum Institut y hospitales universitarios (Dinamarca).', 'Ninguna: el resumen dice «Primary funding source: None».', 'Los formularios de conflictos están publicados con el artículo (no los hemos abierto: pendiente).')
 
 # --- Universidad, hospital o fundación ---
 F('matsumura2023', 'ind', 'Universidad Kindai (Japón).', 'Sociedad Japonesa para la Promoción de la Ciencia y NIH (EE. UU.).')
@@ -138,6 +138,8 @@ F('tortugasrefs', 'crit', 'Documento de referencias de «Tortugas hasta el final
 F('desv', 'crit', 'Suzanne Humphries (médica) y Roman Bystrianyk (2015).', 'No consta.', 'No consta.')
 F('defender2026', 'crit', 'Brenda Baletti en The Defender, la web de noticias de Children\'s Health Defense, organización en la que trabaja Brian Hooker, coautor del estudio.', 'Children\'s Health Defense, que edita la web (la copia pide donaciones para ella).', 'Hooker, coautor del estudio que se comenta, es director científico de la organización.')
 
+F('jablonowski2026', 'crit', 'Karl Jablonowski y Brian Hooker, ambos de Children\'s Health Defense (Washington, EE. UU.).', 'Sin financiación, según el artículo; Children\'s Health Defense es una organización sin ánimo de lucro.', 'Declaran no tener conflictos de interés.')
+
 # --- Documentos oficiales ---
 F('fda', 'of', 'FDA, agencia del medicamento de EE. UU.', 'Gobierno de EE. UU.', 'No aplica.')
 F('min_tio', 'of', 'Ministerio de Sanidad de España.', 'Gobierno de España.', 'No aplica.')
@@ -160,6 +162,7 @@ F('sciencefeedback2025', 'otro', 'Science Feedback, verificador de datos.', 'Pen
 F('sciencefeedback2025b', 'otro', 'Science Feedback, verificador de datos.', 'Pendiente: sus páginas de financiación devolvieron error 404.', 'Pendiente.')
 F('michiganpublic2025', 'otro', 'Michigan Public, radio pública asociada a NPR.', 'No consta en el artículo.', 'No consta.')
 F('jim2026', 'otro', 'Journal of Independent Medicine, revista de la Independent Medical Alliance (antes FLCCC Alliance).', 'Dice que funcionará sin dinero de farmacéuticas ni de agencias gubernamentales y pide donaciones.', 'No consta.')
+F('andersson2025c', 'otro', 'Annals of Internal Medicine, la revista que publicó el estudio.', 'No aplica.', 'No aplica.')
 F('ima2026', 'otro', 'Independent Medical Alliance, editora de la revista.', 'No consta en la página.', 'No consta.')
 
 FUND_INTRO = [
@@ -172,5 +175,5 @@ FUND_PEND = [
  'Financiación de Science Feedback: sus páginas de financiación y transparencia devolvieron error 404.',
  'Financiación de los grandes ensayos de las vacunas del rotavirus (Ruiz-Palacios 2006 y Vesikari 2006) y de otros 33 artículos: no consta en PubMed; habría que leer cada artículo completo. El registro de ensayos clinicaltrials.gov no es accesible desde nuestro entorno.',
  'Estudio de Medicaid de Florida (Mitteldorf y Hooker 2026): su financiación y conflictos están en el texto completo, que exige registrarse.',
- 'Andersson 2025: los formularios de conflictos de interés publicados con el artículo no se han abierto.',
+ 'Andersson 2025: los formularios de conflictos de interés publicados con el artículo no se han abierto (la web de la revista pide una verificación anti-bots).',
 ]

@@ -231,6 +231,35 @@ DEB.append({
  'pend': ['Texto completo del estudio: la revista exige registrarse y no hemos creado una cuenta. Si nos lo pasas en PDF, lo leemos y completamos este apartado.', 'Financiación y conflictos de interés declarados en el estudio de 2026 (están en el texto completo).', 'Críticas publicadas a este estudio concreto: no hemos encontrado ninguna a 8 de diciembre de 2026. Un buscador atribuye una crítica a un «profesor Morris», pero no hemos encontrado dónde se publicó.', 'Texto completo de la revisión «Determinants of Autism Spectrum Disorder», incluida su tabla 4 con los 12 estudios de vacunados frente a no vacunados.'],
 })
 
+ref('andersson2025c', 'Annals of Internal Medicine, 2025. Correction: Aluminum-Adsorbed Vaccines and Chronic Diseases in Childhood. Ann Intern Med 2025;178(10):1527. No se ha podido leer su contenido.', PM % '40674587', 'Corrección publicada por la revista')
+ref('jablonowski2026', 'Jablonowski K, Hooker B, 2026. Neurodevelopmental Disorder Associated with Aluminum-Adsorbed Vaccines: Reanalysis of Data from a Danish Nationwide Cohort Study. Integr Med (Encinitas) 25(4):10-14. Texto completo en PMC.', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13567156/', 'Reanálisis de cifras publicadas')
+
+DEB.append({
+ 'id': 'aluminiodk',
+ 'h': 'El gran estudio danés del aluminio (2025) y el reanálisis que lo discute',
+ 'q': '¿Descarta el estudio de 1,2 millones de niños que el aluminio de las vacunas aumente el autismo, o sus propios datos dicen otra cosa?',
+ 'libroLab': 'Lo que dice el reanálisis crítico',
+ 'libro': [
+  DT('Karl Jablonowski y Brian Hooker, ambos de Children\'s Health Defense, publicaron en agosto de 2026 un reanálisis del estudio danés hecho con las cifras que el propio estudio publicó, no con los datos de cada niño. Sostienen que su conclusión, que no hay pruebas de daño, no coincide con sus análisis, y piden que se retire. Declaran no tener financiación ni conflictos de interés.', ['jablonowski2026']),
+  DT('El suplemento: según el reanálisis, el material suplementario publicado con el artículo el 15 de julio de 2025 recogía solo 2.239 de los 5.200 diagnósticos del neurodesarrollo (el 43 %); el 17 de julio la revista publicó una corrección con un suplemento nuevo. Dicen que los autores no han explicado esa diferencia.', ['jablonowski2026', 'andersson2025c']),
+  DT('Resultados que señalan: en los niños nacidos entre 2007 y 2018, el síndrome de Asperger aumentó por cada miligramo de aluminio (HR 1,67; intervalo 1,01 a 2,77). Dicen que el Asperger sale con valores por encima de 1 en las 11 figuras del estudio que lo analizan. Y en otra figura, los niños que recibieron más de 3 y hasta 4,5 mg tuvieron 9,7 diagnósticos del neurodesarrollo más por cada 10.000 que los que recibieron más de 1,5 y hasta 3 mg (intervalo 5,4 a 14,1).', ['jablonowski2026']),
+  DT('Según el reanálisis, la revista publicó el 29 de julio de 2025 comentarios externos que decían que «la conclusión contradice el análisis», y cartas de otros investigadores, entre ellos el propio Jablonowski.', ['jablonowski2026']),
+ ],
+ 'compLab': 'Lo que dice el estudio y lo que hemos comprobado',
+ 'comp': [
+  DT('El estudio (Andersson y otros, Statens Serum Institut): 1.224.176 niños nacidos en Dinamarca entre 1997 y 2018, con datos de los registros nacionales. Calcula el aluminio recibido con las vacunas hasta los 2 años, aprovechando que la cantidad cambió con los años, y sigue 50 enfermedades crónicas. Por cada miligramo más: enfermedades autoinmunes 0,98 (0,94 a 1,02), atópicas o alérgicas 0,99 (0,98 a 1,01) y del neurodesarrollo 0,93 (0,90 a 0,97). Ninguna de las 50 aumentó. Reconoce que no revisó historias clínicas y que no puede descartar aumentos pequeños, sobre todo en enfermedades raras. Financiación: ninguna, según el resumen.', ['andersson2025']),
+  DT('Resultados por diagnóstico del análisis principal, tal como los reproduce el reanálisis: trastorno autista 0,94 (0,89 a 0,99), espectro autista 0,93 (0,89 a 0,97), TDAH 0,90 (0,84 a 0,96) y Asperger 1,13 (0,89 a 1,44). El Asperger es el único por encima de 1, pero en el análisis principal su intervalo incluye el 1, es decir, no es una diferencia clara.', ['jablonowski2026']),
+  DT('La corrección existe: PubMed registra una corrección del artículo publicada por la revista (octubre de 2025). No hemos podido leer qué corrige.', ['andersson2025c']),
+  DT('La respuesta de los autores (11 de agosto de 2025), según la cita el reanálisis: la comparación entre dosis no era válida porque ningún niño nacido entre 1997 y 2001 recibió la dosis alta (268.522 recibieron la moderada), así que también comparaba niños de años distintos. Repetida solo con los nacidos desde 2002, la diferencia fue de 2,3 por 10.000 (intervalo −2,6 a 7,2), que no es clara. Jablonowski y Hooker lo atribuyen a que quedan menos niños en el análisis.', ['jablonowski2026']),
+  DT('Lo que el reanálisis encuentra con su propio cálculo: al comparar los 15.237 niños sin nada de aluminio con el resto, sin ajustar por otros factores, no hay diferencia en los trastornos del neurodesarrollo con el suplemento corregido (OR 0,93; p = 0,55). El reanálisis no tiene apartado de limitaciones.', ['jablonowski2026']),
+ ],
+ 'otros': [
+  DT('Otro estudio grande, en EE. UU. (326.991 niños), sí encontró algo más de asma persistente por cada miligramo de aluminio; sus autores dicen que el efecto es pequeño y puede deberse a otros factores.', ['daley2023']),
+ ],
+ 'balance': 'Es el estudio más grande sobre el aluminio de las vacunas y en su análisis principal no encuentra más enfermedades crónicas, tampoco autismo. El reanálisis señala dos cosas que merecen atención: un suplemento inicial incompleto, corregido a los dos días, y algunos resultados parciales que van en sentido contrario. Los autores explicaron la comparación entre dosis por un problema de diseño, y al corregirlo la diferencia deja de ser clara; el resultado del Asperger aparece en un subgrupo, con un intervalo que roza el 1, y no en el análisis principal. El reanálisis no usa los datos de cada niño ni ajusta por otros factores, y lo firman dos trabajadores de una organización que cuestiona las vacunas; el estudio lo firman investigadores de un instituto público danés y dice no haber tenido financiación. No hemos podido leer el texto completo, la corrección ni la respuesta de los autores.',
+ 'pend': ['Texto completo del estudio y sus dos suplementos (el original y el corregido): la web de la revista pide una verificación anti-bots que no hemos saltado. Si nos los pasas en PDF, los revisamos.', 'Contenido de la corrección publicada en octubre de 2025.', 'Comentarios externos del 29 de julio de 2025, cartas (Stabell Benn y otros, Jablonowski, Kuhbandner) y respuesta de los autores del 11 de agosto de 2025: solo los conocemos por cómo los cita el reanálisis.', 'Formularios de conflictos de interés de los autores del estudio.'],
+})
+
 DEB.append({
  'id': 'simultaneas',
  'h': 'Varias vacunas el mismo día',
@@ -345,8 +374,8 @@ DEB.append({
  'pend': [],
 })
 
-LIBROS_NOTA = ('Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025 y un estudio de 2026 con datos de Medicaid de Florida (Mitteldorf y Hooker). '
- 'Son fuentes con una posición propia, no fuentes oficiales. Salvo el estudio de Florida, publicado en una revista que dice someter los artículos a revisión por otros científicos, no han pasado esa revisión. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. '
+LIBROS_NOTA = ('Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025 un estudio de 2026 con datos de Medicaid de Florida (Mitteldorf y Hooker) y un reanálisis de 2026 del gran estudio danés sobre el aluminio. '
+ 'Son fuentes con una posición propia, no fuentes oficiales. Salvo el estudio de Florida y el reanálisis danés, publicados en revistas que dicen someter los artículos a revisión por otros científicos, no han pasado esa revisión. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. '
  'Lo que no se ha podido abrir figura como pendiente.')
 
 NO_INCLUIDO = ('No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. '
