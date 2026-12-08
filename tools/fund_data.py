@@ -62,7 +62,7 @@ F('phillips2009', 'ag', 'Centro de Investigación en Salud del Departamento de D
 F('sakaguchi1996', 'ag', 'Instituto Nacional de Salud (Tokio, Japón).')
 F('hviid2003', 'ag', 'Statens Serum Institut (Dinamarca).')
 F('hviid2019', 'ag', 'Statens Serum Institut (Dinamarca) y otros.')
-F('andersson2025', 'ag', 'Statens Serum Institut y hospitales universitarios (Dinamarca).', 'Ninguna: el resumen dice «Primary funding source: None».', 'Los formularios de conflictos están publicados con el artículo (no los hemos abierto: pendiente).')
+F('andersson2025', 'ag', 'Statens Serum Institut y Universidad de Copenhague (Dinamarca).', 'Ninguna: «Primary Funding Source: None». La revista dice que no recibió dinero de la industria por publicarlo.', 'Hviid: becas de la Fundación Lundbeck, la Fundación Novo Nordisk, el Consejo Danés de Investigación Médica y Sundhedsdonationer; miembro del consejo científico asesor de VAC4EU. Hoffmann trabajó antes en el Bandim Health Project (los editores le pidieron declararlo). Los formularios completos de cada autor no los hemos abierto.')
 
 # --- Universidad, hospital o fundación ---
 F('matsumura2023', 'ind', 'Universidad Kindai (Japón).', 'Sociedad Japonesa para la Promoción de la Ciencia y NIH (EE. UU.).')
@@ -162,6 +162,7 @@ F('sciencefeedback2025', 'otro', 'Science Feedback, verificador de datos.', 'Pen
 F('sciencefeedback2025b', 'otro', 'Science Feedback, verificador de datos.', 'Pendiente: sus páginas de financiación devolvieron error 404.', 'Pendiente.')
 F('michiganpublic2025', 'otro', 'Michigan Public, radio pública asociada a NPR.', 'No consta en el artículo.', 'No consta.')
 F('jim2026', 'otro', 'Journal of Independent Medicine, revista de la Independent Medical Alliance (antes FLCCC Alliance).', 'Dice que funcionará sin dinero de farmacéuticas ni de agencias gubernamentales y pide donaciones.', 'No consta.')
+F('annals2025', 'otro', 'Lectores, autores del estudio y editores de Annals of Internal Medicine.', 'No aplica.', 'Cada comentario lleva su propia declaración: por ejemplo, Black es consultor de CEPI, Salmon recibió una beca de Merck y Sarkisian declara becas de los NIH a su universidad. Varios críticos no declaran nada.')
 F('andersson2025c', 'otro', 'Annals of Internal Medicine, la revista que publicó el estudio.', 'No aplica.', 'No aplica.')
 F('ima2026', 'otro', 'Independent Medical Alliance, editora de la revista.', 'No consta en la página.', 'No consta.')
 
@@ -175,5 +176,5 @@ FUND_PEND = [
  'Financiación de Science Feedback: sus páginas de financiación y transparencia devolvieron error 404.',
  'Financiación de los grandes ensayos de las vacunas del rotavirus (Ruiz-Palacios 2006 y Vesikari 2006) y de otros 33 artículos: no consta en PubMed; habría que leer cada artículo completo. El registro de ensayos clinicaltrials.gov no es accesible desde nuestro entorno.',
  'Estudio de Medicaid de Florida (Mitteldorf y Hooker 2026): su financiación y conflictos están en el texto completo, que exige registrarse.',
- 'Andersson 2025: los formularios de conflictos de interés publicados con el artículo no se han abierto (la web de la revista pide una verificación anti-bots).',
+ 'Andersson 2025: los formularios de conflictos de cada autor, que la revista enlaza aparte, no se han abierto.',
 ]
