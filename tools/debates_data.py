@@ -1,0 +1,274 @@
+# Contenido de la pestaña «Debates»: lo que plantean dos libros críticos con las
+# vacunas, comprobado contra sus fuentes primarias y contrastado con otras.
+# Se ejecuta desde riesgos.py (usa ref(), R y PM). Fuentes leídas el 8/12/2026.
+
+AHRQ_LAZ = 'https://digital.ahrq.gov/sites/default/files/docs/publication/r18hs017045-lazarus-final-report-2011.pdf'
+IOM13 = 'https://nap.nationalacademies.org/catalog/13563/the-childhood-immunization-schedule-and-safety-stakeholder-concerns-scientific-evidence'
+IOM11 = 'https://nap.nationalacademies.org/catalog/13164/adverse-effects-of-vaccines-evidence-and-causality'
+CIMA = 'https://cima.aemps.es/cima/publico/home.html'
+
+# --- libros (fuentes secundarias, con posición propia) ---
+ref('tortugas', 'Autores anónimos, 2022. Tortugas hasta el final: ciencia y mitos sobre las vacunas. Versión en español traducida automáticamente del inglés (el PDF lo indica en la primera página). Incluye un documento aparte con las referencias y citas textuales de cada fuente.', '', 'Libro crítico con las vacunas')
+ref('desv', 'Humphries S, Bystrianyk R. Desvaneciendo ilusiones: las enfermedades, las vacunas y la historia olvidada. Ediciones Octaedro, 1.ª edición en español, 2015. ISBN 978-84-9921-688-0.', '', 'Libro crítico con las vacunas')
+ref('tortugasrefs', 'Documento de referencias de «Tortugas hasta el final» (Turtles Book – Spanish References). Reproduce citas textuales de las fuentes que usa el libro.', '', 'Documento de referencias del libro')
+
+# --- ensayos clínicos y placebo ---
+ref('werzberger1992', 'Werzberger A y otros, 1992. A controlled trial of a formalin-inactivated hepatitis A vaccine in healthy children. N Engl J Med.', PM % '1320740', 'Ensayo clínico aleatorizado')
+ref('ruizpalacios2006', 'Ruiz-Palacios GM y otros, 2006. Safety and efficacy of an attenuated vaccine against severe rotavirus gastroenteritis. N Engl J Med.', PM % '16394298', 'Ensayo clínico aleatorizado (63.225 bebés)')
+ref('vesikari2006', 'Vesikari T y otros, 2006. Safety and efficacy of a pentavalent human-bovine (WC3) reassortant rotavirus vaccine. N Engl J Med.', PM % '16394299', 'Ensayo clínico aleatorizado (68.038 bebés)')
+ref('block2007', 'Block SL y otros, 2007. Efficacy, immunogenicity, and safety of a pentavalent human-bovine (WC3) reassortant rotavirus vaccine at the end of shelf life. Pediatrics.', PM % '17200266', 'Ensayo clínico aleatorizado (1.312 bebés)')
+ref('rid2014', 'Rid A y otros, 2014. Placebo use in vaccine trials: recommendations of a WHO expert panel. Vaccine.', PM % '24768580', 'Recomendaciones de un panel de expertos de la OMS')
+ref('fichas', 'Fichas técnicas de las vacunas de esta web, secciones 4.8 (reacciones adversas) y 5.1 (propiedades y ensayos clínicos). CIMA, AEMPS.', CIMA, 'Fichas oficiales (AEMPS)')
+
+# --- notificación de efectos adversos ---
+ref('lazarus2011', 'Lazarus R y otros, 2011. Electronic Support for Public Health–Vaccine Adverse Event Reporting System (ESP:VAERS). Informe final de la subvención R18 HS 017045, Agencia de Investigación y Calidad Sanitaria de EE. UU. (AHRQ).', AHRQ_LAZ, 'Informe de un proyecto financiado por el Gobierno de EE. UU.')
+ref('hazell2006', 'Hazell L, Shakir SA, 2006. Under-reporting of adverse drug reactions: a systematic review. Drug Saf.', PM % '16689555', 'Revisión sistemática (37 estudios)')
+ref('varricchio2004', 'Varricchio F y otros, 2004. Understanding vaccine safety information from the Vaccine Adverse Event Reporting System. Pediatr Infect Dis J.', PM % '15071280', 'Artículo de los responsables del sistema (FDA y CDC)')
+
+# --- informes del Instituto de Medicina de EE. UU. (IOM) ---
+ref('iom2011', 'Institute of Medicine (EE. UU.), 2011. Adverse Effects of Vaccines: Evidence and Causality. National Academies Press. El informe no se pudo abrir (la web de las National Academies bloquea el acceso automático): se usan las citas textuales que reproduce el documento de referencias de «Tortugas hasta el final».', IOM11, 'Informe de expertos (citado a través del libro)')
+ref('iom2013', 'Institute of Medicine (EE. UU.), 2013. The Childhood Immunization Schedule and Safety: Stakeholder Concerns, Scientific Evidence, and Future Studies. National Academies Press. El informe no se pudo abrir (la web de las National Academies bloquea el acceso automático): se usan las citas textuales que reproduce el documento de referencias de «Tortugas hasta el final».', IOM13, 'Informe de expertos (citado a través del libro)')
+ref('gidengil2021', 'Gidengil C y otros, 2021. Safety of vaccines used for routine immunization in the United States: an updated systematic review and meta-analysis. Vaccine.', PM % '34049735', 'Revisión sistemática con metaanálisis (338 estudios)')
+ref('glanz2013', 'Glanz JM y otros, 2013. A population-based cohort study of undervaccination in 8 managed care organizations across the United States. JAMA Pediatr.', PM % '23338829', 'Estudio de cohortes (323.247 niños, EE. UU.)')
+ref('destefano2013', 'DeStefano F y otros, 2013. Increasing exposure to antibody-stimulating proteins and polysaccharides in vaccines is not associated with risk of autism. J Pediatr.', PM % '23545349', 'Estudio de casos y controles (1.008 niños)')
+
+# --- vacunas el mismo día ---
+ref('shneyer2009', 'Shneyer E y otros, 2009. Reduced rate of side effects associated with separate administration of MMR and DTaP-Hib-IPV vaccinations. Isr Med Assoc J.', PM % '20166340', 'Estudio de seguimiento (191 madres, Israel)')
+
+# --- estudios epidemiológicos criticados ---
+ref('madsen2002', 'Madsen KM y otros, 2002. A population-based study of measles, mumps, and rubella vaccination and autism. N Engl J Med.', PM % '12421889', 'Estudio de cohortes nacional (Dinamarca)')
+ref('grimaldi2014', 'Grimaldi-Bensouda L y otros, 2014. Autoimmune disorders and quadrivalent human papillomavirus vaccination of young female subjects. J Intern Med.', PM % '24206418', 'Estudio de casos y controles (Francia)')
+ref('mckeever2004', 'McKeever TM y otros, 2004. Vaccination and allergic disease: a birth cohort study. Am J Public Health.', PM % '15249303', 'Estudio de cohortes (Reino Unido)')
+ref('fombonne2006', 'Fombonne E y otros, 2006. Pervasive developmental disorders in Montreal, Quebec, Canada: prevalence and links with immunizations. Pediatrics.', PM % '16818529', 'Estudio de prevalencia (27.749 niños, Canadá)')
+
+# --- historia ---
+ref('mckinlay1977', 'McKinlay JB, McKinlay SM, 1977. The questionable contribution of medical measures to the decline of mortality in the United States in the twentieth century. Milbank Mem Fund Q Health Soc. Sin resumen en PubMed: se usan las citas que reproduce «Tortugas hasta el final».', PM % '413067', 'Análisis histórico de mortalidad (citado a través del libro)')
+ref('armstrong1999', 'Armstrong GL y otros, 1999. Trends in infectious disease mortality in the United States during the 20th century. JAMA.', PM % '9892452', 'Estudio descriptivo de mortalidad (EE. UU.)')
+ref('mmwr1999', 'CDC, 1999. Achievements in public health, 1900-1999: control of infectious diseases. MMWR.', PM % '10458535', 'Organismo oficial (EE. UU.)')
+ref('roush2007', 'Roush SW, Murphy TV, 2007. Historical comparisons of morbidity and mortality for vaccine-preventable diseases in the United States. JAMA.', PM % '18000199', 'Comparación histórica (EE. UU.)')
+ref('vanpanhuis2013', 'van Panhuis WG y otros, 2013. Contagious diseases in the United States from 1888 to the present. N Engl J Med.', PMC % 'PMC4175560', 'Análisis de datos históricos (EE. UU.)')
+
+# --- contaminación ---
+ref('shah2007', 'Shah KV, 2007. SV40 and human cancer: a review of recent data. Int J Cancer.', PM % '17131333', 'Revisión')
+
+# --- sarampión y anticuerpos maternos ---
+ref('papania1999', 'Papania M y otros, 1999. Increased susceptibility to measles in infants in the United States. Pediatrics.', PM % '10545585', 'Estudio de cohortes retrospectivo (128 bebés)')
+ref('leuridan2010', 'Leuridan E y otros, 2010. Early waning of maternal measles antibodies in era of measles elimination: longitudinal study. BMJ.', PM % '20483946', 'Estudio longitudinal (207 madres y bebés, Bélgica)')
+ref('silfverdal2009', 'Silfverdal SA y otros, 2009. Breast-feeding and a subsequent diagnosis of measles. Acta Paediatr.', PM % '19133867', 'Estudio de cohortes (10.207 personas, Reino Unido)')
+
+# --- tosferina ---
+ref('christie1994', 'Christie CD y otros, 1994. The 1993 epidemic of pertussis in Cincinnati. Resurgence of disease in a highly immunized population of children. N Engl J Med.', PM % '8202096', 'Estudio de un brote (EE. UU.)')
+ref('klein2012', 'Klein NP y otros, 2012. Waning protection after fifth dose of acellular pertussis vaccine in children. N Engl J Med.', PM % '22970945', 'Estudio de casos y controles (EE. UU.)')
+ref('mcgirr2015', 'McGirr A, Fisman DN, 2015. Duration of pertussis immunity after DTaP immunization: a meta-analysis. Pediatrics.', PM % '25560446', 'Metaanálisis (11 estudios)')
+ref('vygen2020', 'Vygen-Bonnet S y otros, 2020. Safety and effectiveness of acellular pertussis vaccination during pregnancy: a systematic review. BMC Infect Dis.', PM % '32054444', 'Revisión sistemática (22 estudios)')
+ref('calendario', 'Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida, 2026 (ver pestaña Calendario).', 'https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf', 'Organismo oficial (España)')
+
+
+def DT(texto, refs):
+    for r in refs:
+        assert r in R, r
+    return {'t': texto, 'r': refs}
+
+DEB = []
+
+DEB.append({
+ 'id': 'placebo',
+ 'h': 'Con qué se comparan las vacunas en los ensayos',
+ 'q': '¿Se prueban las vacunas frente a un placebo inerte, como el suero salino?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 1) sostiene que en los ensayos de las vacunas infantiles el grupo de comparación casi nunca recibe un placebo inerte, sino otra vacuna o un «placebo» con los demás componentes de la vacuna (por ejemplo, el adyuvante). Según el libro, así no se puede conocer la frecuencia real de efectos adversos, porque se compara una vacuna con algo que también puede causarlos.', ['tortugas']),
+  DT('Pone dos ejemplos. En el gran ensayo de Rotarix, el placebo «consistía en todos los componentes de Rotarix, pero sin partículas de rotavirus», según una revisión clínica de la FDA que cita su documento de referencias. En el ensayo de la vacuna de la hepatitis A VAQTA (1992), el placebo llevaba hidróxido de aluminio y tiomersal, según el artículo original tal como lo cita ese documento.', ['tortugas', 'tortugasrefs']),
+ ],
+ 'comp': [
+  DT('Ensayo de Rotarix: 63.225 bebés recibieron la vacuna o placebo. En los 31 días siguientes a cada dosis hubo invaginación intestinal en 6 vacunados y en 7 del grupo placebo. El resumen publicado no describe qué llevaba el placebo. La revisión de la FDA que cita el libro está alojada en Google Drive y no se ha abierto (pendiente).', ['ruizpalacios2006']),
+  DT('Ensayo de RotaTeq: 34.035 bebés vacunados y 34.003 con placebo; invaginación en 12 y 15 respectivamente durante el año siguiente a la primera dosis. Tampoco el resumen describe el placebo. En otro ensayo de RotaTeq, el documento de referencias del libro cita que «el placebo era idéntico a la vacuna salvo que no contenía los virus ni trazas de tripsina»; esa frase no figura en el resumen de PubMed.', ['vesikari2006', 'block2007', 'tortugasrefs']),
+  DT('Ensayo de la hepatitis A (1992): 1.037 niños, doble ciego y controlado con placebo. La composición del placebo (300 µg de aluminio y tiomersal) solo la hemos visto en la cita del documento de referencias del libro; el artículo completo no está en abierto (pendiente). VAQTA no está entre las vacunas del calendario común de esta web.', ['werzberger1992', 'tortugasrefs']),
+ ],
+ 'web': [
+  DT('Hemos revisado las secciones 4.8 y 5.1 de las fichas técnicas de 47 vacunas de esta web en CIMA (las dos de Comirnaty están en la web de la EMA y no se revisaron así; la sección 5.1 de Diftavax vino vacía). La palabra «placebo» aparece en 25 de ellas. Solo 4 dicen que se usó suero salino: Enflonsia, Trumenba y Triaxis (en un estudio de 48 embarazadas) como grupo de comparación, y Prevenar 20 para mantener el ciego frente a una segunda vacuna. Ninguna ficha dice que el placebo llevara adyuvante. En la mayoría no se describe qué contenía.', ['fichas']),
+  DT('Varias vacunas se compararon con otra vacuna en lugar de con placebo. La ficha de Gardasil 9 lo dice expresamente: «No fue aceptable la utilización de placebo», y el ensayo principal la comparó con la vacuna anterior de 4 tipos. Prevenar 20 se comparó con Prevenar 13. Beyfortus se comparó con palivizumab en uno de sus ensayos y con placebo en otros. En las fichas de las hexavalentes (Hexyon, Infanrix hexa, Vaxelis) no se describe ningún ensayo de la propia vacuna con placebo.', ['fichas']),
+  DT('Cuando hay placebo, la ficha da las cifras de los dos grupos. Por ejemplo, RotaTeq: reacción adversa en el 47 % de los vacunados y en el 45,8 % del grupo placebo; efectos graves en el 0,1 % y el 0,2 %. Rotarix en prematuros: efectos graves en el 5,1 % frente al 6,8 %.', ['fichas']),
+ ],
+ 'otros': [
+  DT('Un panel de expertos de la OMS explica que, cuando ya existe una vacuna eficaz, dejar a un grupo sin ella (con placebo) es controvertido por motivos éticos, y solo lo considera aceptable en cuatro situaciones concretas. Es la razón habitual para comparar una vacuna nueva con otra ya autorizada.', ['rid2014']),
+ ],
+ 'balance': 'El libro acierta en que muchas fichas no dicen qué llevaba el placebo y en que varias vacunas se probaron frente a otra vacuna: eso mide la diferencia entre ambas, no el efecto frente a no vacunarse. Hay razones éticas documentadas para hacerlo así. La idea del libro de que el «placebo» sin antígeno causó los efectos vistos en el grupo de comparación es una hipótesis: no hemos encontrado datos que permitan comprobarla en un sentido ni en otro.',
+ 'pend': ['Revisiones clínicas de la FDA sobre Rotarix y RotaTeq citadas por el libro (alojadas en Google Drive; no se han abierto).', 'Texto completo de Werzberger 1992 (NEJM, no está en abierto).'],
+})
+
+DEB.append({
+ 'id': 'notificacion',
+ 'h': 'Efectos adversos que no se notifican',
+ 'q': '¿Cuántos efectos adversos llegan a los sistemas de farmacovigilancia?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 3) sostiene que los sistemas de notificación voluntaria, como el VAERS de EE. UU., recogen solo una pequeña parte de los efectos adversos y que por eso no sirven para saber con qué frecuencia ocurren. Cita un proyecto de Harvard Pilgrim financiado por el Gobierno de EE. UU. que intentó automatizar la notificación.', ['tortugas']),
+ ],
+ 'comp': [
+  DT('El informe final de ese proyecto (Lazarus y otros, 2011) dice que, en 376.452 personas que recibieron 1,4 millones de dosis, el sistema automático identificó 35.570 posibles reacciones (2,6 % de las vacunaciones). Son posibles reacciones detectadas en la historia clínica, no casos confirmados. El informe afirma que «se notifican menos del 1 % de los efectos adversos de las vacunas» y que la evaluación prevista no pudo hacerse porque los contactos necesarios en los CDC ya no estaban disponibles y no respondieron.', ['lazarus2011']),
+ ],
+ 'otros': [
+  DT('Una revisión sistemática de 37 estudios sobre medicamentos en general (no solo vacunas) calculó que, de mediana, no se notifica el 94 % de las reacciones adversas. En atención primaria, en cinco estudios, la infranotificación fue del 95 % para todas las reacciones y del 80 % para las graves.', ['hazell2006']),
+  DT('Los responsables del VAERS (FDA y CDC) reconocen sus límites: calidad variable de los informes, notificación sesgada, infranotificación e imposibilidad de saber si la vacuna causó el problema en cada caso. Su función es detectar señales de alarma y generar hipótesis, no calcular frecuencias.', ['varricchio2004']),
+  DT('El informe del Instituto de Medicina de EE. UU. de 2013 dice, según la cita del libro, que los sistemas de vigilancia «funcionan muy bien para detectar efectos adversos que aparecen a corto plazo».', ['iom2013', 'tortugasrefs']),
+ ],
+ 'balance': 'Las dos partes coinciden en que la notificación voluntaria recoge una fracción pequeña de los efectos adversos y en que no sirve para calcular su frecuencia. Por eso las frecuencias de las fichas técnicas proceden de ensayos clínicos y de estudios activos. El informe de Lazarus da la cifra de «menos del 1 %» como dato de contexto; no es un resultado medido en su propio proyecto.',
+ 'practico': 'En España puedes comunicar tú mismo cualquier efecto adverso, aparezca o no en el prospecto. Según los prospectos, puedes hacerlo con tu médico, farmacéutico o enfermero, o directamente en el Sistema Español de Farmacovigilancia: www.notificaRAM.es.',
+ 'pend': [],
+})
+
+DEB.append({
+ 'id': 'causalidad',
+ 'h': 'Lo que aún no se sabe sobre algunos efectos adversos',
+ 'q': '¿Está estudiado si las vacunas causan cada efecto adverso que se les atribuye?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 2) sostiene que se ha investigado poco cómo podrían producirse los efectos adversos graves y que el gran informe de 2011 del Instituto de Medicina de EE. UU. (IOM) no pudo decidir sobre la mayoría de los que revisó.', ['tortugas']),
+ ],
+ 'comp': [
+  DT('Según las citas del informe que reproduce el documento de referencias del libro: el IOM revisó 158 parejas de vacuna y efecto adverso. Las pruebas apoyaban de forma convincente una relación causal en 14 y la favorecían en 4; favorecían rechazarla en 5. En «la gran mayoría» las pruebas eran insuficientes para aceptarla o rechazarla. El informe añade que la epidemiología no puede detectar riesgos muy pequeños ni grupos de personas especialmente susceptibles.', ['iom2011', 'tortugasrefs']),
+ ],
+ 'otros': [
+  DT('Una revisión sistemática de 2021 (338 estudios), que actualiza otra de la agencia AHRQ de EE. UU., encontró pocas asociaciones entre las vacunas y efectos adversos graves. Con evidencia alta: la triple vírica no aumenta el autismo y sí aumenta las convulsiones por fiebre. Los autores reconocen que los efectos raros son difíciles de estudiar y que, para varias vacunas nuevas, las pruebas eran insuficientes.', ['gidengil2021']),
+ ],
+ 'balance': '«Pruebas insuficientes» no significa que haya riesgo ni que no lo haya: significa que no se sabe. Ambas fuentes coinciden en que los efectos muy raros son difíciles de estudiar.',
+ 'pend': ['Informe del IOM de 2011: no se pudo abrir (bloqueo de la web de las National Academies). Las cifras proceden de las citas del libro.'],
+})
+
+DEB.append({
+ 'id': 'calendario',
+ 'h': 'El calendario completo y los niños no vacunados',
+ 'q': '¿Se ha estudiado la seguridad del calendario entero o se ha comparado a niños vacunados con no vacunados?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 6) sostiene que cada vacuna se estudia por separado y que no hay estudios que comparen la salud de niños totalmente vacunados con la de niños sin ninguna vacuna, ni del efecto acumulado del calendario completo. Pone como ejemplo el aluminio: un ensayo de una vacuna nueva no puede detectar efectos de su acumulación a largo plazo, que según el libro «aún no se conocen bien».', ['tortugas']),
+ ],
+ 'comp': [
+  DT('Según las citas del informe del IOM de 2013 que reproduce el documento de referencias: «los elementos clave del calendario completo […] no se han examinado sistemáticamente», y «ningún estudio ha comparado» a niños sin vacunar con niños con todas las vacunas. El mismo informe dice que no encontró pruebas de que el calendario no sea seguro, que un ensayo con un grupo sin vacunar no sería ético y que los niños no vacunados se benefician de la protección de los vacunados, lo que sesga las comparaciones. Recomendó usar la base de datos de seguridad de vacunas de EE. UU. (VSD), donde hacia un 1 % de los niños de 2 años no estaban vacunados.', ['iom2013', 'tortugasrefs']),
+ ],
+ 'otros': [
+  DT('Un estudio de 323.247 niños de esa base de datos (EE. UU.) encontró que el 48,7 % había ido con retraso en alguna vacuna antes de los 2 años. Los niños con retraso tuvieron menos visitas en consulta (razón de tasas 0,89) y más ingresos en el hospital (1,21) que los vacunados a tiempo. Es un estudio de uso de servicios sanitarios, no de enfermedades concretas.', ['glanz2013']),
+  DT('Un estudio de casos y controles con 1.008 niños sumó todos los antígenos que cada niño había recibido con las vacunas hasta los 2 años y no encontró relación con el autismo.', ['destefano2013']),
+  DT('Sobre el aluminio acumulado: un estudio de 1,2 millones de niños daneses midió el aluminio total recibido con las vacunas hasta los 2 años y no vio más enfermedades crónicas; una revisión de estudios en animales pide más investigación para fijar el nivel seguro. Están en la ficha del aluminio, en la pestaña Ingredientes.', ['andersson2025', 'masson2022']),
+ ],
+ 'balance': 'Es cierto, y el propio IOM lo dice, que no existe un estudio que compare a niños totalmente vacunados con niños sin ninguna vacuna, y que el calendario completo no se ha examinado como un todo. El IOM explica por qué es difícil hacerlo y concluye que no tiene pruebas de que el calendario sea inseguro. Hay estudios parciales (antígenos acumulados, aluminio acumulado, niños con retraso en las vacunas), que no sustituyen esa comparación.',
+ 'pend': ['Informe del IOM de 2013: no se pudo abrir (bloqueo de la web de las National Academies). Las citas proceden del documento de referencias del libro.'],
+})
+
+DEB.append({
+ 'id': 'simultaneas',
+ 'h': 'Varias vacunas el mismo día',
+ 'q': '¿Dan más efectos secundarios varias vacunas juntas que por separado?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 7) sostiene que la combinación de vacunas del calendario no se ha estudiado bien y cita un estudio israelí con menos efectos secundarios al poner las vacunas en días distintos.', ['tortugas']),
+ ],
+ 'comp': [
+  DT('El estudio israelí (Shneyer 2009) entrevistó por teléfono a 191 madres dos semanas después de vacunar a sus hijos de 1 año. Los efectos secundarios fueron menos frecuentes cuando la triple vírica y la pentavalente se pusieron por separado (40 %) que juntas (57 %). En Israel, hacia un tercio de los niños las recibe por separado; los grupos no se asignaron al azar. Los autores proponen reconsiderar la política de poner varias a la vez.', ['shneyer2009']),
+ ],
+ 'web': [
+  DT('Las propias fichas técnicas dan datos parecidos. Infanrix hexa: fiebre de 38 °C o más en el 43,4 % de los bebés si se pone el mismo día que Prevenar, frente al 30,5 % sola; fiebre de más de 39,5 °C en el 18 % junto con la vacuna de sarampión, rubeola, paperas y varicela, frente al 3,3 % sola (y el 19,3 % con esa vacuna sola). Prevenar 13: fiebre en el 50 % junto con Infanrix hexa frente al 33,6 % con Infanrix hexa sola. Triaxis: más reacciones locales, dolor de cabeza, malestar y dolores musculares cuando se pusieron juntas tres vacunas o por parejas que por separado.', ['fichas']),
+  DT('En el calendario español, a los 12 meses se ponen en la misma visita la triple vírica y los refuerzos de meningococo B y C.', ['calendario']),
+ ],
+ 'otros': [],
+ 'balance': 'Hay acuerdo en que poner varias vacunas el mismo día aumenta la fiebre y las reacciones leves: lo dicen las fichas oficiales. Separarlas supone más visitas y más días hasta completar la protección. Si te preocupa, coméntalo con tu pediatra o enfermera.',
+ 'pend': [],
+})
+
+DEB.append({
+ 'id': 'epidemiologia',
+ 'h': 'Críticas a cinco estudios de seguridad',
+ 'q': '¿Están sesgados los grandes estudios que no encuentran riesgos?',
+ 'libro': [
+  DT('«Tortugas hasta el final» (capítulo 5) acusa a cinco estudios de haber sido manipulados: Madsen 2002 (triple vírica y autismo, Dinamarca), por usar datos sin fundamento y ajustes estadísticos que invierten la tendencia; DeStefano 2013 (antígenos y autismo), por cálculos sin base científica y por presentar mal el tema del estudio; Grimaldi 2014 (vacuna del papiloma y enfermedades autoinmunes), por omitir datos esenciales; McKeever 2004 (vacunas y alergias), por descartar un hallazgo incómodo con un pretexto, y Fombonne 2006 (autismo en Montreal), por usar datos irrelevantes y un método inadecuado. Atribuye estos problemas a la financiación de la investigación.', ['tortugas']),
+ ],
+ 'comp': [
+  DT('Madsen 2002: 537.303 niños, el 82 % vacunados con la triple vírica; riesgo relativo de autismo de 0,92 (intervalo 0,68 a 1,24) tras ajustar por otros factores.', ['madsen2002']),
+  DT('DeStefano 2013: 256 niños con autismo y 752 controles; ninguna relación entre la cantidad de antígenos recibida y el autismo.', ['destefano2013']),
+  DT('Grimaldi 2014: 211 casos y 875 controles; no vio más enfermedades autoinmunes tras la vacuna del papiloma (OR 0,9). Los propios autores dicen que no tenían potencia estadística para sacar conclusiones de cada enfermedad por separado.', ['grimaldi2014']),
+  DT('McKeever 2004: sí encontró una asociación entre vacunas y asma o eccema, pero solo en los niños con menos visitas al médico, y la atribuye a ese factor (los niños que apenas van al médico tienen menos diagnósticos y menos vacunas). Es el hallazgo que el libro dice que se descartó con un pretexto.', ['mckeever2004']),
+  DT('Fombonne 2006: 27.749 niños de Montreal. Los trastornos del espectro autista aumentaron en las cohortes nacidas sin tiomersal y cuando bajó la cobertura de la triple vírica; no encontró relación con ninguno de los dos. Los autores reconocen que los datos son ecológicos (por grupos de nacimiento, no por niño) y atribuyen el aumento a cambios en el diagnóstico.', ['fombonne2006']),
+ ],
+ 'otros': [
+  DT('Ninguno de estos cinco estudios se usa en las fichas de ingredientes de esta web. Sobre el autismo, la revisión sistemática de 2021 (338 estudios) califica de alta la evidencia de que la triple vírica no lo aumenta.', ['gidengil2021']),
+ ],
+ 'balance': 'Hemos leído el resumen de cada estudio, no su análisis completo, así que no podemos juzgar si las críticas detalladas del libro son correctas. Sí hemos comprobado que el hallazgo de McKeever que menciona el libro existe y que los autores lo explican por el número de visitas al médico, y que Grimaldi reconoce falta de potencia para cada enfermedad.',
+ 'pend': [],
+})
+
+DEB.append({
+ 'id': 'historia',
+ 'h': 'Por qué bajaron las enfermedades infecciosas',
+ 'q': '¿Bajaron por las vacunas o por la mejora de las condiciones de vida?',
+ 'libro': [
+  DT('«Desvaneciendo ilusiones» (capítulo 11, «El asombroso descenso») y «Tortugas hasta el final» (capítulo 8) sostienen que la mayor parte de la caída de la mortalidad por infecciones ocurrió antes de las vacunas, gracias a la higiene, el agua potable, la alimentación y la vivienda. «Tortugas» cita un análisis de 1977 (McKinlay) que concluye que las medidas médicas, incluidas las vacunas, «parecen haber contribuido poco» a esa caída en EE. UU. desde 1900.', ['desv', 'tortugas', 'mckinlay1977']),
+  DT('El propio «Tortugas» reconoce, en su capítulo 8, que «la incidencia de varias enfermedades importantes (en concreto, la difteria, la tos ferina y el sarampión) disminuyó considerablemente gracias a las vacunas que se introdujeron a mediados del siglo XX».', ['tortugas']),
+ ],
+ 'comp': [
+  DT('En EE. UU., la mortalidad por enfermedades infecciosas bajó de 797 a 36 muertes por 100.000 habitantes entre 1900 y 1980; el descenso fue especialmente rápido entre 1938 y 1952 (un 8,2 % al año). Los CDC también describen una caída muy marcada a lo largo del siglo XX.', ['armstrong1999', 'mmwr1999']),
+  DT('El artículo de McKinlay de 1977 no tiene resumen en PubMed y no hemos podido leerlo; sus cifras proceden de las citas del libro.', ['mckinlay1977']),
+ ],
+ 'otros': [
+  DT('Comparando con los años anteriores a cada vacuna, los casos de difteria, paperas, tosferina y tétanos en EE. UU. bajaron más del 92 % y las muertes un 99 % o más. Los autores advierten que no ajustaron por otros factores.', ['roush2007']),
+  DT('Un análisis de datos desde 1888 calculó que las vacunas habían evitado 103,1 millones de casos en EE. UU. desde 1924, suponiendo que toda la diferencia se debe a la vacunación. El mismo estudio atribuye la caída de la hepatitis A a finales de los años 70, antes de su vacuna, «probablemente» a la mejora del agua y del saneamiento.', ['vanpanhuis2013']),
+ ],
+ 'balance': 'Las fuentes de ambos lados coinciden en buena parte: las muertes por infecciones bajaron mucho antes de las vacunas, por la mejora de las condiciones de vida y de los tratamientos, y los casos de varias enfermedades bajaron mucho después de introducir sus vacunas. Unos estudios miden muertes y otros casos, por eso parecen contradecirse.',
+ 'pend': ['McKinlay y McKinlay, 1977: sin resumen ni texto accesible; se cita a través del libro.'],
+})
+
+DEB.append({
+ 'id': 'contaminacion',
+ 'h': 'Vacunas contaminadas: SV40 y circovirus',
+ 'q': '¿Han llevado algunas vacunas virus que no debían?',
+ 'libro': [
+  DT('«Desvaneciendo ilusiones» (capítulos 5 y 12) recuerda que el virus de mono SV40 contaminó vacunas de la polio fabricadas en células de riñón de mono, y que en 2009 se encontró un circovirus porcino en las dos vacunas del rotavirus. El propio libro reconoce que «no se ha determinado que el SV40 cause» los cánceres con los que se ha relacionado.', ['desv']),
+ ],
+ 'comp': [
+  DT('Una revisión de 2007 confirma que una parte desconocida de los lotes de vacuna inactivada de la polio puestos en EE. UU. entre 1955 y 1963 llevaba SV40. Concluye que los hallazgos anteriores de SV40 en tumores humanos no se han podido reproducir (en algunos casos por contaminación de laboratorio), que los estudios epidemiológicos no relacionan esos tumores con haber recibido las vacunas contaminadas y que la evidencia no apoya que el SV40 cause cáncer en personas.', ['shah2007']),
+  DT('Circovirus: según la AEP, en 2010 se detectó material genético de circovirus porcino tipo 1 en Rotarix y de los tipos 1 y 2 en RotaTeq. Estos virus no infectan a las personas. La FDA y la EMA concluyeron que no afectaba a la seguridad ni a la eficacia, y los fabricantes cambiaron su producción: hoy ninguna de las dos vacunas lleva circovirus. El libro data el hallazgo en 2009 y habla solo del tipo 2.', ['aep3', 'desv']),
+ ],
+ 'otros': [],
+ 'balance': 'Las contaminaciones existieron y están reconocidas. Con lo publicado hasta ahora, no se ha demostrado que causaran enfermedad en personas, y ambos fabricantes del rotavirus las eliminaron.',
+ 'pend': [],
+})
+
+DEB.append({
+ 'id': 'sarampion',
+ 'h': 'Sarampión: la protección de los bebés de madres vacunadas',
+ 'q': '¿Pasan las madres vacunadas menos defensas a sus bebés?',
+ 'libro': [
+  DT('«Desvaneciendo ilusiones» (capítulo 14, «El sarampión») sostiene que las madres vacunadas tienen menos anticuerpos contra el sarampión que las que pasaron la enfermedad, que sus bebés quedan desprotegidos antes y que la lactancia materna protege. Cita un estudio de EE. UU. con más sarampión en bebés de madres nacidas después de 1963 (33 % frente a 12 %).', ['desv']),
+ ],
+ 'comp': [
+  DT('El estudio de EE. UU. existe y da esas cifras: entre 128 bebés expuestos al sarampión, enfermó el 33 % de los hijos de madres nacidas después de 1963, año de la vacuna, y el 12 % de los de madres mayores. Los autores concluyen que conviene vacunar a los bebés de alto riesgo a los 12 meses y que reducir la circulación del virus reduce la exposición de los bebés.', ['papania1999']),
+  DT('Un estudio belga confirma que las madres vacunadas tienen menos anticuerpos y que sus bebés los pierden antes: hacia el mes de vida, frente a unos 3,8 meses en hijos de madres que pasaron la enfermedad. Pero a los 6 meses los habían perdido más del 99 % y el 95 % de los bebés, respectivamente: casi todos quedan sin protección materna muy pronto. Los autores lo usan como argumento para no retrasar la primera dosis.', ['leuridan2010']),
+  DT('El estudio británico sobre lactancia que cita el libro encontró menos sarampión en los niños que tomaron el pecho más de 3 meses (OR 0,69). En ese mismo estudio, la vacuna protegía mucho más (OR 0,14), y los dos efectos eran independientes.', ['silfverdal2009']),
+ ],
+ 'otros': [
+  DT('En España la primera dosis de triple vírica se pone a los 12 meses.', ['calendario']),
+ ],
+ 'balance': 'El dato de fondo del libro está confirmado: los bebés de madres vacunadas reciben menos anticuerpos y los pierden antes. Los estudios que lo muestran concluyen que hay que proteger a los bebés vacunando a tiempo y reduciendo la circulación del virus. La lactancia protege algo; la vacuna, bastante más.',
+ 'pend': [],
+})
+
+DEB.append({
+ 'id': 'tosferina',
+ 'h': 'Tosferina: la protección de la vacuna dura poco',
+ 'q': '¿Cuánto dura la protección de la vacuna de la tosferina?',
+ 'libro': [
+  DT('«Desvaneciendo ilusiones» (capítulo 13, «La tos ferina») sostiene que la inmunidad de la vacuna no es permanente, que hay brotes en niños bien vacunados (como el de Cincinnati en 1993) y que los anticuerpos de la vacuna acelular bajan muy rápido.', ['desv']),
+ ],
+ 'comp': [
+  DT('En el brote de Cincinnati de 1993, el 74 % de los niños de 19 meses a 12 años con tosferina había recibido 4 o 5 dosis de la vacuna de entonces (de células enteras).', ['christie1994']),
+  DT('En California, tras la quinta dosis de la vacuna acelular, la probabilidad de tosferina aumentó un 42 % de media por cada año transcurrido. Un metaanálisis calculó un aumento del 33 % por año y estimó que, 8,5 años después de la última dosis, solo un 10 % de los niños seguiría protegido (suponiendo una eficacia inicial del 85 %).', ['klein2012', 'mcgirr2015']),
+ ],
+ 'otros': [
+  DT('La respuesta oficial a ese problema es dar dosis de recuerdo y vacunar en el embarazo para proteger al bebé en sus primeros meses, cuando la tosferina es más grave. Una revisión sistemática encontró que la vacuna en el embarazo evita del 69 al 91 % de los casos en los bebés, del 91 al 94 % de los ingresos y el 95 % de las muertes por tosferina. Vio más fiebre y más diagnósticos de corioamnionitis (infección de las membranas) en las vacunadas, pero no más partos prematuros ni ingresos en cuidados intensivos neonatales. La calidad de la evidencia iba de moderada a muy baja.', ['vygen2020']),
+  DT('En España se recomienda 1 dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28.', ['calendario']),
+ ],
+ 'balance': 'Que la protección de la vacuna acelular de la tosferina se pierde en pocos años lo reconocen también los estudios médicos. La discrepancia está en qué hacer: el libro lo ve como prueba de que la vacuna es inútil; las autoridades responden con recuerdos y con la vacunación en el embarazo.',
+ 'pend': [],
+})
+
+LIBROS_NOTA = ('Esta pestaña resume lo que plantean dos libros críticos con las vacunas: «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015). '
+ 'Son libros con una posición propia, no fuentes oficiales ni estudios revisados por otros científicos. Por eso, para cada tema se indica qué dice el libro, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. '
+ 'Lo que no se ha podido abrir figura como pendiente.')
+
+NO_INCLUIDO = ('No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. '
+ 'Tratan de historia o de vacunas que no están en esta web, o necesitarían comprobar muchas fuentes que no hemos podido revisar todavía.')

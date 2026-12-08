@@ -70,6 +70,14 @@ ref('mitkus2013', 'Mitkus RJ y otros, 2013. Pharmacokinetic modeling as an appro
 # Peso de la evidencia (clasificación de esta web)
 S, M, L, T = 'solida', 'moderada', 'limitada', 'teorica'
 
+ref('ball2001', 'Ball LK, Ball R, Pratt RD, 2001. An assessment of thimerosal use in childhood vaccines. Pediatrics.', PM % '11331700', 'Evaluación de riesgos (FDA)')
+ref('hewitson2010', 'Hewitson L y otros, 2010. Delayed acquisition of neonatal reflexes in newborn primates receiving a thimerosal-containing hepatitis B vaccine: influence of gestational age and birth weight. J Toxicol Environ Health A.', PM % '20711932', 'Estudio en animales (20 monos)')
+ref('hewitson2009', 'Hewitson L y otros (con Wakefield AJ), 2009. Mismo título. Neurotoxicology. Artículo retirado («WITHDRAWN») a petición del editor.', PM % '19800915', 'Artículo retirado')
+ref('gadad2015', 'Gadad BS y otros (entre ellos Hewitson L y Sackett GP), 2015. Administration of thimerosal-containing vaccines to infant rhesus macaques does not result in autism-like behavior or neuropathology. Proc Natl Acad Sci U S A.', PM % '26417083', 'Estudio en animales (monos)')
+
+import os as _os
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_data.py'), encoding='utf-8').read())
+
 def P(titulo, peso, texto, refs):
     for r in refs:
         assert r in R, r
@@ -104,6 +112,9 @@ ING['aluminio'] = {
   P('Una revisión que sí lo relaciona con el autismo', L,
     'Una revisión narrativa de 2021 sostiene que el aluminio de las vacunas es una causa del autismo. Se basa en estudios con ratones, en mediciones de aluminio en el cerebro de personas con autismo y en la observación de que los niños que reciben vacunas con aluminio tienen más autismo. No aporta datos nuevos. El estudio danés de 1,2 millones de niños, posterior, no encontró más autismo con más aluminio.',
     ['boretti2021', 'andersson2025']),
+  P('Lo que plantea un libro crítico: el efecto acumulado', T,
+    '«Tortugas hasta el final» (capítulo 6) señala que el ensayo de una vacuna nueva no puede detectar los efectos a largo plazo de la acumulación gradual de aluminio en un bebé, y que esos efectos «aún no se conocen bien». La revisión de estudios en animales citada arriba también pide más investigación para fijar el nivel seguro. El estudio danés de 1,2 millones de niños sí midió el aluminio acumulado hasta los 2 años y no vio más enfermedades crónicas, aunque no puede descartar efectos pequeños en enfermedades raras. Más en la pestaña Debates.',
+    ['tortugas', 'masson2022', 'andersson2025']),
  ],
  'cantidad': 'Cada vacuna indica su cantidad en la ficha técnica (por ejemplo, Cervarix: 0,5 mg de aluminio por dosis). En el estudio de EE. UU. sobre el asma, los niños habían recibido de media unos 4 mg en total con todas las vacunas de sus dos primeros años. La FDA indica que la fuente más habitual de aluminio es la comida y el agua.',
  'cantidadRefs': ['daley2023', 'fda'],
@@ -129,6 +140,12 @@ ING['tiomersal'] = {
   P('Qué dicen los organismos en España', S,
     'Según el Ministerio de Sanidad, el etilmercurio «no se acumula en el cuerpo» y en España solo lo llevan las vacunas multidosis contra la gripe pandémica. La AEP recuerda que, desde 2002, las vacunas infantiles de Europa y EE. UU. no lo llevan, salvo algunas de la gripe en envase multidosis, y que las revisiones del Instituto de Medicina de EE. UU. de 2004 y 2011 no hallaron relación con el autismo.',
     ['min_tio', 'aep3']),
+  P('Por qué se retiró de las vacunas infantiles en EE. UU.', M,
+    'En 1999 la Academia Americana de Pediatría y el Servicio de Salud Pública de EE. UU. pidieron retirar el tiomersal de las vacunas, en parte por una evaluación de riesgos de la FDA. Esa evaluación calculó que, con el calendario de entonces, el mercurio acumulado por un bebé en sus primeros 6 meses podía superar las guías de la agencia ambiental de EE. UU. (EPA) para el metilmercurio. No encontró pruebas de daño, salvo reacciones de hipersensibilidad local.',
+    ['ball2001']),
+  P('Monos recién nacidos: un estudio con retraso de reflejos y otro sin efectos', L,
+    'Un estudio puso a 13 macacos recién nacidos una vacuna de la hepatitis B con tiomersal y los comparó con 7 sin ella (4 con suero salino y 3 sin inyección). Los vacunados tardaron más en adquirir tres reflejos (búsqueda, hocico y succión), sobre todo los de menor peso o edad gestacional. Una versión anterior del mismo estudio (Neurotoxicology, 2009), en la que figuraba como autor Andrew Wakefield, fue retirada «a petición del editor»; el aviso de retirada no da el motivo. «Desvaneciendo ilusiones» (capítulo 14) presenta este estudio como prueba de daño y critica su retirada. Un estudio posterior, con dos de los mismos autores (Hewitson y Sackett), siguió a monos vacunados con los calendarios de los años 90 y de 2008 y no encontró conductas ni lesiones cerebrales parecidas a las del autismo.',
+    ['hewitson2010', 'hewitson2009', 'desv', 'gadad2015']),
  ],
  'cantidad': 'En las vacunas de esta web: ninguna. Las fichas técnicas no lo incluyen en su composición.',
  'cantidadRefs': [],
@@ -305,9 +322,14 @@ out = {
   'OMS: recomendaciones sobre sustratos celulares y límite de ADN residual (Serie de Informes Técnicos 978, anexo 3): la página devolvió error 404.',
   'Jacobs JP y otros, 1970, Nature (publicación original de MRC-5): sin resumen en PubMed y sin texto completo accesible.',
   'CDC (EE. UU.): bloquea las descargas automáticas; no se ha usado.',
+  'Informes del Instituto de Medicina de EE. UU. de 2011 y 2013: la web de las National Academies bloquea el acceso automático; se citan a través del documento de referencias de «Tortugas hasta el final».',
+  'Revisiones clínicas de la FDA sobre Rotarix y RotaTeq y prospecto de VAQTA citados por «Tortugas hasta el final»: el libro los aloja en Google Drive; no se han abierto.',
  ],
  'refs': R,
  'ing': ING,
+ 'debates': DEB,
+ 'librosNota': LIBROS_NOTA,
+ 'noIncluido': NO_INCLUIDO,
 }
 # Comprobación: todas las referencias usadas existen y todas las definidas se usan
 used = set()
@@ -315,9 +337,13 @@ for v in ING.values():
     for p in v['puntos']:
         used.update(p['r'])
     used.update(v['cantidadRefs']); used.update(v['importaRefs'])
+for d in DEB:
+    for sec in ('libro', 'comp', 'web', 'otros'):
+        for it in d.get(sec, []):
+            used.update(it['r'])
 unused = set(R) - used
 assert not unused, unused
-SHORT={'fda':'FDA','aep1':'AEP, manual cap. 1','aep3':'AEP, manual cap. 3','min_tio':'Ministerio de Sanidad','dosreis2026':'Dos Reis 2026','sipahi2025':'Sipahi Cimen 2025','olshansky2017':'Olshansky y Hayflick 2017'}
+SHORT={'tortugas':'Tortugas hasta el final','desv':'Desvaneciendo ilusiones','tortugasrefs':'Referencias de «Tortugas»','fichas':'Fichas técnicas (CIMA)','calendario':'Calendario 2026','iom2011':'IOM 2011','iom2013':'IOM 2013','mmwr1999':'CDC 1999','vanpanhuis2013':'van Panhuis 2013','ruizpalacios2006':'Ruiz-Palacios 2006','vygen2020':'Vygen-Bonnet 2020','mcgirr2015':'McGirr 2015','mckeever2004':'McKeever 2004','mckinlay1977':'McKinlay 1977','destefano2013':'DeStefano 2013','grimaldi2014':'Grimaldi-Bensouda 2014','fda':'FDA','aep1':'AEP, manual cap. 1','aep3':'AEP, manual cap. 3','min_tio':'Ministerio de Sanidad','dosreis2026':'Dos Reis 2026','sipahi2025':'Sipahi Cimen 2025','olshansky2017':'Olshansky y Hayflick 2017'}
 import re as _re
 for k,v in R.items():
     m=_re.match(r'([a-z]+)(\d{4})$',k)
