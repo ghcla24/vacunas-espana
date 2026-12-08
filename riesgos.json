@@ -578,6 +578,210 @@
    "u": "https://www.michiganpublic.org/health/2025-11-06/henry-ford-health-didnt-publish-a-vaccine-study-was-it-buried-or-just-rejected-science",
    "t": "Reportaje periodístico",
    "s": "Michigan Public 2025"
+  },
+  "aep21": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Difteria. Manual de inmunizaciones en línea de la AEP, capítulo 21. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-21",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 21"
+  },
+  "aep27": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Haemophilus influenzae tipo b. Manual de inmunizaciones en línea de la AEP, capítulo 27. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-27",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 27"
+  },
+  "aep29": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Hepatitis B. Manual de inmunizaciones en línea de la AEP, capítulo 29. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-29",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 29"
+  },
+  "aep30": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Meningococos. Manual de inmunizaciones en línea de la AEP, capítulo 30. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-30",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 30"
+  },
+  "aep31": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Neumococo. Manual de inmunizaciones en línea de la AEP, capítulo 31. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-31",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 31"
+  },
+  "aep32": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Parotiditis. Manual de inmunizaciones en línea de la AEP, capítulo 32. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-32",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 32"
+  },
+  "aep33": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Poliomielitis. Manual de inmunizaciones en línea de la AEP, capítulo 33. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-33",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 33"
+  },
+  "aep35": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Rotavirus. Manual de inmunizaciones en línea de la AEP, capítulo 35. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-35",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 35"
+  },
+  "aep36": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Rubeola. Manual de inmunizaciones en línea de la AEP, capítulo 36. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-36",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 36"
+  },
+  "aep37": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Sarampión. Manual de inmunizaciones en línea de la AEP, capítulo 37. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-37",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 37"
+  },
+  "aep38": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Tétanos. Manual de inmunizaciones en línea de la AEP, capítulo 38. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-38",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 38"
+  },
+  "aep39": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Tosferina. Manual de inmunizaciones en línea de la AEP, capítulo 39. Actualizado en noviembre de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-39",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 39"
+  },
+  "aep41": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Varicela. Manual de inmunizaciones en línea de la AEP, capítulo 41. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-41",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 41"
+  },
+  "aep42": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Virus del papiloma humano. Manual de inmunizaciones en línea de la AEP, capítulo 42. Actualizado en agosto de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-42",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 42"
+  },
+  "aep43": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Virus respiratorio sincitial. Manual de inmunizaciones en línea de la AEP, capítulo 43. Actualizado en mayo de 2026.",
+   "u": "https://vacunasaep.org/documentos/manual/cap-43",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 43"
+  },
+  "who_hepb": {
+   "c": "Organización Mundial de la Salud. Hepatitis B. Nota descriptiva, 28 de julio de 2026.",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/hepatitis-b",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS 2026 (hepatitis B)"
+  },
+  "who_rub": {
+   "c": "Organización Mundial de la Salud. Rubéola. Nota descriptiva, 15 de julio de 2026.",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/rubella",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS 2026 (rubéola)"
+  },
+  "who_sar": {
+   "c": "Organización Mundial de la Salud. Sarampión. Nota descriptiva, 27 de noviembre de 2026.",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/measles",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS 2026 (sarampión)"
+  },
+  "dipietrantonj2021": {
+   "c": "Di Pietrantonj C y otros, 2021. Vaccines for measles, mumps, rubella, and varicella in children. Cochrane Database Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34806766/",
+   "t": "Revisión sistemática Cochrane (138 estudios, 23,5 millones de participantes)",
+   "s": "Di Pietrantonj 2021 (Cochrane)"
+  },
+  "arbyn2018": {
+   "c": "Arbyn M y otros, 2018. Prophylactic vaccination against human papillomaviruses to prevent cervical cancer and its precursors. Cochrane Database Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29740819/",
+   "t": "Revisión sistemática Cochrane (26 ensayos, 73.428 participantes)",
+   "s": "Arbyn 2018 (Cochrane)"
+  },
+  "razzini2026": {
+   "c": "Razzini y otros, 2026. Impact of universal nirsevimab prophylaxis in infants on hospital and primary care outcomes across two respiratory syncytial virus seasons in Galicia, Spain (NIRSE-GAL). Lancet Infect Dis.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41539320/",
+   "t": "Estudio poblacional prospectivo (Galicia)",
+   "s": "Razzini 2026"
+  },
+  "sumsuzzman2025": {
+   "c": "Sumsuzzman y otros, 2025. Real-world effectiveness of nirsevimab against respiratory syncytial virus disease in infants: a systematic review and meta-analysis. Lancet Child Adolesc Health.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40319903/",
+   "t": "Revisión sistemática con metaanálisis (32 estudios)",
+   "s": "Sumsuzzman 2025"
+  },
+  "ft_hexyon": {
+   "c": "Ficha técnica de Hexyon, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/113829006/FT_113829006.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Hexyon"
+  },
+  "ft_infanrixhexa": {
+   "c": "Ficha técnica de Infanrix hexa, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/00152005/FT_00152005.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Infanrix hexa"
+  },
+  "ft_vaxelis": {
+   "c": "Ficha técnica de Vaxelis, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/1151079004/FT_1151079004.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Vaxelis"
+  },
+  "ft_prevenar20": {
+   "c": "Ficha técnica de Prevenar 20, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/1211612002/FT_1211612002.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Prevenar 20"
+  },
+  "ft_bexsero": {
+   "c": "Ficha técnica de Bexsero, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/112812001/FT_112812001.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Bexsero"
+  },
+  "ft_rotarix": {
+   "c": "Ficha técnica de Rotarix, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/05330009/FT_05330009.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Rotarix"
+  },
+  "ft_priorix": {
+   "c": "Ficha técnica de Priorix, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/62314/FT_62314.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Priorix"
+  },
+  "ft_varivax": {
+   "c": "Ficha técnica de Varivax, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/65709/FT_65709.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Varivax"
+  },
+  "ft_varilrix": {
+   "c": "Ficha técnica de Varilrix, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/61671/FT_61671.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Varilrix"
+  },
+  "ft_gardasil9": {
+   "c": "Ficha técnica de Gardasil 9, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/1151007002/FT_1151007002.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Gardasil 9"
+  },
+  "ft_beyfortus": {
+   "c": "Ficha técnica de Beyfortus, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/1221689001/FT_1221689001.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Beyfortus"
+  },
+  "ft_engerixjunior": {
+   "c": "Ficha técnica de Engerix-B Junior, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/60652/FT_60652.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de Engerix-B Junior"
   }
  },
  "ing": {
@@ -1632,5 +1836,1833 @@
   }
  ],
  "librosNota": "Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), y un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025. Son fuentes con una posición propia, no fuentes oficiales ni estudios revisados por otros científicos. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. Lo que no se ha podido abrir figura como pendiente.",
- "noIncluido": "No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. Tratan de historia o de vacunas que no están en esta web, o necesitarían comprobar muchas fuentes que no hemos podido revisar todavía."
+ "noIncluido": "No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. Tratan de historia o de vacunas que no están en esta web, o necesitarían comprobar muchas fuentes que no hemos podido revisar todavía.",
+ "rb": {
+  "intro": [
+   {
+    "t": "En cada enfermedad verás lo que puede pasar si te contagias, cómo está en España, qué consigue la vacuna, sus riesgos graves conocidos, qué dicen las voces críticas y la valoración oficial. Cada cifra lleva su fuente y su fecha. Esta web no da un veredicto.",
+    "r": []
+   },
+   {
+    "t": "Según el Comité Asesor de Vacunas de la AEP, la aprobación de cualquier vacuna está condicionada a que las agencias reguladoras (como la EMA o la FDA) comprueben los estudios y hagan «una evaluación final del cociente beneficio/riesgo». Esa evaluación es la valoración oficial de la que hablamos en cada ficha.",
+    "r": [
+     "aep3"
+    ]
+   }
+  ],
+  "caveat": "Cómo leer el gráfico: el riesgo de la enfermedad es lo que puede pasar si te contagias; el de la vacuna es por dosis o por persona vacunada. No se pueden comparar directamente: falta la probabilidad de contagiarte, que depende de cuánto circule la enfermedad, de tu edad y de tu situación. La escala va de «1 de cada 1» (todos) a «1 de cada 10 millones»; cada marca es diez veces más rara que la anterior.",
+  "general": [
+   {
+    "t": "Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates.",
+    "r": [],
+    "deb": [
+     "placebo",
+     "notificacion",
+     "causalidad",
+     "calendario",
+     "henryford",
+     "simultaneas"
+    ],
+    "ing": []
+   }
+  ],
+  "cierre": "La decisión depende de tu situación: coméntala con tu médico, enfermera o farmacéutico.",
+  "items": [
+   {
+    "id": "difteria",
+    "h": "Difteria",
+    "enf": [
+     {
+      "t": "La mortalidad de la difteria no tratada oscila hoy entre el 5 y el 10 %, pero puede llegar a casi el 30 %, y es más alta en menores de 5 años.",
+      "r": [
+       "aep21"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En 2015, tras casi 30 años sin casos de difteria respiratoria en España, murió un niño de 6 años que no estaba vacunado.",
+      "r": [
+       "aep21"
+      ]
+     },
+     {
+      "t": "En la Unión Europea se notificaron 320 casos en 2022 (la mayoría de difteria cutánea), frente a una media de 27 al año entre 2016 y 2021, y 169 en 2023.",
+      "r": [
+       "aep21"
+      ]
+     },
+     {
+      "t": "Más del 95 % de los niños en España tienen 3 o más dosis, pero a partir de los 30 años baja el porcentaje con anticuerpos protectores: entre los 40 y los 70 años solo lo tienen el 30-40 %.",
+      "r": [
+       "aep21"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Los estudios de casos y controles muestran una eficacia superior al 85 %. Con tres o más dosis, el 95,5 % de los vacunados tiene anticuerpos protectores, y el 98,4 % tras las cinco dosis. Protege de la enfermedad grave, pero no de llevar la bacteria en la nariz y la garganta.",
+      "r": [
+       "aep21"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Las reacciones anafilácticas inmediatas son excepcionales: de 0,65 a 3 casos por millón de dosis.",
+      "r": [
+       "aep21"
+      ]
+     },
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 10,
+      "b": 20,
+      "t": "Muerte si se contagia y no se trata (5-10 %)",
+      "r": [
+       "aep21"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 333000,
+      "b": 1540000,
+      "t": "Anafilaxia (0,65 a 3 por millón de dosis)",
+      "r": [
+       "aep21"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Los libros críticos sostienen que la mortalidad por infecciones bajó sobre todo antes de las vacunas. «Tortugas hasta el final» reconoce que la difteria, la tosferina y el sarampión bajaron considerablemente gracias a las vacunas.",
+      "r": [
+       "desv",
+       "tortugas"
+      ],
+      "deb": [
+       "historia"
+      ],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": [
+     "Número de casos de difteria en España en los últimos años: el manual de la AEP remite a una tabla de la RENAVE (2014-2024) que no está en el texto."
+    ]
+   },
+   {
+    "id": "tetanos",
+    "h": "Tétanos",
+    "enf": [
+     {
+      "t": "Incluso con tratamiento en cuidados intensivos, el tétanos mata a entre el 10 y el 50 % de los enfermos; en los recién nacidos la mortalidad llega al 90 %, y también es peor en los ancianos.",
+      "r": [
+       "aep38"
+      ]
+     },
+     {
+      "t": "No se transmite de persona a persona: las esporas de la bacteria están en el suelo y entran por heridas.",
+      "r": [
+       "aep38"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "Según el Centro Nacional de Epidemiología, entre 1983 y 2023 se notificaron en España 1.222 casos y 439 muertes. El manual de la AEP lo resume así: «El 74,6 % de los casos no estaba vacunado o tenía vacunación incompleta (24,6 %)».",
+      "r": [
+       "aep38"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "La efectividad es prácticamente del 100 %, y los casos en personas vacunadas son excepcionales.",
+      "r": [
+       "aep38"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Se ha notificado neuritis braquial (dolor y debilidad en el hombro y el brazo) tras vacunas con toxoide tetánico. Haber tenido un síndrome de Guillain-Barré en las 6 semanas siguientes a una dosis es una precaución para la siguiente.",
+      "r": [
+       "aep38"
+      ]
+     },
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 2,
+      "b": 10,
+      "t": "Muerte si enferma, aun con tratamiento (10-50 %)",
+      "r": [
+       "aep38"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "No hemos encontrado críticas específicas al tétanos en los libros; aplican las generales y las del aluminio como adyuvante.",
+      "r": [],
+      "deb": [],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "El calendario incluye además recuerdos a los 6 y 14 años y una dosis hacia los 65 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "tosferina",
+    "h": "Tosferina",
+    "enf": [
+     {
+      "t": "La mortalidad se concentra en los menores de 3 meses: alrededor del 1 % en menores de 2 meses y del 0,5 % en lactantes mayores.",
+      "r": [
+       "aep39"
+      ]
+     },
+     {
+      "t": "Entre 2005 y 2020 hubo en España 10.281 hospitalizaciones por tosferina, el 82,7 % en menores de 3 meses, y 56 muertes, todas en lactantes menores de tres meses.",
+      "r": [
+       "aep39"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En 2024 se declararon en España 31.156 casos (64,1 por 100.000 habitantes), frente a 2.754 en 2023 (5,4 por 100.000).",
+      "r": [
+       "aep39"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "La eficacia de las vacunas acelulares actuales se estima en el 85 % para los cuadros típicos y en el 71-78 % para las formas leves.",
+      "r": [
+       "aep39"
+      ]
+     },
+     {
+      "t": "Vacunar a la embarazada reduce la hospitalización por tosferina en un 75-88 % en bebés menores de 2 meses (registro europeo PERTINENT). Un estudio español de 2020 halló una eficacia del 65 % frente a la enfermedad leve y del 71 % frente a la grave con hospitalización en menores de 3 meses.",
+      "r": [
+       "aep39"
+      ]
+     },
+     {
+      "t": "La protección de la vacuna acelular baja con los años: un metaanálisis calculó que la probabilidad de tosferina aumenta un 33 % por cada año desde la última dosis (ver Debates).",
+      "r": [
+       "mcgirr2015"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     },
+     {
+      "t": "En el embarazo se usa la dTpa. Una revisión sistemática de 22 estudios vio más fiebre y más diagnósticos de corioamnionitis (infección de las membranas) en las vacunadas, pero no más partos prematuros ni ingresos en cuidados intensivos neonatales; la calidad de la evidencia iba de moderada a muy baja.",
+      "r": [
+       "vygen2020"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 100,
+      "b": 100,
+      "t": "Muerte de un bebé menor de 2 meses que enferma (≈1 %)",
+      "r": [
+       "aep39"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 200,
+      "b": 200,
+      "t": "Muerte de un lactante mayor que enferma (≈0,5 %)",
+      "r": [
+       "aep39"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "«Desvaneciendo ilusiones» sostiene que la inmunidad de la vacuna no es permanente y que hay brotes en niños bien vacunados. Los estudios médicos confirman que la protección de la vacuna acelular se pierde en pocos años; la discrepancia está en qué hacer.",
+      "r": [
+       "desv",
+       "klein2012",
+       "mcgirr2015"
+      ],
+      "deb": [
+       "tosferina",
+       "historia"
+      ],
+      "ing": []
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "El calendario 2026 incluye una dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28, y un recuerdo a los 6 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "poliomielitis",
+    "h": "Poliomielitis",
+    "enf": [
+     {
+      "t": "Alrededor del 70 % de las infecciones no dan síntomas; entre el 1 y el 5 % producen meningitis aséptica y alrededor del 0,5 % acaban en parálisis.",
+      "r": [
+       "aep33"
+      ]
+     },
+     {
+      "t": "De los que quedan paralizados mueren entre el 2 y el 5 % de los niños y el 15-30 % de los adultos; si se afecta el tronco del encéfalo (polio bulbar), entre el 25 y el 75 %.",
+      "r": [
+       "aep33"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En 1989 se declararon los últimos dos casos en España: uno importado y otro probablemente asociado a la antigua vacuna oral de virus vivos. Desde 2004 solo se usa la vacuna inactivada.",
+      "r": [
+       "aep33"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Tras 3 dosis de la vacuna inactivada, la seroconversión es cercana al 100 % frente a los 3 tipos de poliovirus.",
+      "r": [
+       "aep33"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Puede dar reacciones locales y generales (fiebre, menos apetito), pero no se han comunicado efectos adversos graves relacionados con el componente de la polio.",
+      "r": [
+       "aep33"
+      ]
+     },
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 200,
+      "b": 200,
+      "t": "Parálisis si se infecta (≈0,5 % de las infecciones)",
+      "r": [
+       "aep33"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "«Desvaneciendo ilusiones» recuerda que el virus de mono SV40 contaminó vacunas de la polio fabricadas hace décadas en células de riñón de mono. La contaminación está reconocida; no se ha demostrado que causara enfermedad en personas.",
+      "r": [
+       "desv",
+       "shah2007"
+      ],
+      "deb": [
+       "contaminacion",
+       "historia"
+      ],
+      "ing": []
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "Y un recuerdo con DTPa/VPI a los 6 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "haemophilusB",
+    "h": "Haemophilus influenzae tipo b (Hib)",
+    "enf": [
+     {
+      "t": "La meningitis por Hib mata a alrededor del 5-10 % de los enfermos y deja secuelas (sordera, parálisis cerebral, epilepsia) en una parte importante de los supervivientes.",
+      "r": [
+       "aep27"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "Antes de la vacuna, en España había entre 8,4 y 26 casos de enfermedad invasora por 100.000 niños menores de 5 años.",
+      "r": [
+       "aep27"
+      ]
+     },
+     {
+      "t": "En 2023 se registraron 674 casos de enfermedad invasora por H. influenzae de cualquier tipo (1,39 por 100.000), la cifra más alta en 9 años, y 382 en 2024. Estas cifras incluyen tipos que la vacuna no cubre.",
+      "r": [
+       "aep27"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Más del 95 % de los niños vacunados desde los 2 meses alcanza anticuerpos protectores a corto plazo y más del 90 %, a largo plazo.",
+      "r": [
+       "aep27"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Las reacciones adversas son poco comunes: reacciones en el lugar de la inyección en el 5-30 %, que se pasan en 12-24 horas; fiebre o irritabilidad son infrecuentes.",
+      "r": [
+       "aep27"
+      ]
+     },
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 10,
+      "b": 20,
+      "t": "Muerte por meningitis por Hib (5-10 %)",
+      "r": [
+       "aep27"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "No hemos encontrado críticas específicas al Hib en los libros; aplican las generales y las del aluminio como adyuvante.",
+      "r": [],
+      "deb": [],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": [
+     "Casos de Hib (solo tipo b) en niños españoles en 2024: el manual da el total de H. influenzae de todos los tipos."
+    ]
+   },
+   {
+    "id": "hepatitisB",
+    "h": "Hepatitis B",
+    "enf": [
+     {
+      "t": "Cuando la infección ocurre en la edad adulta se cronifica en menos del 5 % de los casos; en lactantes y en la primera infancia, en cerca del 95 %.",
+      "r": [
+       "who_hepb",
+       "aep29"
+      ]
+     },
+     {
+      "t": "La hepatitis crónica puede llevar a cirrosis y cáncer de hígado, que pueden ser mortales. La forma aguda es fulminante en el 1-2 % de los casos.",
+      "r": [
+       "who_hepb",
+       "aep29"
+      ]
+     },
+     {
+      "t": "En el mundo, unos 240 millones de personas tenían infección crónica en 2024, y la hepatitis B causó unos 1,1 millones de muertes ese año.",
+      "r": [
+       "who_hepb"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "Los casos de hepatitis B aguda han bajado de 968 en 2008 a 369 en 2023 (0,50 por 100.000); el 76,4 % fueron hombres y la mediana de edad, 48 años.",
+      "r": [
+       "aep29"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "El manual de la AEP la describe como «muy efectiva en la prevención de la enfermedad». Según la OMS, la proporción de niños menores de 5 años con infección crónica bajó de alrededor del 5 % antes de la vacunación a algo menos del 1 % en 2019.",
+      "r": [
+       "aep29",
+       "who_hepb"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "No hay asociación entre esta vacuna y la esclerosis múltiple, ni con el síndrome de Guillain-Barré o las convulsiones, según los estudios previos a su autorización y los de farmacovigilancia.",
+      "r": [
+       "aep29"
+      ]
+     },
+     {
+      "t": "La ficha técnica de Engerix-B Junior lista efectos notificados tras su comercialización (anafilaxia, encefalitis, convulsiones, neuritis, entre otros) con frecuencia «desconocida (no se puede estimar a partir de los datos disponibles)».",
+      "r": [
+       "ft_engerixjunior"
+      ]
+     },
+     {
+      "t": "La vacuna hexavalente (Hexyon, Infanrix hexa o Vaxelis) protege a la vez de seis enfermedades: difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Por eso sus riesgos se repiten en esas seis fichas.",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Hexyon: las convulsiones con o sin fiebre son raras (entre 1 de cada 1.000 y 1 de cada 10.000), la reacción anafiláctica es rara y los episodios de hipotonía-hiporrespuesta (el bebé se queda flácido y sin responder un rato) son muy raros (menos de 1 de cada 10.000).",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Infanrix hexa: el «colapso o estado similar al shock (episodio hipotónico-hiporreactivo)» es raro y las convulsiones, muy raras. Añade que las notificaciones tras su comercialización sugieren un posible aumento del riesgo de convulsiones y de estos episodios cuando se pone junto con Prevenar 13. En Vaxelis ambos efectos figuran con frecuencia no conocida.",
+      "r": [
+       "ft_infanrixhexa",
+       "ft_vaxelis"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 1.05,
+      "b": 1.05,
+      "t": "Infección crónica si se contagia un recién nacido (≈95 %)",
+      "r": [
+       "aep29",
+       "who_hepb"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 50,
+      "b": 100,
+      "t": "Hepatitis fulminante (1-2 % de los casos agudos)",
+      "r": [
+       "aep29"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Convulsiones tras la hexavalente (Hexyon: raras)",
+      "r": [
+       "ft_hexyon"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000,
+      "b": 0,
+      "t": "Episodio de hipotonía-hiporrespuesta (Hexyon: muy raro)",
+      "r": [
+       "ft_hexyon"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales y las del aluminio como adyuvante.",
+      "r": [],
+      "deb": [],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "enfNeumococicaInvasiva",
+    "h": "Neumococo",
+    "enf": [
+     {
+      "t": "En 2021 las infecciones por neumococo causaron casi 180.000 muertes en el mundo en menores de 20 años, sobre todo en menores de 5. En los países ricos, la mortalidad infantil por neumococo se debe casi siempre a la meningitis.",
+      "r": [
+       "aep31"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En 2024 hubo en España 634 casos de enfermedad neumocócica invasora. En niños y adolescentes (0-14 años) los serotipos más frecuentes fueron el 3 (56 casos), 24F (36), 15A (27), 10A (21) y 8 (18).",
+      "r": [
+       "aep31"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Las vacunas conjugadas han mostrado una efectividad excelente frente a la enfermedad invasora por los serotipos que incluyen. Frente al serotipo 3 es menor: 63-72 % con la VNC13. Algunos estudios muestran una reducción del 40 % de la neumonía neumocócica y del 60 % de las muertes asociadas a neumonía.",
+      "r": [
+       "aep31"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Ficha técnica de Prevenar 20: en niños de 6 semanas a menos de 5 años, las convulsiones (incluidas las febriles) son poco frecuentes (entre 1 de cada 100 y 1 de cada 1.000). Los datos de los ensayos en lactantes reflejan que se puso junto a otras vacunas del calendario.",
+      "r": [
+       "ft_prevenar20"
+      ]
+     },
+     {
+      "t": "El perfil de seguridad es similar entre las distintas vacunas conjugadas.",
+      "r": [
+       "aep31"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "vac",
+      "a": 100,
+      "b": 1000,
+      "t": "Convulsiones con Prevenar 20 en menores de 5 años (poco frecuentes)",
+      "r": [
+       "ft_prevenar20"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales, la de varias vacunas el mismo día (la fiebre aumenta al poner la hexavalente con Prevenar) y las del aluminio como adyuvante.",
+      "r": [],
+      "deb": [
+       "simultaneas"
+      ],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la vacuna conjugada frente al neumococo a los 2, 4 y 11 meses.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": [
+     "Mortalidad de la enfermedad neumocócica invasora en niños en España (letalidad «1 de cada X»): no la hemos encontrado en el manual de la AEP. Por eso el gráfico no tiene dato de la enfermedad."
+    ]
+   },
+   {
+    "id": "enfMeningococicaInvasiva",
+    "h": "Meningococo (B, C, ACWY)",
+    "enf": [
+     {
+      "t": "La enfermedad meningocócica invasora mata de media a alrededor del 10 % de los enfermos (más en la sepsis que en la meningitis) y deja secuelas graves permanentes, como amputaciones, en el 10-30 % de los supervivientes.",
+      "r": [
+       "aep30"
+      ]
+     },
+     {
+      "t": "Más del 95 % de los enfermos estaban sanos y sin factores de riesgo conocidos; puede matar en pocas horas.",
+      "r": [
+       "aep30"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En 2025 se confirmaron 369 casos en España (0,76 por 100.000), más que en 2024 (0,68 por 100.000). El manual da dos cifras distintas para 2024: 331 y 336 casos.",
+      "r": [
+       "aep30"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "La vacuna del meningococo C, introducida en España en 2000, redujo la incidencia hasta un 95 % respecto a la última temporada antes de vacunar.",
+      "r": [
+       "aep30"
+      ]
+     },
+     {
+      "t": "Frente al meningococo B, en programas infantiles de Reino Unido, Italia, Portugal, Australia del Sur y España se han estimado efectividades de aproximadamente el 70-95 %.",
+      "r": [
+       "aep30"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Ficha técnica de Bexsero (meningococo B) en niños hasta 10 años: las convulsiones (incluidas las febriles) son poco frecuentes; el síndrome de Kawasaki, raro; y las reacciones alérgicas, incluida la anafilaxia, de frecuencia no conocida.",
+      "r": [
+       "ft_bexsero"
+      ]
+     },
+     {
+      "t": "La fiebre fue más frecuente cuando Bexsero se puso junto con las vacunas del calendario (61 %) que sola (38 %). En un estudio en Reino Unido tras 3 millones de dosis en menores de 18 meses se registraron 55 convulsiones, 3 casos de Kawasaki y 3 muertes súbitas en los 3 días siguientes a la vacunación; ninguno superó la incidencia esperada sin vacuna, y los autores concluyen que se confirma la seguridad.",
+      "r": [
+       "aep30"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 10,
+      "b": 10,
+      "t": "Muerte si enferma (≈10 %)",
+      "r": [
+       "aep30"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 3,
+      "b": 10,
+      "t": "Secuelas graves en los supervivientes (10-30 %)",
+      "r": [
+       "aep30"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 100,
+      "b": 1000,
+      "t": "Convulsiones con Bexsero (poco frecuentes)",
+      "r": [
+       "ft_bexsero"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1000,
+      "b": 10000,
+      "t": "Síndrome de Kawasaki con Bexsero (raro)",
+      "r": [
+       "ft_bexsero"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales, en especial la de varias vacunas el mismo día: la fiebre aumenta al combinar el meningococo B con las demás.",
+      "r": [],
+      "deb": [
+       "simultaneas"
+      ],
+      "ing": []
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye el meningococo B a los 2, 4 y 12 meses, el C a los 4 y 12 meses y el ACWY a los 12 años.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "La Comisión de Salud Pública concluyó en 2022, en su análisis específico para España, que la vacunación frente al meningococo B no resultaba coste-efectiva al precio de la vacuna, pero recomendó incluirla por la gravedad y las secuelas de la enfermedad, la demanda social y la equidad.",
+      "r": [
+       "aep30"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "rotavirus",
+    "h": "Rotavirus",
+    "enf": [
+     {
+      "t": "Causa gastroenteritis aguda. En Europa provoca entre 75.000 y 150.000 hospitalizaciones y hasta 600.000 visitas médicas al año. En el mundo aún causa unas 200.000 muertes al año.",
+      "r": [
+       "aep35"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "Las vacunas frente al rotavirus han mostrado en España una efectividad de entre el 83 y el 96 %. La Comisión de Salud Pública aprobó en 2024 incluirla en el calendario de toda España.",
+      "r": [
+       "aep35"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "En el gran ensayo de Rotarix (63.225 bebés), la protección frente a la gastroenteritis grave y la hospitalización fue del 85 %. En un ensayo en 6 países europeos, incluida España, la protección en el segundo año fue del 72 % frente a cualquier gastroenteritis por rotavirus, del 86 % frente a la grave y del 92 % frente a la hospitalización.",
+      "r": [
+       "aep35"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Puede causar invaginación intestinal (un trozo de intestino se mete dentro de otro; se trata en el hospital): de 1 a 5 casos por cada 100.000 vacunados según el manual de la AEP.",
+      "r": [
+       "aep35"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Rotarix: hasta 6 casos adicionales por cada 100.000 lactantes, sobre una incidencia habitual de 25 a 101 por 100.000 lactantes al año, sobre todo en los 7 días siguientes a la vacunación.",
+      "r": [
+       "ft_rotarix"
+      ]
+     }
+    ],
+    "balance": [
+     {
+      "t": "La AEP hace la cuenta para España, con 350.000 nacimientos al año: la vacunación supondría de 4 a 16 invaginaciones al año, frente a 4.122 hospitalizaciones y 13.200 visitas a urgencias evitadas. Esta comparación sí es directa: ambas cifras son para los mismos niños y el mismo año.",
+      "r": [
+       "aep35"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "vac",
+      "a": 16700,
+      "b": 16700,
+      "t": "Invaginación intestinal (Rotarix: hasta 6 por 100.000)",
+      "r": [
+       "ft_rotarix"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 20000,
+      "b": 100000,
+      "t": "Invaginación intestinal (AEP: 1-5 por 100.000)",
+      "r": [
+       "aep35"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "«Tortugas hasta el final» critica que en el ensayo de Rotarix el «placebo» llevaba todos los componentes de la vacuna menos el virus. «Desvaneciendo ilusiones» recuerda que en 2009 se encontró un circovirus porcino en las dos vacunas del rotavirus; no se ha demostrado que cause enfermedad en personas.",
+      "r": [
+       "tortugas",
+       "desv"
+      ],
+      "deb": [
+       "placebo",
+       "contaminacion"
+      ],
+      "ing": []
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la vacuna del rotavirus, por boca, a partir de las 6 semanas de vida.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "Sobre el riesgo de invaginación, el manual de la AEP concluye que, si existiera, sería como mucho de un caso por 100.000 vacunados, «siendo el beneficio/riesgo claramente favorable para la vacunación».",
+      "r": [
+       "aep3"
+      ]
+     }
+    ],
+    "pend": [
+     "Muertes por rotavirus en España: no las hemos encontrado en el manual de la AEP. Por eso el gráfico no tiene dato de la enfermedad."
+    ]
+   },
+   {
+    "id": "sarampion",
+    "h": "Sarampión",
+    "enf": [
+     {
+      "t": "Una de cada 3.000 personas que enferman muere y una de cada 1.000 sufre una encefalitis, que puede dejar secuelas neurológicas. En 1 de cada 100.000 casos aparece años después una panencefalitis esclerosante subaguda, progresiva y mortal.",
+      "r": [
+       "aep37"
+      ]
+     },
+     {
+      "t": "Las complicaciones son más frecuentes en menores de 5 años y en mayores de 30. El sarampión también debilita el sistema inmunitario.",
+      "r": [
+       "who_sar"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "En septiembre de 2025 la OMS dejó de considerar a España libre de transmisión endémica del sarampión, por el repunte de casos de 2024, la bajada de coberturas y el aumento de casos importados. En 2024 hubo más de 200 casos, la mayoría importados.",
+      "r": [
+       "aep37"
+      ]
+     },
+     {
+      "t": "En el mundo se estiman 72.000 muertes por sarampión en 2025, sobre todo en menores de 5 años no vacunados o sin la pauta completa.",
+      "r": [
+       "who_sar"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Revisión Cochrane de 2021: la efectividad para prevenir el sarampión es del 95 % con una dosis y del 96 % con dos (certeza moderada).",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "Para impedir la transmisión hace falta una cobertura completa igual o superior al 95 %.",
+      "r": [
+       "aep37"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Revisión Cochrane de 2021 (138 estudios): la triple vírica, sola o con la varicela, se asocia a convulsiones febriles. El riesgo atribuible a la vacuna se estima entre 1 de cada 1.700 y 1 de cada 1.150 dosis. Para comparar, la revisión recuerda que entre el 2 y el 4 % de los niños sanos tienen al menos una convulsión febril antes de los 5 años.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "La misma revisión encuentra asociación con la púrpura trombocitopénica idiopática (bajada de plaquetas): alrededor de 1 caso por cada 40.000 dosis, y añade que el riesgo tras la infección natural es mayor.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "No encuentra asociación con encefalitis o encefalopatía, autismo, retraso cognitivo, diabetes tipo 1, asma, leucemia ni esclerosis múltiple. Sobre la enfermedad inflamatoria intestinal dice que las pruebas son insuficientes para decidir. La meningitis aséptica se asocia a vacunas con las cepas de paperas Urabe y Leningrado-Zagreb, pero no a las de cepa Jeryl Lynn.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Priorix: se ha notificado encefalitis con una frecuencia inferior a 1 caso por cada 10 millones de dosis; las convulsiones febriles son raras.",
+      "r": [
+       "ft_priorix"
+      ]
+     },
+     {
+      "t": "Con la vacuna tetravírica (sarampión, rubeola, paperas y varicela en una sola inyección), las convulsiones febriles son más frecuentes por debajo de los 2 años; por eso se recomienda poner la primera dosis por separado (triple vírica y varicela) en menores de 2 años.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 1000,
+      "b": 1000,
+      "t": "Encefalitis si enferma",
+      "r": [
+       "aep37"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 3000,
+      "b": 3000,
+      "t": "Muerte si enferma",
+      "r": [
+       "aep37"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 100000,
+      "b": 100000,
+      "t": "Panencefalitis esclerosante subaguda",
+      "r": [
+       "aep37"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1150,
+      "b": 1700,
+      "t": "Convulsión febril por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 40000,
+      "b": 40000,
+      "t": "Bajada de plaquetas (PTI) por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000000,
+      "b": 0,
+      "t": "Encefalitis notificada tras Priorix (por dosis)",
+      "r": [
+       "ft_priorix"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "«Desvaneciendo ilusiones» sostiene que las madres vacunadas pasan menos anticuerpos a sus bebés. Está confirmado; los estudios concluyen que hay que proteger a los bebés vacunando a tiempo.",
+      "r": [
+       "desv",
+       "leuridan2010"
+      ],
+      "deb": [
+       "sarampion"
+      ],
+      "ing": []
+     },
+     {
+      "t": "«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Debates.",
+      "r": [
+       "tortugas"
+      ],
+      "deb": [
+       "epidemiologia"
+      ],
+      "ing": [
+       "celulashumanas",
+       "gelatina"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
+      "r": [
+       "calendario"
+      ]
+     },
+     {
+      "t": "Los autores de la revisión Cochrane concluyen que la evidencia sobre seguridad y efectividad apoya su uso en vacunación masiva, y que hacen falta más datos sobre si la protección disminuye con el tiempo.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     }
+    ],
+    "pend": [
+     "Casos de sarampión en España en 2025 y 2026: el manual no da la cifra; el Centro Nacional de Epidemiología no se ha consultado.",
+     "El manual de la AEP dice en otro párrafo que España mantiene el estatus de eliminación en 2026, lo que contradice el párrafo citado. Damos la fecha y la fuente de la pérdida del estatus."
+    ]
+   },
+   {
+    "id": "rubeola",
+    "h": "Rubeola",
+    "enf": [
+     {
+      "t": "En niños suele ser leve. El peligro está en el embarazo: si una mujer se infecta al principio de la gestación, hay un 90 % de probabilidades de que el virus pase al feto, con riesgo de aborto, muerte fetal o síndrome de rubéola congénita (sordera, defectos oculares, cardiopatías, retraso del desarrollo).",
+      "r": [
+       "who_rub"
+      ]
+     },
+     {
+      "t": "Antes de la vacuna, nacían con síndrome de rubéola congénita 4 de cada 1.000 nacidos vivos.",
+      "r": [
+       "who_rub"
+      ]
+     },
+     {
+      "t": "La encefalitis aparece en aproximadamente 1 de cada 6.000 casos, según la ficha técnica de Priorix.",
+      "r": [
+       "ft_priorix"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "La transmisión endémica se considera eliminada y, desde 2013, los casos confirmados son excepcionales. El segundo estudio nacional de seroprevalencia mostró inmunidad superior al 95 % en casi todas las edades.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Más del 95 % de las personas sin anticuerpos los desarrolla tras una dosis, y más del 99 % tras la segunda.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Revisión Cochrane de 2021 (138 estudios): la triple vírica, sola o con la varicela, se asocia a convulsiones febriles. El riesgo atribuible a la vacuna se estima entre 1 de cada 1.700 y 1 de cada 1.150 dosis. Para comparar, la revisión recuerda que entre el 2 y el 4 % de los niños sanos tienen al menos una convulsión febril antes de los 5 años.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "La misma revisión encuentra asociación con la púrpura trombocitopénica idiopática (bajada de plaquetas): alrededor de 1 caso por cada 40.000 dosis, y añade que el riesgo tras la infección natural es mayor.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "No encuentra asociación con encefalitis o encefalopatía, autismo, retraso cognitivo, diabetes tipo 1, asma, leucemia ni esclerosis múltiple. Sobre la enfermedad inflamatoria intestinal dice que las pruebas son insuficientes para decidir. La meningitis aséptica se asocia a vacunas con las cepas de paperas Urabe y Leningrado-Zagreb, pero no a las de cepa Jeryl Lynn.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Priorix: se ha notificado encefalitis con una frecuencia inferior a 1 caso por cada 10 millones de dosis; las convulsiones febriles son raras.",
+      "r": [
+       "ft_priorix"
+      ]
+     },
+     {
+      "t": "Con la vacuna tetravírica (sarampión, rubeola, paperas y varicela en una sola inyección), las convulsiones febriles son más frecuentes por debajo de los 2 años; por eso se recomienda poner la primera dosis por separado (triple vírica y varicela) en menores de 2 años.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 1.11,
+      "b": 1.11,
+      "t": "El virus pasa al feto si la madre se infecta al principio del embarazo (90 %)",
+      "r": [
+       "who_rub"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 6000,
+      "b": 6000,
+      "t": "Encefalitis si enferma",
+      "r": [
+       "ft_priorix"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1150,
+      "b": 1700,
+      "t": "Convulsión febril por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 40000,
+      "b": 40000,
+      "t": "Bajada de plaquetas (PTI) por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000000,
+      "b": 0,
+      "t": "Encefalitis notificada tras Priorix (por dosis)",
+      "r": [
+       "ft_priorix"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales y las de los estudios sobre la triple vírica; algunos virus de la triple vírica se cultivan en células humanas (ver la ficha de cada vacuna).",
+      "r": [],
+      "deb": [
+       "epidemiologia"
+      ],
+      "ing": [
+       "celulashumanas"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "parotiditis",
+    "h": "Paperas (parotiditis)",
+    "enf": [
+     {
+      "t": "La complicación más frecuente fuera de las glándulas salivales es la meningitis aséptica (5 %). La inflamación de los testículos (orquitis) supera el 25 % después de la pubertad; la esterilidad tras ella es excepcional.",
+      "r": [
+       "aep32"
+      ]
+     },
+     {
+      "t": "La encefalitis aparece en 2-4 de cada 1.000 casos, según la ficha técnica de Priorix.",
+      "r": [
+       "ft_priorix"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "La incidencia bajó de 748 casos por 100.000 habitantes en 1984 a menos de 10. En 2023 España declaró 553 casos, uno de los tres países europeos con más.",
+      "r": [
+       "aep32"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Revisión Cochrane: con vacunas de cepa Jeryl Lynn, la efectividad frente a las paperas es del 72 % con una dosis y del 86 % con dos (certeza moderada).",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "Es el componente menos eficaz de la triple vírica: en estudios de campo, alrededor del 80 % con una sola dosis.",
+      "r": [
+       "aep32"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Revisión Cochrane de 2021 (138 estudios): la triple vírica, sola o con la varicela, se asocia a convulsiones febriles. El riesgo atribuible a la vacuna se estima entre 1 de cada 1.700 y 1 de cada 1.150 dosis. Para comparar, la revisión recuerda que entre el 2 y el 4 % de los niños sanos tienen al menos una convulsión febril antes de los 5 años.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "La misma revisión encuentra asociación con la púrpura trombocitopénica idiopática (bajada de plaquetas): alrededor de 1 caso por cada 40.000 dosis, y añade que el riesgo tras la infección natural es mayor.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "No encuentra asociación con encefalitis o encefalopatía, autismo, retraso cognitivo, diabetes tipo 1, asma, leucemia ni esclerosis múltiple. Sobre la enfermedad inflamatoria intestinal dice que las pruebas son insuficientes para decidir. La meningitis aséptica se asocia a vacunas con las cepas de paperas Urabe y Leningrado-Zagreb, pero no a las de cepa Jeryl Lynn.",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Priorix: se ha notificado encefalitis con una frecuencia inferior a 1 caso por cada 10 millones de dosis; las convulsiones febriles son raras.",
+      "r": [
+       "ft_priorix"
+      ]
+     },
+     {
+      "t": "Con la vacuna tetravírica (sarampión, rubeola, paperas y varicela en una sola inyección), las convulsiones febriles son más frecuentes por debajo de los 2 años; por eso se recomienda poner la primera dosis por separado (triple vírica y varicela) en menores de 2 años.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 20,
+      "b": 20,
+      "t": "Meningitis aséptica si enferma (5 %)",
+      "r": [
+       "aep32"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 4,
+      "b": 4,
+      "t": "Orquitis tras la pubertad (más del 25 %)",
+      "r": [
+       "aep32"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 250,
+      "b": 500,
+      "t": "Encefalitis si enferma (2-4 por 1.000)",
+      "r": [
+       "ft_priorix"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1150,
+      "b": 1700,
+      "t": "Convulsión febril por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 40000,
+      "b": 40000,
+      "t": "Bajada de plaquetas (PTI) por la triple vírica (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 10000000,
+      "b": 0,
+      "t": "Encefalitis notificada tras Priorix (por dosis)",
+      "r": [
+       "ft_priorix"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales y las de los estudios sobre la triple vírica.",
+      "r": [],
+      "deb": [
+       "epidemiologia"
+      ],
+      "ing": [
+       "gelatina"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "varicela",
+    "h": "Varicela",
+    "enf": [
+     {
+      "t": "Suele ser benigna, pero las complicaciones son frecuentes (2-6 %). Antes de vacunar había en España unas 1.000-1.500 hospitalizaciones y 5-6 muertes al año relacionadas con la varicela.",
+      "r": [
+       "aep41"
+      ]
+     },
+     {
+      "t": "Si la madre la pasa entre 5 días antes y 2 días después del parto, el 15-30 % de los recién nacidos tiene varicela neonatal, habitualmente grave y con una mortalidad de hasta el 30 %.",
+      "r": [
+       "aep41"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "Con la vacunación infantil en dos dosis desde 2016, los casos bajaron de 300-600 por 100.000 habitantes a menos de 20 desde 2020. Hoy la mayoría de los casos son en vacunados y muy leves.",
+      "r": [
+       "aep41"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Una dosis tiene una efectividad del 81-83 % frente a cualquier forma y del 95-100 % frente a las moderadas y graves; con dos dosis, del 92-95 % frente a cualquier forma.",
+      "r": [
+       "aep41"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Las reacciones son en general leves y aparecen en el 5-35 % de los vacunados: dolor o enrojecimiento local, y a veces fiebre o un exantema leve. Es muy raro que un niño sano vacunado contagie el virus de la vacuna.",
+      "r": [
+       "aep41"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Varivax: en los ensayos, el herpes zóster tras la vacuna fue de al menos 14 casos por 100.000 personas-año, frente a 77 tras la varicela natural; todos leves.",
+      "r": [
+       "ft_varivax"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Varilrix: se ha observado encefalitis tras vacunas de virus vivos de la varicela, con desenlaces mortales en algunos casos, sobre todo en personas inmunodeprimidas. No da frecuencia.",
+      "r": [
+       "ft_varilrix"
+      ]
+     },
+     {
+      "t": "Si se pone junto a la triple vírica, aplica el riesgo de convulsiones febriles de la revisión Cochrane (entre 1 de cada 1.700 y 1 de cada 1.150 dosis).",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 17,
+      "b": 50,
+      "t": "Complicaciones si enferma (2-6 %)",
+      "r": [
+       "aep41"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 1150,
+      "b": 1700,
+      "t": "Convulsión febril con triple vírica + varicela (por dosis)",
+      "r": [
+       "dipietrantonj2021"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales. El virus de la vacuna se cultiva en células humanas (MRC-5) y algunas presentaciones llevan gelatina.",
+      "r": [],
+      "deb": [],
+      "ing": [
+       "celulashumanas",
+       "gelatina"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye la varicela a los 15 meses y a los 3-4 años, y a los 12 años en quien no la pasó ni se vacunó.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": []
+   },
+   {
+    "id": "vph",
+    "h": "Virus del papiloma humano (VPH)",
+    "enf": [
+     {
+      "t": "En España hay unos 2.000 casos de cáncer de cuello de útero y 739 muertes al año. Alrededor del 70 % los causan los tipos 16 y 18 del VPH.",
+      "r": [
+       "aep42"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "España tiene unas de las tasas de cáncer de cuello de útero más bajas de Europa: 7,1 casos y 3,1 muertes por 100.000 mujeres al año.",
+      "r": [
+       "aep42"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "En los ensayos, la vacuna nonavalente tuvo una eficacia del 94,4 % frente a las lesiones precancerosas CIN2+ por los tipos de la vacuna y del 100 % frente a CIN3.",
+      "r": [
+       "aep42"
+      ]
+     },
+     {
+      "t": "Revisión Cochrane (26 ensayos): en chicas y mujeres de 15 a 26 años sin VPH de alto riesgo, la vacuna reduce las lesiones CIN2+ por VPH 16/18 de 164 a 2 por cada 10.000 (certeza alta). Los ensayos no fueron lo bastante largos para medir el cáncer. Todos menos uno los financió el fabricante.",
+      "r": [
+       "arbyn2018"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Revisión Cochrane: los efectos adversos graves fueron similares con la vacuna y en el grupo control (669 frente a 656 por cada 10.000). Hubo 14 muertes por cada 10.000 con vacuna y 11 en el grupo control (diferencia no significativa, certeza baja), más en mujeres mayores de 25 años; se juzgó que no estaban relacionadas con la vacuna.",
+      "r": [
+       "arbyn2018"
+      ]
+     },
+     {
+      "t": "Ficha técnica de Gardasil 9: tras su comercialización se han notificado reacciones anafilácticas, púrpura trombocitopénica, encefalomielitis aguda diseminada y síndrome de Guillain-Barré, con frecuencia no conocida.",
+      "r": [
+       "ft_gardasil9"
+      ]
+     },
+     {
+      "t": "Como con otras vacunas en adolescentes, puede haber desmayos (síncope vasovagal); se recomienda quedarse sentado 15 minutos. Según la AEP, la evidencia acumulada ha descartado una relación causal con enfermedades autoinmunes, neurológicas y otras.",
+      "r": [
+       "aep42"
+      ]
+     }
+    ],
+    "balance": [
+     {
+      "t": "En los mismos ensayos (por cada 10.000 mujeres de 15-26 años sin VPH de alto riesgo): lesiones precancerosas CIN2+ por VPH 16/18, 164 sin vacuna y 2 con vacuna; efectos adversos graves de cualquier causa, 656 sin vacuna y 669 con vacuna (estos últimos, en todas las edades).",
+      "r": [
+       "arbyn2018"
+      ]
+     }
+    ],
+    "cmp": [],
+    "crit": [
+     {
+      "t": "Hay revisiones que discuten si el aluminio de estas vacunas tiene que ver con algunos síntomas notificados; lo explicamos en la ficha del aluminio.",
+      "r": [],
+      "deb": [],
+      "ing": [
+       "aluminio"
+      ]
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye una dosis a los 12 años, para chicos y chicas, y rescate hasta los 18 años.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": [
+     "Riesgo de cáncer por persona infectada («1 de cada X»): no lo hemos encontrado en las fuentes consultadas; por eso esta ficha usa la comparación de los ensayos en lugar del gráfico."
+    ]
+   },
+   {
+    "id": "vrs",
+    "h": "Virus respiratorio sincitial (VRS) en bebés",
+    "enf": [
+     {
+      "t": "En España, más del 80 % de los niños menores de un año se exponen al VRS, y las tasas de hospitalización rondan el 2 % en el primer año, con uso frecuente de oxígeno y ventilación mecánica.",
+      "r": [
+       "aep43"
+      ]
+     }
+    ],
+    "esp": [
+     {
+      "t": "España vigila el VRS con el sistema centinela SiVIRA desde la temporada 2021-2022.",
+      "r": [
+       "aep43"
+      ]
+     }
+    ],
+    "logra": [
+     {
+      "t": "Lo que se pone a los bebés (nirsevimab, Beyfortus) no es una vacuna sino un anticuerpo ya hecho. En el ensayo, redujo un 70,1 % las infecciones respiratorias por VRS atendidas por el médico y un 78,4 % las hospitalizaciones (0,8 % frente a 4,1 %).",
+      "r": [
+       "aep43"
+      ]
+     },
+     {
+      "t": "En Galicia (NIRSE-GAL), con un 94,4 % de bebés inmunizados, las hospitalizaciones por infección respiratoria por VRS bajaron un 85,9 % en la primera temporada frente a temporadas anteriores. El estudio lo financiaron Sanofi y AstraZeneca.",
+      "r": [
+       "razzini2026"
+      ]
+     },
+     {
+      "t": "Un metaanálisis de 27 estudios en condiciones reales encuentra que los bebés con nirsevimab tienen menos hospitalizaciones por VRS (odds ratio 0,17) y menos ingresos en UCI (0,19), pero no estancias más cortas.",
+      "r": [
+       "sumsuzzman2025"
+      ]
+     }
+    ],
+    "riesgo": [
+     {
+      "t": "Ficha técnica de Beyfortus (2.966 lactantes): lo más frecuente fue la erupción (0,7 %), la fiebre (0,5 %) y las reacciones en el lugar de la inyección (0,3 %), no graves. La hipersensibilidad figura con frecuencia no conocida.",
+      "r": [
+       "ft_beyfortus"
+      ]
+     },
+     {
+      "t": "En el ensayo, los eventos adversos fueron similares con nirsevimab y con placebo, sin reacciones de hipersensibilidad notables.",
+      "r": [
+       "aep43"
+      ]
+     }
+    ],
+    "cmp": [
+     {
+      "l": "enf",
+      "a": 50,
+      "b": 50,
+      "t": "Hospitalización en el primer año (≈2 % de todos los bebés)",
+      "r": [
+       "aep43"
+      ]
+     },
+     {
+      "l": "vac",
+      "a": 143,
+      "b": 143,
+      "t": "Erupción leve con Beyfortus (0,7 %, no grave)",
+      "r": [
+       "ft_beyfortus"
+      ]
+     }
+    ],
+    "crit": [
+     {
+      "t": "Aplican las críticas generales sobre los ensayos y la farmacovigilancia.",
+      "r": [],
+      "deb": [
+       "placebo",
+       "notificacion"
+      ],
+      "ing": []
+     }
+    ],
+    "of": [
+     {
+      "t": "El calendario común 2026 incluye una dosis del anticuerpo a los nacidos entre el 1 de abril y el 31 de marzo del año siguiente, en menores de 6 meses, antes y durante la temporada de VRS.",
+      "r": [
+       "calendario"
+      ]
+     }
+    ],
+    "pend": [
+     "El dato de hospitalización es para todos los bebés en su primer año, no solo para los que se infectan."
+    ]
+   }
+  ],
+  "pend": [
+   "Datos de los adultos (gripe, COVID-19, herpes zóster y VRS en mayores): segunda tanda, todavía no incluida."
+  ]
+ }
 }

@@ -77,6 +77,7 @@ ref('gadad2015', 'Gadad BS y otros (entre ellos Hewitson L y Sackett GP), 2015. 
 
 import os as _os
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'rb_data.py'), encoding='utf-8').read())
 
 def P(titulo, peso, texto, refs):
     for r in refs:
@@ -330,6 +331,7 @@ out = {
  'debates': DEB,
  'librosNota': LIBROS_NOTA,
  'noIncluido': NO_INCLUIDO,
+ 'rb': {'intro': RB_INTRO, 'caveat': RB_CAVEAT, 'general': RB_GENERAL, 'cierre': RB_CIERRE, 'items': RB, 'pend': RB_PEND},
 }
 # Comprobación: todas las referencias usadas existen y todas las definidas se usan
 used = set()
@@ -341,10 +343,19 @@ for d in DEB:
     for sec in ('libro', 'comp', 'web', 'otros'):
         for it in d.get(sec, []):
             used.update(it['r'])
+for it in RB_INTRO + RB_GENERAL:
+    used.update(it['r'])
+for c in RB:
+    for sec in ('enf', 'esp', 'logra', 'riesgo', 'balance', 'crit', 'of', 'cmp'):
+        for it in c.get(sec, []):
+            used.update(it['r'])
 unused = set(R) - used
 assert not unused, unused
 SHORT={'lamerato2020':'Lamerato y otros (borrador)','henryford2025':'Henry Ford Health 2025','sciencefeedback2025':'Science Feedback 2025','michiganpublic2025':'Michigan Public 2025','tortugas':'Tortugas hasta el final','desv':'Desvaneciendo ilusiones','tortugasrefs':'Referencias de «Tortugas»','fichas':'Fichas técnicas (CIMA)','calendario':'Calendario 2026','iom2011':'IOM 2011','iom2013':'IOM 2013','mmwr1999':'CDC 1999','vanpanhuis2013':'van Panhuis 2013','ruizpalacios2006':'Ruiz-Palacios 2006','vygen2020':'Vygen-Bonnet 2020','mcgirr2015':'McGirr 2015','mckeever2004':'McKeever 2004','mckinlay1977':'McKinlay 1977','destefano2013':'DeStefano 2013','grimaldi2014':'Grimaldi-Bensouda 2014','fda':'FDA','aep1':'AEP, manual cap. 1','aep3':'AEP, manual cap. 3','min_tio':'Ministerio de Sanidad','dosreis2026':'Dos Reis 2026','sipahi2025':'Sipahi Cimen 2025','olshansky2017':'Olshansky y Hayflick 2017'}
 import re as _re
+SHORT.update(FT_SHORT)
+SHORT.update({'aep%d'%n:'AEP, manual cap. %d'%n for n in (21,27,29,30,31,32,33,35,36,37,38,39,41,42,43)})
+SHORT.update({'who_hepb':'OMS 2026 (hepatitis B)','who_rub':'OMS 2026 (rubéola)','who_sar':'OMS 2026 (sarampión)','dipietrantonj2021':'Di Pietrantonj 2021 (Cochrane)','arbyn2018':'Arbyn 2018 (Cochrane)'})
 for k,v in R.items():
     m=_re.match(r'([a-z]+)(\d{4})$',k)
     v['s']=SHORT.get(k) or (m.group(1).capitalize()+' '+m.group(2))
