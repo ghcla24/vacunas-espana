@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartilla de vacunas España</title>
+<meta name="claude:search" content="Guía en español del calendario común de vacunación de España por edades, con una ficha por cada vacuna comercial: enfermedades que previene, ingredientes, efectos secundarios con su frecuencia y contraindicaciones, tomados de la ficha técnica y el prospecto oficiales de CIMA. Tiene buscador y comparador de ingredientes como aluminio, polisorbato 80 o formaldehído. Se parece a una cartilla de vacunación con sellos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday public-health guide: calm, clear, trustworthy
+   IDEA a vaccination booklet (cartilla): ages as large hanging tabs, each vaccine a stamped entry
+   PICTURE the calendar itself, ages hanging on the left, vaccine stamps on the right
+   COLOUR white paper, ink navy, cobalt cover band, stamp red for warnings, warm yellow highlighter
+   TYPE Public Sans 800 for titles + Public Sans for text
+   LAYOUT title band, sticky search + tabs, then content in one column up to 880px; same on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1420);--ink:light-dark(#14213a,#e8edf6);--soft:light-dark(#5a6680,#a7b2c7);--line:light-dark(#dde2ec,#26324a);--cob:light-dark(#1f47c4,#7f9cff);--band:light-dark(#1f47c4,#152a66);--paper:light-dark(#f5f7fc,#141e30);--red:light-dark(#c0262d,#ff7d7d);--redbg:light-dark(#fdecec,#3a1518);--hl:light-dark(#fff1a8,#5a4a00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob)}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(16px,4vw)}
+header{background:var(--band);color:#fff;padding:28px 0 22px}
+header h1{font-size:clamp(30px,6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;font-weight:800;text-wrap:balance}
+header p{margin:0;max-width:62ch;opacity:.92}
+.warn{background:var(--redbg);border-left:5px solid var(--red);padding:12px 14px;margin:16px 0 0;border-radius:6px;color:var(--ink)}
+.warn b{color:var(--red)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bar input{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.bar input:focus{outline:none;border-color:var(--cob)}
+nav{display:flex;gap:2px;overflow-x:auto;margin-top:4px}
+nav a{flex:none;padding:10px 10px;font-size:15px;text-decoration:none;color:var(--soft);font-weight:600;border-bottom:3px solid transparent;min-height:44px}
+nav a.on{color:var(--ink);border-color:var(--cob)}
+main{padding:20px 0 60px}
+h2{font-size:28px;line-height:1.1;margin:8px 0 12px;letter-spacing:-.01em}
+h3{font-size:20px;margin:28px 0 8px}
+.muted{color:var(--soft);font-size:14px}
+.age{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 18px;border-top:1px solid var(--line);padding:16px 0}
+.age .t{font-weight:800;font-size:22px;line-height:1.1;color:var(--cob)}
+.age .t small{display:block;font-size:13px;font-weight:600;color:var(--soft);margin-top:4px}
+.stamp{border:2px solid var(--cob);border-radius:10px;padding:10px 12px;margin:0 0 10px;background:var(--paper)}
+.stamp b{display:block}
+.stamp p{margin:4px 0 6px;font-size:15px}
+.stamp .ls a{display:inline-block;margin:2px 8px 2px 0;font-size:14px;font-weight:600}
+@media(max-width:600px){header{padding:20px 0 16px}header p{font-size:15px}.warn{font-size:15px;padding:10px 12px}.age{grid-template-columns:1fr}.age .t{margin-bottom:8px}}
+.grp{margin:22px 0 6px;font-size:14px;font-weight:700;color:var(--soft)}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:var(--bg)}
+.card:hover,.card:focus{border-color:var(--cob)}
+.card b{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--paper);border:1px solid var(--line);white-space:nowrap}
+.chip.k{background:var(--hl);border-color:transparent}
+button.chip{font:inherit;font-size:14px;padding:8px 12px;cursor:pointer;color:var(--ink);min-height:40px}
+button.chip.on{background:var(--cob);color:#fff;border-color:var(--cob)}
+.sub{display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:0 0 6px}
+.sub a{flex:none;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:99px;text-decoration:none}
+section.s{border-top:2px solid var(--ink);margin-top:26px;padding-top:6px}
+.txt p{margin:6px 0}.txt p.h{font-weight:700;margin-top:14px}.txt ul{margin:4px 0 8px;padding-left:22px}
+mark.fq{background:var(--hl);color:inherit;padding:0 3px;border-radius:3px;font-weight:700}
+.urg{background:var(--redbg);border-left:5px solid var(--red);padding:10px 14px;border-radius:6px}
+.urg li{margin:4px 0}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--soft)}
+td.q{white-space:nowrap}
+.na{color:var(--soft);font-style:italic}
+.src{font-size:13px;color:var(--soft)}
+.ev{border-left:3px solid var(--cob);padding:6px 10px;margin:6px 0;background:var(--paper);border-radius:4px;font-size:15px}
+.back{display:inline-block;margin:4px 0 8px;font-weight:600;min-height:44px;padding-top:10px}
+.box{background:var(--paper);border-radius:10px;padding:12px 14px;margin:10px 0}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--soft)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700;font-size:13px;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.view{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Vacunas del calendario en España</h1>
+<p>Qué vacunas tocan a cada edad y qué lleva cada una: ingredientes, efectos secundarios y cuándo no ponerla. Datos tomados de las fuentes oficiales (Ministerio de Sanidad y CIMA de la AEMPS).</p>
+</div></header>
+<div class="wrap"><div class="warn" role="note"><b>Aviso:</b> esta web es solo informativa y <b>no sustituye la consulta con tu médico, enfermera o farmacéutico</b>. Ante cualquier duda o síntoma, consulta a un profesional sanitario. En caso de urgencia, llama al 112.</div></div>
+<div class="bar"><div class="wrap">
+<label for="q" class="sr">Buscar vacuna, enfermedad o ingrediente</label>
+<input id="q" type="search" placeholder="Ej.: aluminio, sarampión, Gardasil, polisorbato" autocomplete="off">
+<nav id="nav"><a href="#calendario">Calendario</a><a href="#vacunas">Vacunas</a><a href="#ingredientes">Ingredientes</a><a href="#fuentes">Fuentes</a></nav>
+</div></div>
+<main class="wrap"><div id="app" class="view"><p id="load">Cargando datos oficiales…</p></div></main>
+<footer><div class="wrap">Calendario: «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026», aprobado por el Consejo Interterritorial del SNS el 12 de diciembre de 2025. Fichas técnicas y prospectos: CIMA (AEMPS), consultados el 8 de diciembre de 2026. Esta web no sustituye la consulta con un profesional sanitario.</div></footer>
+<script>
+{
+const MIN='https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/';
+const CAL_PDF=MIN+'calendario/docs/CalendarioVacunacion_Todalavida.pdf';
+const CCAA=MIN+'calendario/calendario/Calendario_CCAA.htm';
+const HEX={n:'Hexavalente (6 en 1)',g:['hexavalente'],t:'Difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B. Es importante ponerla a tiempo a los 2, 4 y 11 meses.'};
+const VNC={n:'Neumococo (VNC)',g:['neumococo'],t:'A partir de los 2 meses. Pauta según la ficha técnica de la vacuna utilizada.'};
+const CAL=[
+{e:'Embarazo',s:'Prenatal',i:[{n:'Tosferina, difteria y tétanos (dTpa)',g:['dtpa'],t:'1 dosis en cada embarazo a partir de la semana 27 de gestación, preferentemente en las semanas 27 o 28.'},{n:'Gripe',g:['gripe'],t:'En cada temporada, 1 dosis en cualquier trimestre del embarazo. También en el puerperio (hasta 6 meses tras el parto) si no se vacunó en el embarazo.'},{n:'COVID-19',g:['covid'],t:'En cada temporada, en cualquier trimestre del embarazo.'}]},
+{e:'0 meses',s:'Recién nacidos',i:[{n:'VRS (bronquiolitis): anticuerpo monoclonal',g:['vrsmab'],t:'1 dosis a los nacidos entre el 1 de abril y el 31 de marzo del año siguiente, en menores de 6 meses, antes y durante la temporada de VRS. Los nacidos de octubre a marzo, muy pronto, preferiblemente en las primeras 24-48 horas de vida.'},{n:'Hepatitis B (solo en casos concretos)',g:['hb'],t:'Hijos/as de madres con AgHBs positivo, o no vacunadas y sin cribado: pauta 0, 2, 4 y 11 meses, la primera dosis en las primeras 24 horas junto con inmunoglobulina anti-HB.'}]},
+{e:'2 meses',i:[HEX,VNC,{n:'Meningococo B',g:['menb'],t:'Es muy importante ponerla a tiempo a los 2 y 4 meses.'},{n:'Rotavirus',g:['rotavirus'],t:'Por boca, a partir de las 6 semanas de vida. Pauta según la ficha técnica de la vacuna utilizada.'}]},
+{e:'4 meses',i:[HEX,VNC,{n:'Meningococo B',g:['menb'],t:'Segunda dosis.'},{n:'Meningococo C',g:['menc'],t:'Primera dosis.'}]},
+{e:'6 meses',s:'De 6 a 59 meses',i:[{n:'Gripe',g:['gripe'],t:'1 dosis en cada temporada.'}]},
+{e:'11 meses',i:[HEX,VNC]},
+{e:'12 meses',i:[{n:'Triple vírica (sarampión, rubeola, paperas)',g:['tv'],t:'Primera dosis.'},{n:'Meningococo B',g:['menb'],t:'Dosis de refuerzo.'},{n:'Meningococo C',g:['menc'],t:'Dosis de refuerzo.'}]},
+{e:'15 meses',i:[{n:'Varicela',g:['varicela'],t:'Primera dosis.'}]},
+{e:'3-4 años',i:[{n:'Triple vírica',g:['tv'],t:'Segunda dosis.'},{n:'Varicela',g:['varicela'],t:'Segunda dosis.'}]},
+{e:'6 años',i:[{n:'Difteria, tétanos, tosferina y polio (DTPa/VPI)',g:['dtpavpi','dtpa'],t:'A quienes se vacunaron a los 2, 4 y 11 meses. Quienes recibieron 4 dosis (2, 4, 6 y 18 meses) reciben dTpa sin polio.'}]},
+{e:'12 años',i:[{n:'Meningococo ACWY',g:['menacwy'],t:'1 dosis a quienes no la hayan recibido a partir de los 10 años.'},{n:'Virus del papiloma humano (VPH)',g:['vph'],t:'1 dosis a niños y niñas.'},{n:'Varicela (si no se pasó ni se vacunó)',g:['varicela'],t:'2 dosis separadas al menos 4 semanas (mejor 8), o completar la pauta si solo se recibió una.'}]},
+{e:'14 años',i:[{n:'Tétanos y difteria (Td)',g:['td'],t:'Dosis de refuerzo.'}]},
+{e:'15-18 años',s:'Rescate si falta',i:[{n:'Meningococo ACWY',g:['menacwy'],t:'Vacunación de adolescentes no vacunados hasta los 18 años.'},{n:'VPH',g:['vph'],t:'Mujeres y hombres no vacunados hasta los 18 años (incluidos), 1 dosis.'},{n:'Hepatitis B',g:['hb'],t:'No vacunados hasta los 18 años: 3 dosis (pauta 0, 1 y 6 meses).'}]},
+{e:'19-64 años',s:'Adultos',i:[{n:'Tétanos y difteria (Td)',g:['td'],t:'Revisar el estado de vacunación y, si hace falta, completar hasta 5 dosis.'},{n:'Triple vírica',g:['tv'],t:'Personas sin vacunación documentada nacidas en España a partir de 1978: 2 dosis separadas al menos 4 semanas (1 si ya recibió una). Contraindicada en embarazadas y personas inmunodeprimidas.'},{n:'Varicela',g:['varicela'],t:'Sin evidencia de inmunidad: análisis de sangre (serología); si es negativo, 2 dosis separadas al menos 4 semanas. Contraindicada en embarazadas y personas inmunodeprimidas.'}]},
+{e:'60 años o más',i:[{n:'Gripe',g:['gripe'],t:'1 dosis en cada temporada.'}]},
+{e:'65 años o más',i:[{n:'Tétanos y difteria (Td)',g:['td'],t:'1 dosis en torno a los 65 años a quienes recibieron 5 dosis en la infancia y adolescencia.'},{n:'Neumococo (VNC)',g:['neumococo'],t:'Se recomienda a partir de los 65 años.'},{n:'Herpes zóster',g:['zoster'],t:'A los 65 años, 2 dosis separadas al menos 8 semanas. Se podrán captar progresivamente las personas de 66 a 80 años, empezando por las que cumplen 80.'},{n:'COVID-19',g:['covid'],t:'1 dosis según la situación epidemiológica: desde los 70 años en la temporada 2025-2026; edad a determinar en 2026-2027.'},{n:'VRS (virus respiratorio sincitial)',g:['vrsvac'],t:'La edad figurará en el documento de recomendaciones de cada temporada.'}]}
+];
+const KEYS=['aluminio','tiomersal','polisorbato80','formaldehido','celulashumanas','huevo','gelatina','antibioticos','latex','escualeno','levadura','albuminahumana','arnm','vivo'];
+const KLAB={aluminio:'Aluminio',tiomersal:'Mercurio (tiomersal)',polisorbato80:'Polisorbato 80',formaldehido:'Formaldehído',celulashumanas:'Células humanas',huevo:'Huevo / pollo',gelatina:'Gelatina',antibioticos:'Antibióticos (trazas)',latex:'Látex',escualeno:'Escualeno',levadura:'Levadura',albuminahumana:'Albúmina humana',arnm:'ARN mensajero',vivo:'Virus vivos atenuados'};
+let D=null,V=[],G={},Q='',KSEL='aluminio';
+const app=document.getElementById('app'),qi=document.getElementById('q');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const FQ=/\b(muy frecuentes?|poco frecuentes?|muy raros?|muy raras?|frecuencia no conocida|frecuentes?|raros?|raras?)\b/gi;
+const fmt=s=>esc(s).replace(FQ,'<mark class="fq">$1</mark>');
+function block(L,hl){if(!L||!L.length)return '<p class="na">Pendiente: no se pudo obtener esta sección.</p>';let h='',ul=0;for(let x of L){x=String(x).trim();if(!x)continue;const f=hl?fmt:esc;if(/^[•\-–·]\s*/.test(x)){x=x.replace(/^[•\-–·]\s*/,'');if(!ul){h+='<ul>';ul=1}h+='<li>'+f(x)+'</li>';continue}if(ul){h+='</ul>';ul=0}const head=x.length<110&&(/:$/.test(x)||!/[.;,)]$/.test(x))&&!/^\d/.test(x);h+='<p'+(head?' class="h"':'')+'>'+f(x)+'</p>'}if(ul)h+='</ul>';return '<div class="txt">'+h+'</div>'}
+const vlink=v=>'<a class="card" href="#vacuna-'+esc(v.id)+'"><b>'+esc(v.nombre)+'</b> <span class="muted">· '+esc(v.lab||'')+'</span><div class="chips">'+v.enf.map(k=>'<span class="chip">'+esc((D.enf[k]||{}).titulo||k)+'</span>').join('')+v.tags.filter(t=>['aluminio','polisorbato80','formaldehido','celulashumanas','huevo'].includes(t.k)).map(t=>'<span class="chip k">'+esc(KLAB[t.k])+'</span>').join('')+'</div></a>';
+function setNav(r){for(const a of document.querySelectorAll('nav a'))a.classList.toggle('on',a.getAttribute('href')==='#'+r)}
+function vCal(){setNav('calendario');return '<h2>Calendario por edades</h2><p>Calendario común del Ministerio de Sanidad para 2026. <b>Puede variar según la comunidad autónoma</b>: cada una fija su propio calendario y decide qué marca de vacuna usa. Consulta el de tu comunidad o pregunta en tu centro de salud.</p><p class="muted"><a href="'+CAL_PDF+'">Calendario oficial (PDF)</a> · <a href="'+CCAA+'">Calendarios de las comunidades autónomas</a></p>'+CAL.map(a=>'<div class="age"><div class="t">'+esc(a.e)+(a.s?'<small>'+esc(a.s)+'</small>':'')+'</div><div>'+a.i.map(it=>'<div class="stamp"><b>'+esc(it.n)+'</b><p>'+esc(it.t)+'</p><div class="ls">'+it.g.flatMap(g=>G[g]||[]).map(v=>'<a href="#vacuna-'+esc(v.id)+'">'+esc(v.nombre)+'</a>').join('')+'</div></div>').join('')+'</div></div>').join('')+'<p class="muted">La edad puede variar ligeramente en los programas que se hacen en los colegios. Bajo cada vacuna aparecen las marcas autorizadas y comercializadas en España según CIMA; tu comunidad usará una de ellas.</p>'}
+function vList(){setNav('vacunas');const gs=[...new Set(V.map(v=>v.grupo))];return '<h2>Fichas de las vacunas</h2><p>'+V.length+' fichas: todas las marcas comercializadas en España (CIMA) para cada vacuna del calendario. Toca una para ver ingredientes, efectos y contraindicaciones.</p>'+gs.map(g=>'<div class="grp" id="grupo-'+esc(g)+'">'+esc(G[g][0].grupoNombre)+'</div>'+G[g].map(vlink).join('')).join('')}
+function search(){const t=norm(Q).split(/\s+/).filter(Boolean);const r=V.filter(v=>t.every(w=>v._s.includes(w)));setNav('');return '<h2>Resultados para «'+esc(Q)+'»</h2><p class="muted">'+r.length+' vacuna'+(r.length===1?'':'s')+'. Busca en nombres, enfermedades, ingredientes y restos de fabricación.</p>'+(r.length?r.map(vlink).join(''):'<p>No hay resultados. Prueba con otra palabra (por ejemplo «aluminio», «gripe» o «huevo»).</p>')}
+function ingTable(v){const rows=v.ingr.map(i=>{const fun=i.tipo==='Principio activo'&&!['beyfortus','enflonsia'].includes(v.id)?'Es el antígeno, que según el Ministerio de Sanidad «prepara a nuestro organismo para reconocer y combatir una determinada enfermedad».':i.fun;return '<tr><td data-l="Tipo">'+esc(i.tipo)+(i.grupo?'<div class="src">'+esc(i.grupo)+'</div>':'')+'</td><td data-l="Componente">'+esc(i.nombre)+'</td><td data-l="Cantidad" class="q">'+esc(i.cant||'')+'</td><td data-l="Para qué sirve">'+(fun?esc(fun):'<span class="na">La ficha técnica no indica su función en la lista de excipientes (6.1).</span>')+'<div class="src">Fuente: '+esc(i.src)+'</div></td></tr>'}).join('');return '<div class="scroll"><table class="stack"><thead><tr><th>Tipo</th><th>Componente</th><th>Cantidad</th><th>Para qué sirve</th></tr></thead><tbody>'+rows+'</tbody></table></div>'}
+function vDet(id){const v=V.find(x=>x.id===id);if(!v)return '<p>Vacuna no encontrada.</p>';setNav('vacunas');const tags=v.tags;const has=k=>tags.find(t=>t.k===k);
+const key=['aluminio','tiomersal','polisorbato80','formaldehido','celulashumanas'].map(k=>{const t=has(k);if(k==='tiomersal'){return '<div class="ev"><b>Mercurio (tiomersal):</b> no figura en la composición de la ficha técnica.'+(v.tioEv.length?' La ficha técnica lo dice expresamente: «'+esc(v.tioEv[0].split('.')[0])+'».':'')+'</div>'}return '<div class="ev"><b>'+esc(KLAB[k])+':</b> '+(t?t.ev.map(e=>'«'+esc(e)+'»').join(' '):'no figura en la ficha técnica (secciones 2 y 6.1).')+'</div>'}).join('');
+const other=tags.filter(t=>!['aluminio','polisorbato80','formaldehido','celulashumanas'].includes(t.k));
+return '<a class="back" href="#vacunas">← Todas las vacunas</a><h2>'+esc(v.nombre)+'</h2><p class="muted">'+esc(v.nombreCIMA)+' · '+esc(v.lab||'')+' · Nº registro '+esc(v.nregistro)+'</p><div class="sub"><a href="#s-que">Qué es</a><a href="#s-enf">Enfermedades</a><a href="#s-ing">Ingredientes</a><a href="#s-efe">Efectos</a><a href="#s-con">No ponerla si…</a><a href="#s-med">Cuándo ir al médico</a><a href="#s-fue">Fuentes</a></div>'
++'<section class="s" id="s-que"><h3>Qué es</h3><p class="src">Texto del prospecto, sección 1.</p>'+block(v.queEs)+'</section>'
++'<section class="s" id="s-enf"><h3>Enfermedades que previene</h3>'+v.enf.map(k=>{const e=D.enf[k]||{};return '<div class="box"><b>'+esc(e.titulo||k)+'</b><p>'+esc(e.que||'')+'</p>'+(e.sint?'<p class="muted">'+esc(e.sint)+'</p>':'')+'<p class="src">Fuente: Ministerio de Sanidad, <a href="'+MIN+'enfermedades/ciudadanos/'+esc(k)+'.htm">página de la enfermedad</a>.</p></div>'}).join('')+'<details><summary>Indicación oficial (ficha técnica, 4.1)</summary>'+block(v.indic)+'</details></section>'
++'<section class="s" id="s-ing"><h3>Ingredientes</h3><p class="src">Ficha técnica, secciones 2 (composición) y 6.1 (excipientes), y prospecto, sección 6.</p><h4>Lo que más se pregunta</h4>'+key+(other.length?'<h4>Otros datos de la composición</h4>'+other.map(t=>'<div class="ev"><b>'+esc(t.label)+':</b> '+t.ev.map(e=>'«'+esc(e)+'»').join(' ')+'</div>').join(''):'')+'<h4>Todos los componentes</h4>'+ingTable(v)
++'<h4>Restos de fabricación (trazas)</h4>'+(v.trazas.length?v.trazas.map(x=>'<div class="ev">«'+esc(x)+'»</div>').join(''):'<p class="na">La ficha técnica no menciona trazas en la sección 2.</p>')
++'<h4>Cómo se fabrica el principio activo</h4>'+(v.prod.length?v.prod.map(x=>'<div class="ev">«'+esc(x)+'»</div>').join(''):'<p class="na">La sección 2 de la ficha técnica no lo indica.</p>')
++'<details><summary>Composición completa, texto literal (ficha técnica, 2 y 6.1)</summary>'+block(v.ft2)+block(v.ft61)+'</details></section>'
++'<section class="s" id="s-efe"><h3>Efectos secundarios y su frecuencia</h3><div class="box">Las frecuencias son las del prospecto. La mayoría usa esta escala: <mark class="fq">muy frecuentes</mark> más de 1 de cada 10 personas · <mark class="fq">frecuentes</mark> hasta 1 de cada 10 · <mark class="fq">poco frecuentes</mark> hasta 1 de cada 100 · <mark class="fq">raros</mark> hasta 1 de cada 1.000 · <mark class="fq">muy raros</mark> hasta 1 de cada 10.000 · <mark class="fq">frecuencia no conocida</mark> no puede estimarse. Algunos prospectos cuentan por dosis en vez de por personas; manda la definición escrita en cada caso.</div><p class="src">Texto literal del prospecto, sección 4.</p>'+block(v.efectos,1)+'</section>'
++'<section class="s" id="s-con"><h3>No debe ponerse si…</h3><p class="src">Prospecto, sección 2.</p>'+block(v.noDebe)+'<details><summary>Contraindicaciones técnicas (ficha técnica, 4.3)</summary>'+block(v.ft43)+'</details>'+(v.otros&&v.otros.length?'<details><summary>Más del prospecto: otros medicamentos, embarazo y avisos sobre ingredientes</summary>'+block(v.otros)+'</details>':'')+'</section>'
++'<section class="s" id="s-med"><h3>Cuándo ir al médico</h3>'+(v.urg.length?'<div class="urg"><b>Según el prospecto, busca atención médica en estos casos:</b><ul>'+v.urg.map(x=>'<li>'+esc(x.replace(/^[•\-]\s*/,''))+'</li>').join('')+'</ul></div>':'')+'<h4>Consulta antes de vacunarte si…</h4><p class="src">Prospecto, sección 2, «Advertencias y precauciones».</p>'+block(v.advert)+'<p>Si tienes dudas o aparece algo que te preocupa, consulta con tu médico, enfermera o farmacéutico. Urgencias: 112.</p></section>'
++'<section class="s" id="s-fue"><h3>Fuentes</h3><ul><li><a href="'+esc(v.cima)+'">Ficha en CIMA</a></li><li><a href="'+esc(v.ft)+'">Ficha técnica</a></li><li><a href="'+esc(v.pr)+'">Prospecto</a></li></ul>'+(v.notaFuente?'<p class="muted">'+esc(v.notaFuente)+'</p>':'')+'<p class="muted">Fecha de consulta: '+esc(v.fecha)+'.</p></section>'}
+function vIng(){setNav('ingredientes');const withK=V.filter(v=>v.tags.some(t=>t.k===KSEL));const without=V.filter(v=>!v.tags.some(t=>t.k===KSEL));
+let body='';
+if(KSEL==='tiomersal'){const ev=V.filter(v=>v.tioEv.length);body='<div class="box"><b>Ninguna de las '+V.length+' vacunas lleva tiomersal (mercurio) en su composición</b> según la ficha técnica (secciones 2 y 6.1). '+ev.map(v=>'La de '+esc(v.nombre)+' lo dice expresamente: «'+esc(v.tioEv[0].split('.')[0])+'».').join(' ')+'</div><div class="ev">Ministerio de Sanidad: «El tiomersal es un compuesto que contiene etilmercurio. Este tipo de mercurio no se acumula en el cuerpo y por tanto no produce daño en el organismo.» «En España actualmente únicamente las vacunas en formato multidosis frente a la gripe pandémica contienen tiomersal en dosis muy bajas.» <span class="src">(<a href="'+MIN+'seguridad/mitos/docs/tiomersalyVacunas.pdf">Tiomersal y vacunas</a>)</span></div>'}
+else{body='<p><b>'+withK.length+'</b> de '+V.length+' vacunas lo mencionan en su ficha técnica. Texto literal de cada una:</p>'+withK.map(v=>'<div class="box"><a href="#vacuna-'+esc(v.id)+'"><b>'+esc(v.nombre)+'</b></a> <span class="muted">· '+esc(v.grupoNombre)+'</span>'+v.tags.find(t=>t.k===KSEL).ev.map(e=>'<div class="ev">«'+esc(e)+'»</div>').join('')+'</div>').join('')+'<details><summary>No lo menciona la ficha técnica ('+without.length+')</summary><p>'+without.map(v=>esc(v.nombre)).join(', ')+'</p></details>'}
+const extra={aluminio:'<div class="ev">Según el Ministerio de Sanidad, los adyuvantes «ayudan a aumentar la respuesta inmunitaria, facilitando la acción de las vacunas». Las sales de aluminio son el adyuvante (o «adsorbente») más usado; muchos prospectos explican que se incluyen «para acelerar, mejorar y/o prolongar los efectos protectores de la vacuna». <span class="src">(<a href="'+MIN+'seguridad/generalidades/home.htm">Ministerio: generalidades</a>)</span></div>',
+celulashumanas:'<div class="box">Las fichas técnicas de estas vacunas dicen que algunos de sus virus se producen en <b>«células diploides humanas (MRC-5)»</b> o en <b>«fibroblastos pulmonares diploides humanos (WI-38)»</b>. No describen el origen de esas líneas celulares ni mencionan restos de ADN de esas células. La palabra «feto» solo aparece en las fichas en los apartados sobre embarazo, no al hablar de la fabricación.</div>',
+formaldehido:'<div class="box">En casi todas aparece como <b>traza</b>: la ficha técnica indica que se usa durante la fabricación y pueden quedar restos. En Tetraxim figura además en la lista de excipientes (6.1).</div>',
+polisorbato80:'<div class="box">Puede figurar como excipiente, dentro del adyuvante (MF59 o SQBA), dentro del «Medio 199» o como traza. Ninguna ficha técnica ni prospecto consultado explica su función. En los prospectos de '+V.filter(v=>v.polAviso).length+' vacunas se avisa: «Los polisorbatos pueden causar reacciones alérgicas».</div>'}[KSEL]||'';
+return '<h2>Ingredientes que más preocupan</h2><p>Elige un ingrediente para ver en qué vacunas aparece y qué dice exactamente su ficha técnica.</p><div class="chips" role="group">'+KEYS.map(k=>'<button class="chip'+(k===KSEL?' on':'')+'" data-k="'+k+'">'+esc(KLAB[k])+'</button>').join('')+'</div><h3>'+esc(KLAB[KSEL])+'</h3>'+extra+body
++'<h3>Para qué sirve cada tipo de componente</h3><div class="ev">Ministerio de Sanidad: «<b>El antígeno</b>: es una forma muerta o debilitada de un patógeno (por ejemplo, un virus o una bacteria), una parte de este o las instrucciones para que nuestras células produzcan ese antígeno (la mayoría mediante ARNm), que prepara a nuestro organismo para reconocer y combatir una determinada enfermedad en el futuro. <b>Adyuvantes</b>: ayudan a aumentar la respuesta inmunitaria, facilitando la acción de las vacunas. <b>Conservantes</b>: garantizan que la vacuna mantiene su eficacia y que no se contamina. <b>Estabilizantes</b>: protegen la vacuna durante su transporte y almacenamiento.»</div><p class="muted">Para muchos excipientes concretos (sales, azúcares, aminoácidos…) ni la ficha técnica ni el prospecto dicen su función. En las fichas aparece indicado como tal.</p>'}
+function vFue(){setNav('fuentes');return '<h2>Fuentes y método</h2><ul><li><b>Calendario</b>: Ministerio de Sanidad, <a href="'+CAL_PDF+'">Calendario común de vacunación e inmunización a lo largo de toda la vida, 2026</a> (aprobado el 12/12/2025). <a href="'+CCAA+'">Calendarios de las comunidades autónomas</a>.</li><li><b>Vacunas</b>: todas las autorizadas y comercializadas en CIMA (AEMPS) para cada tipo de vacuna del calendario. El calendario del Ministerio no dice qué marca se usa: lo decide cada comunidad.</li><li><b>Ingredientes</b>: ficha técnica, secciones 2 y 6.1; función de adyuvantes según el prospecto (sección 6) o el Ministerio.</li><li><b>Efectos secundarios, contraindicaciones y advertencias</b>: texto literal del prospecto (secciones 2 y 4) y de la ficha técnica (4.3).</li><li><b>Enfermedades</b>: páginas para la ciudadanía del Ministerio de Sanidad.</li><li><b>Comirnaty</b>: CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA).</li></ul><p>Fecha de consulta de todas las fuentes: 8 de diciembre de 2026.'+(D.pendientes.length?' Datos pendientes: '+esc(D.pendientes.join('; ')):' No quedó ningún dato pendiente: se pudieron abrir todas las fuentes.')+'</p><p>Se han dejado fuera Fendrix y HBVAXPRO 40 (indicadas para personas en diálisis o con insuficiencia renal, grupo de riesgo), Imovax Polio (la polio del calendario común va en vacunas combinadas) y Qdenga (vacuna del dengue, fuera del calendario).</p><h3>Todas las fichas</h3><div class="scroll"><table class="stack"><thead><tr><th>Vacuna</th><th>Nº registro</th><th>Documentos</th></tr></thead><tbody>'+V.map(v=>'<tr><td data-l="Vacuna"><a href="#vacuna-'+esc(v.id)+'">'+esc(v.nombre)+'</a></td><td data-l="Nº registro">'+esc(v.nregistro)+'</td><td data-l="Documentos"><a href="'+esc(v.ft)+'">Ficha técnica</a> · <a href="'+esc(v.pr)+'">Prospecto</a> · <a href="'+esc(v.cima)+'">CIMA</a></td></tr>').join('')+'</tbody></table></div>'}
+function route(keep){if(!D)return;const h=location.hash.slice(1);let html;
+if(Q.trim())html=search();else if(h.startsWith('vacuna-'))html=vDet(h.slice(7));else if(h==='vacunas'||h.startsWith('grupo-'))html=vList();else if(h==='ingredientes')html=vIng();else if(h==='fuentes')html=vFue();else html=vCal();
+app.classList.remove('view');void app.offsetWidth;app.classList.add('view');app.innerHTML=html;
+if(keep){}else if(h.startsWith('grupo-')){const el=document.getElementById(h);el&&el.scrollIntoView()}else if(!h.startsWith('s-'))window.scrollTo(0,0)}
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('s-'))return;if(Q){Q='';qi.value=''}route()});
+qi.addEventListener('input',()=>{Q=qi.value;route(1)});
+app.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b){KSEL=b.dataset.k;route(1)}const a=e.target.closest('a[href^="#s-"]');if(a){e.preventDefault();const el=document.getElementById(a.getAttribute('href').slice(1));el&&el.scrollIntoView()}});
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;V=d.vacunas;for(const v of V){(G[v.grupo]=G[v.grupo]||[]).push(v);v.polAviso=(v.otros||[]).concat(v.advert||[]).some(x=>/polisorbatos pueden/i.test(x));v._s=norm([v.nombre,v.nombreCIMA,v.grupoNombre,v.lab,v.enf.map(k=>(d.enf[k]||{}).titulo).join(' '),v.ingr.map(i=>i.nombre).join(' '),v.trazas.join(' '),v.prod.join(' '),v.tags.map(t=>t.label).join(' ')].join(' '))}route()}).catch(err=>{app.innerHTML='<p>No se pudieron cargar los datos ('+esc(err.message)+'). Recarga la página.</p>'});
+}
+</script>
+</body>
+</html>
