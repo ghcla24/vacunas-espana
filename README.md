@@ -8,10 +8,12 @@ Web informativa (en español, pensada para móvil) sobre el calendario común de
 - Calendario: Ministerio de Sanidad, «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026».
 - Fichas técnicas y prospectos: CIMA (AEMPS), cima.aemps.es. Consulta: 8 de diciembre de 2026.
 - Explicaciones de enfermedades y de componentes: páginas para la ciudadanía del Ministerio de Sanidad.
+- Riesgos de los ingredientes (pestaña Ingredientes, recuadro morado): investigación científica fuera de las fichas oficiales. Incluye revisiones sistemáticas, metaanálisis y estudios de PubMed, también los que señalan posibles riesgos, además de documentos de la FDA, del manual de inmunizaciones de la AEP y del Ministerio de Sanidad. Se leyó el resumen de cada artículo en PubMed y, cuando era gratuito, el texto completo. Consulta: 8 de diciembre de 2026. Quedaron pendientes las páginas de la OMS (GACVS y TRS 978), que devolvieron error 404.
 
 ## Archivos
 - `index.html`: la web.
 - `data.json`: datos extraídos de CIMA y del Ministerio.
+- `riesgos.json`: resumen de la investigación por ingrediente, con sus referencias (lo genera `tools/riesgos.py`).
 - `tools/`: programas para volver a descargar y procesar los datos (`dl.py` descarga de CIMA, `h2t.py` convierte a texto, `build_data.py` genera los datos; la lista de vacunas está en `products.py`).
 
 Nota: para Comirnaty, CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA), un documento común a todas sus presentaciones; las secciones de Comirnaty XFG se separaron a mano y los programas de `tools/` no repiten ese paso.

@@ -1,0 +1,770 @@
+{
+ "fecha": "8 de diciembre de 2026",
+ "pendientes": [
+  "OMS, Comité Consultivo Mundial sobre Seguridad de las Vacunas (GACVS): sus páginas sobre aluminio y tiomersal en who.int devolvieron error 404.",
+  "OMS: recomendaciones sobre sustratos celulares y límite de ADN residual (Serie de Informes Técnicos 978, anexo 3): la página devolvió error 404.",
+  "Jacobs JP y otros, 1970, Nature (publicación original de MRC-5): sin resumen en PubMed y sin texto completo accesible.",
+  "CDC (EE. UU.): bloquea las descargas automáticas; no se ha usado."
+ ],
+ "refs": {
+  "jefferson2004": {
+   "c": "Jefferson T y otros, 2004. Adverse events after immunisation with aluminium-containing DTP vaccines: systematic review of the evidence. Lancet Infect Dis.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/14871632/",
+   "t": "Revisión sistemática con metaanálisis",
+   "s": "Jefferson 2004"
+  },
+  "andersson2025": {
+   "c": "Andersson NW y otros, 2025. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. Ann Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40658954/",
+   "t": "Estudio de cohortes nacional (Dinamarca)",
+   "s": "Andersson 2025"
+  },
+  "daley2023": {
+   "c": "Daley MF y otros, 2023. Association between aluminum exposure from vaccines before age 24 months and persistent asthma at age 24 to 59 months. Acad Pediatr.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36180331/",
+   "t": "Estudio observacional (EE. UU.)",
+   "s": "Daley 2023"
+  },
+  "mitkus2011": {
+   "c": "Mitkus RJ y otros, 2011. Updated aluminum pharmacokinetics following infant exposures through diet and vaccination. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22001122/",
+   "t": "Modelo toxicológico (FDA)",
+   "s": "Mitkus 2011"
+  },
+  "masson2022": {
+   "c": "Masson JD y otros, 2022. Clearance, biodistribution, and neuromodulatory effects of aluminum-based adjuvants. Systematic review and meta-analysis: what do we learn from animal studies? Crit Rev Toxicol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36112128/",
+   "t": "Revisión sistemática de estudios en animales",
+   "s": "Masson 2022"
+  },
+  "matsumura2023": {
+   "c": "Matsumura N y otros, 2023. Critical evaluation on roles of macrophagic myofasciitis and aluminum adjuvants in HPV vaccine-induced adverse events. Cancer Sci.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36601818/",
+   "t": "Revisión",
+   "s": "Matsumura 2023"
+  },
+  "boretti2021": {
+   "c": "Boretti A, 2021. Reviewing the association between aluminum adjuvants in the vaccines and autism spectrum disorder. J Trace Elem Med Biol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33930617/",
+   "t": "Revisión narrativa",
+   "s": "Boretti 2021"
+  },
+  "bergfors2003": {
+   "c": "Bergfors E y otros, 2003. Unexpectedly high incidence of persistent itching nodules and delayed hypersensitivity to aluminium in children after the use of adsorbed vaccines from a single manufacturer. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/14604572/",
+   "t": "Estudio de seguimiento (Suecia)",
+   "s": "Bergfors 2003"
+  },
+  "lidholm2022": {
+   "c": "Lidholm AG y otros, 2022. Long-term clinical course and prognosis of vaccine-related persistent itching nodules (1997-2019). Vaccine X.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35600985/",
+   "t": "Estudio de seguimiento (Suecia)",
+   "s": "Lidholm 2022"
+  },
+  "lidholm2023": {
+   "c": "Lidholm AG y otros, 2023. Long-term prognosis of vaccine-induced contact allergy to aluminium: Third patch-test. Contact Dermatitis.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37548037/",
+   "t": "Estudio de seguimiento (Suecia)",
+   "s": "Lidholm 2023"
+  },
+  "trollfors2020": {
+   "c": "Trollfors B, 2020. Itching nodules and aluminium allergy following vaccination with aluminium-adsorbed vaccines - Not a negligible problem. Acta Paediatr.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32776543/",
+   "t": "Editorial",
+   "s": "Trollfors 2020"
+  },
+  "chung2014": {
+   "c": "Chung EH, 2014. Vaccine allergies. Clin Exp Vaccine Res.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890451/",
+   "t": "Revisión",
+   "s": "Chung 2014"
+  },
+  "fda": {
+   "c": "FDA (Administración de Alimentos y Medicamentos de EE. UU.). Common Ingredients in FDA-Approved Vaccines. Contenido vigente a 03/02/2026.",
+   "u": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/common-ingredients-fda-approved-vaccines",
+   "t": "Organismo oficial",
+   "s": "FDA"
+  },
+  "aep1": {
+   "c": "Comité Asesor de Vacunas de la AEP. Manual de inmunizaciones en línea, capítulo 1: Generalidades de las inmunizaciones (actualizado en enero de 2026).",
+   "u": "https://vacunasaep.org/documentos/manual/cap-1",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 1"
+  },
+  "aep3": {
+   "c": "Comité Asesor de Vacunas de la AEP. Manual de inmunizaciones en línea, capítulo 3: Seguridad de las inmunizaciones. Contraindicaciones y precauciones (actualizado en abril de 2025).",
+   "u": "https://vacunasaep.org/documentos/manual/cap-3",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, manual cap. 3"
+  },
+  "min_tio": {
+   "c": "Ministerio de Sanidad. Tiomersal y vacunas.",
+   "u": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/seguridad/mitos/docs/tiomersalyVacunas.pdf",
+   "t": "Organismo oficial",
+   "s": "Ministerio de Sanidad"
+  },
+  "taylor2014": {
+   "c": "Taylor LE y otros, 2014. Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24814559/",
+   "t": "Metaanálisis",
+   "s": "Taylor 2014"
+  },
+  "hviid2003": {
+   "c": "Hviid A y otros, 2003. Association between thimerosal-containing vaccine and autism. JAMA.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/14519711/",
+   "t": "Estudio de cohortes nacional (Dinamarca)",
+   "s": "Hviid 2003"
+  },
+  "thompson2007": {
+   "c": "Thompson WW y otros, 2007. Early thimerosal exposure and neuropsychological outcomes at 7 to 10 years. N Engl J Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/17898097/",
+   "t": "Estudio observacional (EE. UU.)",
+   "s": "Thompson 2007"
+  },
+  "yoshimasu2014": {
+   "c": "Yoshimasu K y otros, 2014. A meta-analysis of the evidence on the impact of prenatal and early infancy exposures to mercury on autism and attention deficit/hyperactivity disorder in the childhood. Neurotoxicology.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24952233/",
+   "t": "Metaanálisis",
+   "s": "Yoshimasu 2014"
+  },
+  "pichichero2008": {
+   "c": "Pichichero ME y otros, 2008. Mercury levels in newborns and infants after receipt of thimerosal-containing vaccines. Pediatrics.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/18245396/",
+   "t": "Estudio en bebés (mediciones en sangre)",
+   "s": "Pichichero 2008"
+  },
+  "burbacher2005": {
+   "c": "Burbacher TM y otros, 2005. Comparison of blood and brain mercury levels in infant monkeys exposed to methylmercury or vaccines containing thimerosal. Environ Health Perspect.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16079072/",
+   "t": "Estudio en animales (monos)",
+   "s": "Burbacher 2005"
+  },
+  "barbaud2022": {
+   "c": "Barbaud A y otros, 2022. Allergies and COVID-19 vaccines: An ENDA/EAACI Position paper. Allergy.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35112371/",
+   "t": "Documento de consenso (alergólogos europeos)",
+   "s": "Barbaud 2022"
+  },
+  "sellaturay2022": {
+   "c": "Sellaturay P y otros, 2022. The polysorbate containing AstraZeneca COVID-19 vaccine is tolerated by polyethylene glycol (PEG) allergic patients. Clin Exp Allergy.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34822190/",
+   "t": "Estudio pequeño (8 pacientes)",
+   "s": "Sellaturay 2022"
+  },
+  "tang2023": {
+   "c": "Tang Y y otros, 2023. Polysorbate 80 as a possible allergenic component in cross-allergy to docetaxel and fosaprepitant: A literature review. J Oncol Pharm Pract.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37817680/",
+   "t": "Revisión de la literatura",
+   "s": "Tang 2023"
+  },
+  "gajdova1993": {
+   "c": "Gajdová M y otros, 1993. Delayed effects of neonatal exposure to Tween 80 on female reproductive organs in rats. Food Chem Toxicol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/8473002/",
+   "t": "Estudio en animales (ratas)",
+   "s": "Gajdova 1993"
+  },
+  "olshansky2017": {
+   "c": "Olshansky SJ, Hayflick L, 2017. The role of the WI-38 cell strain in saving lives and reducing morbidity. AIMS Public Health.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689800/",
+   "t": "Artículo de análisis (uno de los autores creó la línea WI-38)",
+   "s": "Olshansky y Hayflick 2017"
+  },
+  "klute2025": {
+   "c": "Klute S y otros, 2025. Mutation T9I in Envelope confers autophagy resistance to SARS-CoV-2 Omicron. iScience. (Describe el origen de las células MRC-5 que usa en el laboratorio.)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40687831/",
+   "t": "Estudio de laboratorio",
+   "s": "Klute 2025"
+  },
+  "czerniel2025": {
+   "c": "Czerniel J y otros, 2025. Development and validation of in vitro assessment protocol of novel intravenous nanoemulsions for parenteral nutrition. Pharmaceutics. (Describe el origen de las células MRC-5 que usa en el laboratorio.)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40284488/",
+   "t": "Estudio de laboratorio",
+   "s": "Czerniel 2025"
+  },
+  "chen2017": {
+   "c": "Chen Y y otros, 2017. The hUC-MSCs cell line CCRC-1 represents a novel, safe and high-yielding HDCs for the production of human viral vaccines. Sci Rep.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/28970485/",
+   "t": "Estudio de laboratorio",
+   "s": "Chen 2017"
+  },
+  "yang2010": {
+   "c": "Yang H y otros, 2010. Risk assessment of residual DNA in biological products: a probabilistic approach. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/20226252/",
+   "t": "Modelo teórico de riesgo",
+   "s": "Yang 2010"
+  },
+  "deisher2015": {
+   "c": "Deisher TA y otros, 2015. Epidemiologic and molecular relationship between vaccine manufacture and autism spectrum disorder prevalence. Issues Law Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26103708/",
+   "t": "Estudio ecológico y de laboratorio",
+   "s": "Deisher 2015"
+  },
+  "hviid2019": {
+   "c": "Hviid A y otros, 2019. Measles, mumps, rubella vaccination and autism: a nationwide cohort study. Ann Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30831578/",
+   "t": "Estudio de cohortes nacional (Dinamarca)",
+   "s": "Hviid 2019"
+  },
+  "sipahi2025": {
+   "c": "Sipahi Cimen S y otros, 2025. Allergic adverse reactions following measles-mumps-rubella vaccination in children with food allergy: a prospective multicenter study. Pediatr Allergy Immunol Pulmonol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41212098/",
+   "t": "Estudio prospectivo (202 niños)",
+   "s": "Sipahi Cimen 2025"
+  },
+  "sarti2020": {
+   "c": "Sarti L y otros, 2020. Diagnosis and management of hypersensitivity reactions to vaccines. Expert Rev Clin Immunol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32838592/",
+   "t": "Revisión",
+   "s": "Sarti 2020"
+  },
+  "kelso1993": {
+   "c": "Kelso JM y otros, 1993. Anaphylaxis to measles, mumps, and rubella vaccine mediated by IgE to gelatin. J Allergy Clin Immunol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/8473675/",
+   "t": "Caso clínico",
+   "s": "Kelso 1993"
+  },
+  "sakaguchi1996": {
+   "c": "Sakaguchi M y otros, 1996. Food allergy to gelatin in children with systemic immediate-type reactions, including anaphylaxis, to vaccines. J Allergy Clin Immunol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/8977505/",
+   "t": "Estudio clínico (26 niños con reacción y controles)",
+   "s": "Sakaguchi 1996"
+  },
+  "pellegrini2009": {
+   "c": "Pellegrini M y otros, 2009. MF59-adjuvanted versus non-adjuvanted influenza vaccines: integrated analysis from a large safety database. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/19751689/",
+   "t": "Análisis agrupado de 64 ensayos clínicos",
+   "s": "Pellegrini 2009"
+  },
+  "manzotti2026": {
+   "c": "Manzotti y otros, 2026. Revisión sistemática y metaanálisis sobre la seguridad de las vacunas antigripales con MF59 en mayores de 60 años. Vaccines (Basel).",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/42042836/",
+   "t": "Revisión sistemática con metaanálisis",
+   "s": "Manzotti 2026"
+  },
+  "lippi2010": {
+   "c": "Lippi G y otros, 2010. Vaccination, squalene and anti-squalene antibodies: facts or fiction? Eur J Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/20206873/",
+   "t": "Revisión",
+   "s": "Lippi 2010"
+  },
+  "phillips2009": {
+   "c": "Phillips CJ y otros, 2009. Antibodies to squalene in US Navy Persian Gulf War veterans with chronic multisymptom illness. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/19379786/",
+   "t": "Estudio observacional (579 personas)",
+   "s": "Phillips 2009"
+  },
+  "asa2002": {
+   "c": "Asa PB y otros, 2002. Antibodies to squalene in recipients of anthrax vaccine. Exp Mol Pathol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/12127050/",
+   "t": "Estudio pequeño",
+   "s": "Asa 2002"
+  },
+  "verstraeten2008": {
+   "c": "Verstraeten T y otros, 2008. Analysis of adverse events of potential autoimmune aetiology in a large integrated safety database of AS04 adjuvanted vaccines. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/18845199/",
+   "t": "Análisis agrupado de ensayos clínicos",
+   "s": "Verstraeten 2008"
+  },
+  "angelo2014": {
+   "c": "Angelo MG y otros, 2014. Pooled analysis of large and long-term safety data from the human papillomavirus-16/18-AS04-adjuvanted vaccine clinical trial programme. Pharmacoepidemiol Drug Saf.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24644063/",
+   "t": "Análisis agrupado de ensayos clínicos",
+   "s": "Angelo 2014"
+  },
+  "goud2021": {
+   "c": "Goud R y otros, 2021. Risk of Guillain-Barré syndrome following recombinant zoster vaccine in Medicare beneficiaries. JAMA Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34724025/",
+   "t": "Estudio observacional (EE. UU., mayores de 65)",
+   "s": "Goud 2021"
+  },
+  "dosreis2026": {
+   "c": "Dos Reis y otros, 2026. Riesgo de Guillain-Barré tras la vacuna recombinante del herpes zóster en beneficiarios de Medicare. Drug Saf.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41910703/",
+   "t": "Estudio observacional (EE. UU., mayores de 65)",
+   "s": "Dos Reis 2026"
+  },
+  "kluberg2026": {
+   "c": "Kluberg y otros, 2026. Riesgo de Guillain-Barré tras la vacuna recombinante del herpes zóster en mayores de 50 años. Infect Dis Ther.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/43102804/",
+   "t": "Estudio observacional (EE. UU., mayores de 50)",
+   "s": "Kluberg 2026"
+  },
+  "fry2025": {
+   "c": "Fry SE y otros, 2025. Effectiveness and safety of respiratory syncytial virus vaccine for US adults aged 60 years or older. JAMA Netw Open.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40343698/",
+   "t": "Estudio observacional (EE. UU.)",
+   "s": "Fry 2025"
+  },
+  "trusinska2026": {
+   "c": "Trusinska D y otros, 2026. Real-world evidence on RSV vaccine uptake, effectiveness, and safety in older adults: a systematic review and meta-analysis. Lancet Reg Health Eur.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41767892/",
+   "t": "Revisión sistemática con metaanálisis",
+   "s": "Trusinska 2026"
+  },
+  "mitkus2013": {
+   "c": "Mitkus RJ y otros, 2013. Pharmacokinetic modeling as an approach to assessing the safety of residual formaldehyde in infant vaccines. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23583892/",
+   "t": "Modelo toxicológico (FDA)",
+   "s": "Mitkus 2013"
+  }
+ },
+ "ing": {
+  "aluminio": {
+   "resumen": "Es el adyuvante más usado y el más estudiado. Los efectos comprobados son locales: más enrojecimiento, endurecimiento y dolor en el sitio de la inyección y, en una pequeña parte de los niños, bultos que pican durante años junto con alergia de contacto al aluminio, que suelen desaparecer con el tiempo. Un estudio de 1,2 millones de niños no encontró más enfermedades autoinmunes, alergias, asma ni autismo. Un estudio de EE. UU. vio una asociación pequeña con el asma que sus propios autores piden confirmar. En animales se ha visto que parte del aluminio permanece y se desplaza por el cuerpo, y los autores de esa revisión piden más estudios para fijar el nivel seguro exacto.",
+   "puntos": [
+    {
+     "h": "Reacciones en el sitio de la inyección",
+     "p": "moderada",
+     "t": "Una revisión sistemática encontró que, en niños de hasta 18 meses, las vacunas con hidróxido de aluminio causaban más enrojecimiento y endurecimiento que las mismas vacunas sin aluminio (OR 1,87), aunque menos reacciones de todo tipo en conjunto (OR 0,21). En niños de 10 a 16 años se asociaron a dolor local que duraba hasta 14 días (OR 2,05). Los autores no encontraron pruebas de que las sales de aluminio causen efectos graves o duraderos, pero señalan que faltan estudios de buena calidad. La FDA dice que estas vacunas «solo raramente» se han asociado a reacciones locales graves.",
+     "r": [
+      "jefferson2004",
+      "fda"
+     ]
+    },
+    {
+     "h": "Bultos que pican y alergia de contacto al aluminio",
+     "p": "solida",
+     "t": "En ensayos de una vacuna de la tosferina de un solo fabricante hechos en Gotemburgo (Suecia) en los años noventa, 645 de unos 76.000 niños vacunados (0,8 %) tuvieron bultos persistentes que picaban mucho en el sitio de la inyección; el 77 % de ellos tenía alergia de contacto al aluminio, frente al 8 % de sus hermanos sin síntomas. Los autores no saben por qué la frecuencia fue tan alta con esas vacunas. En el seguimiento durante más de 20 años de 745 niños afectados, el 86 % se recuperó, tras una mediana de 6,6 años, y solo el 3 % de los que recibieron después una dosis de recuerdo tuvo picor e hinchazón leves y pasajeros. La alergia de contacto también tiende a desaparecer: de 20 personas con prueba positiva en una segunda revisión, 15 la tenían negativa en la tercera, unos 20 años después de la primera. Un editorial lo calificó de «problema no despreciable».",
+     "r": [
+      "bergfors2003",
+      "lidholm2022",
+      "lidholm2023",
+      "trollfors2020",
+      "chung2014"
+     ]
+    },
+    {
+     "h": "Enfermedades autoinmunes, alergias, asma, autismo y TDAH",
+     "p": "solida",
+     "t": "Un estudio con 1.224.176 niños daneses calculó cuánto aluminio había recibido cada uno con las vacunas en sus dos primeros años y siguió 50 enfermedades crónicas. No encontró aumento en ninguna. Por cada miligramo más de aluminio, el riesgo relativo fue de 0,98 para enfermedades autoinmunes, 0,99 para alergias y asma, y 0,93 para trastornos del neurodesarrollo (autismo y TDAH). Límites que reconocen los autores: no revisaron historias clínicas y no pueden descartar efectos pequeños en enfermedades raras.",
+     "r": [
+      "andersson2025"
+     ]
+    },
+    {
+     "h": "Asma: una señal sin confirmar",
+     "p": "limitada",
+     "t": "Un estudio con 326.991 niños de EE. UU. (que recibieron de media unos 4 mg de aluminio con las vacunas antes de los 2 años) encontró que, por cada miligramo más, el asma persistente era algo más frecuente: un 26 % más en niños con eccema y un 19 % más sin eccema. Los autores destacan que el efecto es pequeño, que puede deberse a otros factores no controlados y que hace falta más investigación. El estudio danés de 1,2 millones de niños, posterior, incluyó el asma y no encontró aumento.",
+     "r": [
+      "daley2023",
+      "andersson2025"
+     ]
+    },
+    {
+     "h": "Cuánto aluminio queda en el cuerpo",
+     "p": "moderada",
+     "t": "Un modelo de la FDA que suma el aluminio de las vacunas y el de la alimentación en el primer año de vida concluye que la cantidad en el cuerpo queda claramente por debajo del nivel de seguridad fijado por la agencia sanitaria de EE. UU. (ATSDR), y califica el riesgo de «extremadamente bajo». La FDA recuerda que la principal fuente de aluminio es la comida y el agua.",
+     "r": [
+      "mitkus2011",
+      "fda"
+     ]
+    },
+    {
+     "h": "Estudios en animales: el aluminio puede quedarse y desplazarse",
+     "p": "limitada",
+     "t": "Una revisión sistemática de estudios en animales encontró que, cuando se buscó, se documentó siempre que el aluminio de los adyuvantes persiste en el cuerpo, se desplaza a otros órganos y puede tener efectos sobre el sistema nervioso. Los estudios usaban métodos muy distintos y eran difíciles de comparar. Los autores concluyen que se necesitan claramente más estudios para fijar el nivel exacto de seguridad. Son datos en animales, no en personas.",
+     "r": [
+      "masson2022"
+     ]
+    },
+    {
+     "h": "Miofascitis macrofágica",
+     "p": "limitada",
+     "t": "Es una lesión que se ve al microscopio en el músculo donde se puso una vacuna con hidróxido de aluminio. Una revisión de 2023 concluye que es una reacción inflamatoria local y que no explica síntomas generales en otras partes del cuerpo. La valoración de la OMS sobre este tema no se pudo consultar (pendiente).",
+     "r": [
+      "matsumura2023"
+     ]
+    },
+    {
+     "h": "Una revisión que sí lo relaciona con el autismo",
+     "p": "limitada",
+     "t": "Una revisión narrativa de 2021 sostiene que el aluminio de las vacunas es una causa del autismo. Se basa en estudios con ratones, en mediciones de aluminio en el cerebro de personas con autismo y en la observación de que los niños que reciben vacunas con aluminio tienen más autismo. No aporta datos nuevos. El estudio danés de 1,2 millones de niños, posterior, no encontró más autismo con más aluminio.",
+     "r": [
+      "boretti2021",
+      "andersson2025"
+     ]
+    }
+   ],
+   "cantidad": "Cada vacuna indica su cantidad en la ficha técnica (por ejemplo, Cervarix: 0,5 mg de aluminio por dosis). En el estudio de EE. UU. sobre el asma, los niños habían recibido de media unos 4 mg en total con todas las vacunas de sus dos primeros años. La FDA indica que la fuente más habitual de aluminio es la comida y el agua.",
+   "cantidadRefs": [
+    "daley2023",
+    "fda"
+   ],
+   "importa": "Si después de una vacuna aparece en el sitio de la inyección un bulto que pica mucho y dura semanas, coméntalo con el pediatra o el médico. Los investigadores suecos aconsejaron que a esos niños se les informara de los productos con aluminio, como vacunas y antitranspirantes. En el seguimiento posterior, las dosis de recuerdo apenas causaron molestias.",
+   "importaRefs": [
+    "bergfors2003",
+    "lidholm2022"
+   ]
+  },
+  "tiomersal": {
+   "resumen": "Ninguna de las vacunas de esta web lleva tiomersal (mercurio). En España solo lo llevan las vacunas multidosis contra la gripe pandémica. La sospecha de que causaba autismo se ha estudiado en más de un millón de niños sin encontrar relación. El mercurio del tiomersal (etilmercurio) se elimina de la sangre mucho más rápido que el de la comida (metilmercurio). Un estudio en monos vio, en cambio, que deja en el cerebro una proporción mayor de mercurio inorgánico, y sus autores piden más estudios.",
+   "puntos": [
+    {
+     "h": "Autismo",
+     "p": "solida",
+     "t": "Un metaanálisis de estudios con más de 1,25 millones de niños no encontró relación entre el tiomersal y el autismo (OR 1,00; intervalo 0,77 a 1,31). Un estudio danés de 467.450 niños tampoco la encontró (RR 0,85) ni vio que a más tiomersal hubiera más riesgo. Otro metaanálisis de 2014 obtuvo un OR de 0,99 para el autismo y de 0,91 para el TDAH con el tiomersal. Ese mismo trabajo sí asoció el mercurio del medio ambiente con ambos trastornos (OR 1,66 y 1,60), aunque pide prudencia porque había pocos estudios.",
+     "r": [
+      "taylor2014",
+      "hviid2003",
+      "yoshimasu2014"
+     ]
+    },
+    {
+     "h": "Desarrollo neuropsicológico",
+     "p": "moderada",
+     "t": "Un estudio de 1.047 niños de 7 a 10 años en EE. UU. analizó muchas pruebas y encontró pocas asociaciones, pequeñas y en los dos sentidos: por ejemplo, peor resultado en una prueba de articulación del habla y mejor en una de motricidad fina. Los autores concluyen que no apoya una relación causal.",
+     "r": [
+      "thompson2007"
+     ]
+    },
+    {
+     "h": "Cuánto dura en el cuerpo",
+     "p": "moderada",
+     "t": "En bebés vacunados, el mercurio en sangre bajó a la mitad en 3,7 días y volvió al nivel previo a la vacuna en 30 días; se detectó en las heces, lo que sugiere que también se elimina por el intestino. Los autores advierten que las guías basadas en el metilmercurio, el de la comida, pueden no servir para evaluar el tiomersal.",
+     "r": [
+      "pichichero2008"
+     ]
+    },
+    {
+     "h": "Estudio en monos: más mercurio inorgánico en el cerebro",
+     "p": "limitada",
+     "t": "En monos recién nacidos, el mercurio del tiomersal se eliminó de la sangre más rápido que el metilmercurio y su concentración en el cerebro fue unas 3 veces menor. Pero una parte mayor del que llegó era mercurio inorgánico (34 % frente a 7 %). Los autores concluyen que el metilmercurio no es una buena referencia y que hace falta conocer mejor la toxicidad del tiomersal en el desarrollo.",
+     "r": [
+      "burbacher2005"
+     ]
+    },
+    {
+     "h": "Qué dicen los organismos en España",
+     "p": "solida",
+     "t": "Según el Ministerio de Sanidad, el etilmercurio «no se acumula en el cuerpo» y en España solo lo llevan las vacunas multidosis contra la gripe pandémica. La AEP recuerda que, desde 2002, las vacunas infantiles de Europa y EE. UU. no lo llevan, salvo algunas de la gripe en envase multidosis, y que las revisiones del Instituto de Medicina de EE. UU. de 2004 y 2011 no hallaron relación con el autismo.",
+     "r": [
+      "min_tio",
+      "aep3"
+     ]
+    }
+   ],
+   "cantidad": "En las vacunas de esta web: ninguna. Las fichas técnicas no lo incluyen en su composición.",
+   "cantidadRefs": [],
+   "importa": "Según la AEP, una alergia no grave al tiomersal (por ejemplo, de contacto) no es motivo para no vacunarse de la gripe. Una revisión describe reacciones retardadas (de tipo IV, que empiezan a las 48 horas) tras vacunas con tiomersal, aluminio o antibióticos, que en general se consideran inofensivas.",
+   "importaRefs": [
+    "aep3",
+    "chung2014"
+   ]
+  },
+  "polisorbato80": {
+   "resumen": "El riesgo comprobado es la alergia, que es rara, y los prospectos de 14 vacunas la mencionan. Los alergólogos lo estudian junto con el PEG (polietilenglicol), porque puede haber reacciones cruzadas entre los dos, aunque pacientes alérgicos al PEG toleraron una vacuna con polisorbato 80. Los efectos sobre los órganos reproductores que a veces se citan vienen de un estudio en ratas recién nacidas inyectadas en el abdomen durante cuatro días, que no se comparó con las vacunas.",
+   "puntos": [
+    {
+     "h": "Alergia",
+     "p": "moderada",
+     "t": "Los alergólogos europeos (EAACI/ENDA) recomiendan incluir el polisorbato 80 en las pruebas de alergia de personas con: anafilaxia a medicamentos o productos con PEG, anafilaxia repetida sin causa conocida, sospecha de alergia a una vacuna de ARNm o alergia confirmada al PEG. Su objetivo es que más personas con alergias puedan vacunarse con seguridad. Una revisión sobre dos medicamentos, docetaxel y fosaprepitant, concluye que el polisorbato 80 es la causa principal de las alergias a ambos y de la alergia cruzada entre ellos; la mayoría de esas reacciones no fueron graves.",
+     "r": [
+      "barbaud2022",
+      "tang2023"
+     ]
+    },
+    {
+     "h": "Personas alérgicas al PEG",
+     "p": "limitada",
+     "t": "En un estudio británico, 8 pacientes alérgicos al PEG recibieron la vacuna de AstraZeneca contra la COVID-19, que lleva polisorbato 80, y ninguno tuvo reacción, ni siquiera 2 con prueba cutánea positiva al polisorbato 80. Es un estudio de muy pocas personas.",
+     "r": [
+      "sellaturay2022"
+     ]
+    },
+    {
+     "h": "Estudio en ratas recién nacidas",
+     "p": "limitada",
+     "t": "Se inyectó a ratas hembra recién nacidas, en el abdomen y durante cuatro días seguidos, 0,1 ml de una solución de polisorbato 80 al 1, 5 o 10 %. Maduraron antes, tuvieron alteraciones del ciclo, útero y ovarios más pequeños y cambios propios de un exceso de estrógenos. Es un estudio en animales, con otra vía de administración, y no se comparó con la cantidad de una vacuna.",
+     "r": [
+      "gajdova1993"
+     ]
+    },
+    {
+     "h": "Para qué se usa",
+     "p": "solida",
+     "t": "Al describir el adyuvante AS03, la FDA presenta el polisorbato 80 como un emulsionante: «ayuda a que los ingredientes se mezclen y evita que se separen».",
+     "r": [
+      "fda"
+     ]
+    }
+   ],
+   "cantidad": "Varía según la vacuna y figura en su ficha técnica. Por ejemplo, el adyuvante de Fluad lleva 1,175 mg por dosis y el de Bimervax, 1,18 mg.",
+   "cantidadRefs": [],
+   "importa": "Si alguna vez has tenido una reacción alérgica grave a un medicamento, una vacuna o un producto con PEG o polisorbato, dilo antes de vacunarte: el alergólogo puede hacer pruebas.",
+   "importaRefs": [
+    "barbaud2022"
+   ]
+  },
+  "celulashumanas": {
+   "resumen": "Las fichas técnicas no incluyen células humanas entre los componentes de estas vacunas: indican que algunos de sus virus se producen en las líneas celulares MRC-5 o WI-38. Estas líneas proceden de dos fetos abortados en los años sesenta y se multiplican en el laboratorio desde entonces. En la fabricación pueden quedar restos de ADN de esas células. Que ese ADN cause cáncer o autismo es un riesgo teórico: la hipótesis del autismo procede de un estudio ecológico, y los grandes estudios de la triple vírica no encuentran relación con el autismo.",
+   "puntos": [
+    {
+     "h": "De dónde vienen las células",
+     "p": "solida",
+     "t": "WI-38 se obtuvo en 1962 en el Instituto Wistar (Filadelfia, EE. UU.) a partir de un feto humano abortado. Las células se pasan de un recipiente a otro, de modo que una sola fuente da células casi sin límite; uno de los autores que lo cuentan creó esta línea. MRC-5 procede del tejido pulmonar de un feto varón de 14 semanas, abortado en 1966, según dos artículos de laboratorio de 2025 que usan estas células. La publicación original de 1970 no tiene resumen en PubMed y no se ha podido leer. Un estudio de 2017 señala que MRC-5 es la línea de este tipo más usada para fabricar vacunas y que obtener líneas nuevas de tejido fetal es muy difícil, por razones técnicas y éticas; propone usar cordón umbilical como alternativa.",
+     "r": [
+      "olshansky2017",
+      "klute2025",
+      "czerniel2025",
+      "chen2017"
+     ]
+    },
+    {
+     "h": "Restos de ADN: riesgo teórico",
+     "p": "teorica",
+     "t": "La AEP explica que la fabricación está pensada para eliminar los componentes de los cultivos celulares, pero que pueden quedar pequeñas cantidades. En teoría, el ADN residual podría transmitir genes que favorecen el cáncer o virus latentes; un artículo de 2010 propone un modelo matemático para calcular ese riesgo. Las fichas técnicas de estas vacunas no mencionan restos de ADN. El límite de ADN residual que fija la OMS no se pudo consultar porque su página no estaba disponible (pendiente).",
+     "r": [
+      "aep1",
+      "yang2010"
+     ]
+    },
+    {
+     "h": "Hipótesis del autismo",
+     "p": "limitada",
+     "t": "Un trabajo de 2015 midió ADN humano en dos vacunas de EE. UU. que no están en esta web, Meruvax II y Havrix: entre 35 y 276 nanogramos por vial según el tipo de ADN y la vacuna (en Meruvax II, en fragmentos de unos 215 pares de bases). Comprobó en cultivos que algunas células captan ese ADN. Además, comparó a lo largo de los años la cobertura de la triple vírica con la frecuencia del autismo en Noruega, Suecia y Reino Unido, y concluyó que eso «puede demostrar» una relación causal. Es un estudio ecológico, que compara tendencias de países y no a personas, y está publicado en una revista de derecho y medicina.",
+     "r": [
+      "deisher2015"
+     ]
+    },
+    {
+     "h": "Lo que dicen los estudios con personas",
+     "p": "solida",
+     "t": "Un estudio con 657.461 niños daneses no encontró más autismo en los vacunados con la triple vírica (HR 0,93; intervalo 0,85 a 1,02), ni en los grupos de mayor riesgo (por ejemplo, con hermanos con autismo), ni agrupación de casos tras la vacuna. Un metaanálisis de 2014 tampoco encontró relación (OR 0,84).",
+     "r": [
+      "hviid2019",
+      "taylor2014"
+     ]
+    },
+    {
+     "h": "Beneficio estimado",
+     "p": "limitada",
+     "t": "Los autores del artículo sobre WI-38, entre ellos su creador, estiman que las vacunas desarrolladas con esta línea han evitado o tratado unos 4.500 millones de casos de enfermedad y unos 10,3 millones de muertes en el mundo.",
+     "r": [
+      "olshansky2017"
+     ]
+    }
+   ],
+   "cantidad": "Las fichas técnicas de estas vacunas no indican cantidades de ADN residual.",
+   "cantidadRefs": [],
+   "importa": "Ni las fichas técnicas ni el manual de la AEP consultados recogen precauciones médicas relacionadas con estas células. Si tienes dudas, pregunta a tu médico o enfermera. Más abajo tienes la lista de vacunas que se fabrican con ellas.",
+   "importaRefs": []
+  },
+  "huevo": {
+   "resumen": "Según sus fichas técnicas, el virus de varias vacunas de la gripe se cultiva en huevos de gallina, y algunos virus de la triple vírica y la tetravírica en células de embrión de pollo, así que puede quedar una cantidad mínima de proteína de huevo. El riesgo es la alergia. Los estudios muestran que incluso los niños con alergia grave al huevo pueden recibir la triple vírica y la vacuna de la gripe con muy poco riesgo, y la AEP indica que pueden vacunarse en su centro de salud.",
+   "puntos": [
+    {
+     "h": "Gripe",
+     "p": "solida",
+     "t": "Según una revisión de 2014, en 28 estudios más de 4.300 personas alérgicas al huevo recibieron la vacuna de la gripe sin reacciones graves; 656 de ellas habían tenido anafilaxia al comer huevo.",
+     "r": [
+      "chung2014"
+     ]
+    },
+    {
+     "h": "Triple vírica",
+     "p": "moderada",
+     "t": "Estas vacunas contienen cantidades «mínimas o insignificantes» de proteína de huevo, por lo que el riesgo de anafilaxia es bajo incluso con alergia grave al huevo. En un estudio de 202 niños con alergia al huevo o a la leche, 12 tuvieron una reacción alérgica a la triple vírica: 10 urticaria, 1 hinchazón (angioedema) y 1 anafilaxia. Tenían más riesgo los que tenían niveles altos de anticuerpos IgE frente a la clara de huevo. El 62 % de esos niños recibió Tresivac, que no figura entre las vacunas comercializadas en España, y el 38 % Priorix.",
+     "r": [
+      "chung2014",
+      "sipahi2025"
+     ]
+    },
+    {
+     "h": "Qué dicen las guías",
+     "p": "solida",
+     "t": "La AEP indica que los niños con anafilaxia al huevo pueden recibir la triple vírica, la tetravírica y cualquier vacuna de la gripe en el centro de salud, esperando después 15 a 30 minutos como con todas las vacunas. Incluye la alergia al huevo, de cualquier tipo, entre las falsas contraindicaciones de la triple vírica. Una revisión de 2020 coincide: una alergia alimentaria conocida, al huevo o a la leche, no impide vacunarse.",
+     "r": [
+      "aep1",
+      "aep3",
+      "sarti2020"
+     ]
+    }
+   ],
+   "cantidad": "Las fichas de las vacunas de la gripe avisan de que pueden quedar trazas de huevo (ovoalbúmina). Solo la de Fluenz da una cantidad máxima: menos de 0,024 microgramos por dosis.",
+   "cantidadRefs": [],
+   "importa": "Avisa siempre de cualquier alergia antes de vacunarte y espera en el centro el tiempo que te indiquen (15-30 minutos).",
+   "importaRefs": [
+    "aep3"
+   ]
+  },
+  "gelatina": {
+   "resumen": "La gelatina, de origen bovino o porcino, se usa como estabilizante en algunas vacunas de virus vivos. Es el componente que más reacciones alérgicas ha causado, aunque son raras. En Japón bajaron mucho al retirarla de las vacunas.",
+   "puntos": [
+    {
+     "h": "Alergia",
+     "p": "moderada",
+     "t": "Una revisión indica que la gelatina causa más reacciones alérgicas que los demás componentes de las vacunas y que en Japón, al introducir vacunas sin gelatina, las reacciones alérgicas bajaron de forma marcada. Se ha descrito una anafilaxia a la triple vírica causada por anticuerpos IgE frente a la gelatina. En otro estudio, 24 de 26 niños con reacciones alérgicas generales a vacunas tenían anticuerpos IgE frente a la gelatina, y ninguno de los niños sin reacción; algunos también reaccionaban a alimentos con gelatina.",
+     "r": [
+      "chung2014",
+      "kelso1993",
+      "sakaguchi1996"
+     ]
+    }
+   ],
+   "cantidad": "Figura en la composición de la ficha técnica de cada vacuna.",
+   "cantidadRefs": [],
+   "importa": "Si eres alérgico a la gelatina, o tu hijo ha reaccionado al comer alimentos con gelatina, dilo antes de vacunarte: una revisión recomienda un estudio alérgico previo.",
+   "importaRefs": [
+    "sarti2020",
+    "sakaguchi1996"
+   ]
+  },
+  "antibioticos": {
+   "resumen": "Algunos antibióticos (neomicina, polimixina B, estreptomicina, gentamicina) se usan en la fabricación para evitar contaminaciones y pueden quedar en cantidades muy pequeñas o indetectables. Los antibióticos que más alergias causan, como las penicilinas, no se usan.",
+   "puntos": [
+    {
+     "h": "Alergia",
+     "p": "moderada",
+     "t": "Según la FDA, los antibióticos que más reacciones alérgicas graves causan (penicilinas, cefalosporinas y sulfamidas) no se usan para fabricar vacunas, y las cantidades mínimas que pueden quedar no se han asociado claramente a reacciones graves. La AEP añade que tampoco hay fluoroquinolonas y que, muy rara vez, pueden causar reacciones (aminoglucósidos, polimixina B). Una revisión describe reacciones retardadas leves, como un bultito en el sitio de la inyección a las 48-96 horas.",
+     "r": [
+      "fda",
+      "aep1",
+      "chung2014"
+     ]
+    }
+   ],
+   "cantidad": "Como trazas: la ficha técnica indica cuáles pueden quedar.",
+   "cantidadRefs": [],
+   "importa": "Si has tenido una anafilaxia a un antibiótico concreto, evita las vacunas que lo contengan y dilo antes de vacunarte. Ser alérgico a la penicilina no impide vacunarse.",
+   "importaRefs": [
+    "chung2014",
+    "sarti2020",
+    "aep3"
+   ]
+  },
+  "latex": {
+   "resumen": "No es un componente de la vacuna: según su ficha técnica o su prospecto, el tapón de algunas jeringas (Triaxis, HBVAXPRO) contiene látex de caucho natural, y avisan de que puede causar reacciones alérgicas graves a personas alérgicas al látex. Las reacciones al látex al vacunarse son raras.",
+   "puntos": [
+    {
+     "h": "Alergia",
+     "p": "limitada",
+     "t": "La alergia al látex más frecuente es la de contacto. Una revisión indica que tras una vacunación es rara y que solo se ha descrito una anafilaxia. La AEP no considera la alergia leve o de contacto al látex motivo para no vacunar.",
+     "r": [
+      "chung2014",
+      "aep3"
+     ]
+    }
+   ],
+   "cantidad": "No aplicable: está en el envase, no en la vacuna.",
+   "cantidadRefs": [],
+   "importa": "Si tienes alergia al látex, dilo antes de vacunarte. Una revisión recomienda estudio alérgico previo y otra propone usar material de látex sintético, que no contiene las impurezas que causan la alergia.",
+   "importaRefs": [
+    "sarti2020",
+    "chung2014"
+   ]
+  },
+  "escualeno": {
+   "resumen": "Forma parte de los adyuvantes MF59 (Fluad) y SQBA (Bimervax). Hace que haya más reacciones leves y pasajeras en los primeros días, como dolor o dolor muscular, sin más efectos graves ni autoinmunes. La idea de que los anticuerpos contra el escualeno causaron el síndrome de la Guerra del Golfo no se ha confirmado.",
+   "puntos": [
+    {
+     "h": "Reacciones y efectos graves",
+     "p": "solida",
+     "t": "Con datos de 64 ensayos clínicos (20.447 personas con MF59 y 7.526 sin él), las vacunas con MF59 dieron más reacciones locales o generales en los 3 días siguientes (58,5 % frente a 46,9 %), pero menos efectos adversos no buscados (26,8 % frente a 39,2 %). Los posibles efectos autoinmunes fueron igual de raros en ambos grupos (0,71 y 0,67 por cada 1.000 personas). Una revisión sistemática de 2026 en mayores de 60 años no encontró diferencias en Guillain-Barré ni en encefalitis; solo algo más de dolor muscular (RR 1,35).",
+     "r": [
+      "pellegrini2009",
+      "manzotti2026",
+      "aep3"
+     ]
+    },
+    {
+     "h": "Anticuerpos contra el escualeno",
+     "p": "moderada",
+     "t": "Un estudio pequeño de 2002 relacionó los anticuerpos contra el escualeno con lotes de vacuna del ántrax que lo contenían, en militares con síndrome de la Guerra del Golfo. Después, en 579 militares de la Marina de EE. UU., el 43,5 % tenía esos anticuerpos y no había relación con la enfermedad. Una revisión de 2010 concluye que el escualeno apenas provoca anticuerpos, que también aparecen en personas sanas y que las vacunas con MF59 no los aumentan.",
+     "r": [
+      "asa2002",
+      "phillips2009",
+      "lippi2010"
+     ]
+    },
+    {
+     "h": "Un caso aparte: Pandemrix y la narcolepsia",
+     "p": "moderada",
+     "t": "Pandemrix, una vacuna de la gripe pandémica de 2009 que no está en el calendario, llevaba el adyuvante AS03, que contiene escualeno. Según la AEP, en varios países se vio que aumentaba los casos de narcolepsia en personas predispuestas, sobre todo jóvenes. La EMA pidió seguir investigando los mecanismos biológicos.",
+     "r": [
+      "aep3"
+     ]
+    }
+   ],
+   "cantidad": "Fluad y Bimervax: 9,75 mg de escualeno por dosis, según la ficha técnica.",
+   "cantidadRefs": [],
+   "importa": "Las reacciones de los primeros días (dolor, dolor muscular) suelen ser leves y pasajeras. Los signos de alarma son los del prospecto de cada vacuna.",
+   "importaRefs": [
+    "manzotti2026"
+   ]
+  },
+  "as01as04": {
+   "resumen": "Son adyuvantes combinados. AS04 (Cervarix) lleva aluminio y MPL (monofosforil lípido A). AS01 (Shingrix y Arexvy) lleva MPL, obtenido de la bacteria Salmonella minnesota según sus fichas técnicas, y QS-21, un extracto de la corteza del árbol Quillaja saponaria. Con AS04 no se han visto más enfermedades autoinmunes. Con Shingrix, algunos estudios en mayores de 65 años encuentran unos pocos casos más de síndrome de Guillain-Barré por millón de dosis, y otros no. Los estudios analizan la vacuna completa y no separan el efecto del adyuvante.",
+   "puntos": [
+    {
+     "h": "AS04 y enfermedades autoinmunes",
+     "p": "solida",
+     "t": "En más de 68.000 participantes de ensayos clínicos, las enfermedades autoinmunes fueron igual de frecuentes con vacunas con AS04 que sin ellas (RR 0,98). En 57.580 personas de los ensayos de Cervarix no aumentaron las enfermedades del sistema inmunitario. La AEP añade que, tras distribuir más de 16 millones de dosis de Cervarix, la vigilancia no detectó problemas.",
+     "r": [
+      "verstraeten2008",
+      "angelo2014",
+      "aep3"
+     ]
+    },
+    {
+     "h": "Shingrix (AS01B) y síndrome de Guillain-Barré",
+     "p": "moderada",
+     "t": "En mayores de 65 años de EE. UU. (Medicare), un estudio encontró más riesgo en las 6 semanas tras la vacuna (RR 2,84): unos 3 casos de más por cada millón de dosis. Los autores concluyen que el balance beneficio-riesgo sigue siendo favorable. Otro estudio, con 3,4 millones de personas, encontró 6,6 casos de más por millón, solo tras la primera dosis. En cambio, un estudio en mayores de 50 años con datos de aseguradoras no encontró aumento significativo (RR 1,16). El prospecto lo recoge como efecto «muy raro».",
+     "r": [
+      "goud2021",
+      "dosreis2026",
+      "kluberg2026"
+     ]
+    },
+    {
+     "h": "Arexvy (AS01E) y síndrome de Guillain-Barré",
+     "p": "moderada",
+     "t": "En mayores de 60 años de EE. UU. se vieron unos 5,2 casos de más por millón de dosis con Arexvy, sin significación estadística. Con Abrysvo, una vacuna del VRS sin adyuvante, se vieron 18,2 casos de más por millón, y esta diferencia sí fue significativa. Una revisión sistemática de 2026 da entre 5,2 y 6,5 casos por millón para Arexvy y entre 9,0 y 18,2 para Abrysvo. Conclusión de esta web: como la vacuna sin adyuvante dio cifras iguales o mayores, estos datos no permiten atribuir el riesgo al adyuvante. El prospecto de Arexvy lo recoge como efecto «muy raro».",
+     "r": [
+      "fry2025",
+      "trusinska2026"
+     ]
+    }
+   ],
+   "cantidad": "Según la ficha técnica: Shingrix, 50 µg de QS-21 y 50 µg de MPL; Arexvy, 25 µg de cada uno; Cervarix, 50 µg de MPL y 0,5 mg de aluminio.",
+   "cantidadRefs": [],
+   "importa": "Los prospectos de Shingrix y Arexvy describen el síndrome de Guillain-Barré como un trastorno que «generalmente, comienza con sensación de hormigueo y debilidad en las extremidades y que puede progresar a parálisis». Si lo notas después de vacunarte, busca atención médica.",
+   "importaRefs": []
+  },
+  "formaldehido": {
+   "resumen": "Se usa en la fabricación para inactivar virus y toxinas, y puede quedar en cantidades muy pequeñas. El cuerpo lo produce de forma natural, y un bebé recién nacido tiene mucho más formaldehído propio que el que aporta una vacuna. El riesgo de cáncer conocido se debe a respirarlo de forma continuada, sobre todo en el trabajo.",
+   "puntos": [
+    {
+     "h": "Cantidad comparada con la del propio cuerpo",
+     "p": "moderada",
+     "t": "Según la FDA, un recién nacido de peso medio (de 6 a 8 libras, unos 2,7 a 3,6 kg) tiene en el cuerpo entre 50 y 70 veces más formaldehído que el máximo que podría recibir con una dosis de vacuna o con todas las vacunas a lo largo del tiempo. Un modelo de la FDA calculó que una dosis de 200 µg desaparece del sitio de la inyección en unos 30 minutos y supone menos del 1 % del formaldehído propio de un bebé de 2 meses.",
+     "r": [
+      "fda",
+      "mitkus2013"
+     ]
+    },
+    {
+     "h": "Cáncer",
+     "p": "moderada",
+     "t": "La FDA explica que la exposición excesiva al formaldehído puede causar cáncer, pero que el mayor riesgo viene de respirarlo, sobre todo en personas que lo usan en su trabajo, y que no hay pruebas que relacionen el cáncer con la exposición poco frecuente a cantidades diminutas inyectadas, como en las vacunas.",
+     "r": [
+      "fda"
+     ]
+    },
+    {
+     "h": "Alergia",
+     "p": "limitada",
+     "t": "La AEP lo incluye entre los componentes que muy rara vez pueden causar reacciones alérgicas o tóxicas.",
+     "r": [
+      "aep1"
+     ]
+    }
+   ],
+   "cantidad": "Como trazas: la ficha técnica indica si puede haber restos.",
+   "cantidadRefs": [],
+   "importa": "Si tienes alergia conocida al formaldehído, coméntalo antes de vacunarte.",
+   "importaRefs": [
+    "aep1"
+   ]
+  }
+ }
+}
