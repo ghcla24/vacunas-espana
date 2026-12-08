@@ -4,51 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cartilla de vacunas España</title>
-<meta name="claude:search" content="Guía en español del calendario común de vacunación de España por edades, con una ficha por cada vacuna comercial: enfermedades que previene, ingredientes, efectos secundarios con su frecuencia y contraindicaciones, tomados de la ficha técnica y el prospecto oficiales de CIMA. Tiene buscador y comparador de ingredientes como aluminio, polisorbato 80 o formaldehído. Se parece a una cartilla de vacunación con sellos.">
+<meta name="claude:search" content="Guía en español del calendario común de vacunación de España por edades, con una ficha por cada vacuna comercial: enfermedades que previene, ingredientes, efectos secundarios con su frecuencia y contraindicaciones, tomados de la ficha técnica y el prospecto oficiales de CIMA. Tiene buscador, comparador de ingredientes como aluminio, polisorbato 80 o formaldehído, resúmenes de investigación y una sección de debates que contrasta libros y estudios críticos con sus fuentes. Aspecto sobrio de obra de consulta, como un vademécum, con títulos en serif.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday public-health guide: calm, clear, trustworthy
-   IDEA a vaccination booklet (cartilla): ages as large hanging tabs, each vaccine a stamped entry
-   PICTURE the calendar itself, ages hanging on the left, vaccine stamps on the right
-   COLOUR white paper, ink navy, cobalt cover band, stamp red for warnings, warm yellow highlighter
-   TYPE Public Sans 800 for titles + Public Sans for text
-   LAYOUT title band, sticky search + tabs, then content in one column up to 880px; same on phone */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1420);--ink:light-dark(#14213a,#e8edf6);--soft:light-dark(#5a6680,#a7b2c7);--line:light-dark(#dde2ec,#26324a);--cob:light-dark(#1f47c4,#7f9cff);--band:light-dark(#1f47c4,#152a66);--paper:light-dark(#f5f7fc,#141e30);--red:light-dark(#c0262d,#ff7d7d);--redbg:light-dark(#fdecec,#3a1518);--hl:light-dark(#fff1a8,#5a4a00)}
+/* VOICE reference work: sober, exact, trustworthy, like a printed pharmacology handbook
+   IDEA an independent medicines reference (vademécum): ruled entries, serif titles, every fact with its source and date
+   PICTURE the age calendar itself, ages hanging in a left column, each vaccine a ruled entry
+   COLOUR white paper, near-black ink, one deep teal for structure and links, red only for warnings, pale yellow highlighter
+   TYPE Libre Caslon Text for titles + Inter for text
+   LAYOUT masthead with title, scope and revision date; sticky search and tabs; one reading column up to 880px; same order on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--soft:light-dark(#56606a,#a3b0b3);--line:light-dark(#d9dee0,#263236);--cob:light-dark(#0b5d63,#6cc3c9);--band:light-dark(#0b5d63,#0b5d63);--paper:light-dark(#f4f7f7,#142024);--serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;--red:light-dark(#c0262d,#ff7d7d);--redbg:light-dark(#fdecec,#3a1518);--hl:light-dark(#fff1a8,#5a4a00)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:var(--cob)}
 .wrap{max-width:880px;margin:0 auto;padding:0 max(16px,4vw)}
-header{background:var(--band);color:#fff;padding:28px 0 22px}
-header h1{font-size:clamp(30px,6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;font-weight:800;text-wrap:balance}
-header p{margin:0;max-width:62ch;opacity:.92}
+header{background:var(--bg);color:var(--ink);border-top:6px solid var(--band);border-bottom:1px solid var(--line);padding:26px 0 18px}
+header h1{font-family:var(--serif);font-size:clamp(32px,6vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 10px;font-weight:400;text-wrap:balance}
+header .meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:14px;color:var(--soft)}
+header .meta b{color:var(--ink);font-weight:600}
+header p{margin:0;max-width:64ch;font-size:17px}
 .warn{background:var(--redbg);border-left:5px solid var(--red);padding:12px 14px;margin:16px 0 0;border-radius:6px;color:var(--ink)}
 .warn b{color:var(--red)}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.bar input{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.bar input{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:1px solid color-mix(in srgb,var(--soft) 55%,var(--bg));border-radius:4px;background:var(--paper);color:var(--ink)}
 .bar input:focus{outline:none;border-color:var(--cob)}
 nav{display:flex;gap:2px;overflow-x:auto;margin-top:4px}
 nav a{flex:none;padding:10px 10px;font-size:15px;text-decoration:none;color:var(--soft);font-weight:600;border-bottom:3px solid transparent;min-height:44px}
 nav a.on{color:var(--ink);border-color:var(--cob)}
 main{padding:20px 0 60px}
-h2{font-size:28px;line-height:1.1;margin:8px 0 12px;letter-spacing:-.01em}
-h3{font-size:20px;margin:28px 0 8px}
+h2{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.12;margin:10px 0 14px;letter-spacing:-.01em}
+h3{font-family:var(--serif);font-weight:700;font-size:21px;margin:28px 0 8px}
 .muted{color:var(--soft);font-size:14px}
 .age{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 18px;border-top:1px solid var(--line);padding:16px 0}
-.age .t{font-weight:800;font-size:22px;line-height:1.1;color:var(--cob)}
+.age .t{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1;color:var(--cob)}
 .age .t small{display:block;font-size:13px;font-weight:600;color:var(--soft);margin-top:4px}
-.stamp{border:2px solid var(--cob);border-radius:10px;padding:10px 12px;margin:0 0 10px;background:var(--paper)}
+.stamp{border:1px solid var(--line);border-left:4px solid var(--cob);border-radius:2px;padding:10px 14px;margin:0 0 10px;background:var(--bg)}
 .stamp b{display:block}
 .stamp p{margin:4px 0 6px;font-size:15px}
 .stamp .ls a{display:inline-block;margin:2px 8px 2px 0;font-size:14px;font-weight:600}
-@media(max-width:600px){nav{gap:0}nav a{padding:10px 4px;font-size:14px}header{padding:20px 0 16px}header p{font-size:15px}.warn{font-size:15px;padding:10px 12px}.age{grid-template-columns:1fr}.age .t{margin-bottom:8px}}
+@media(max-width:600px){nav{gap:0}nav a{padding:10px 3px;font-size:14px;letter-spacing:-.01em}header{padding:18px 0 14px}header p{font-size:15px}header .meta{font-size:13px;gap:2px 16px;margin-top:10px}.warn{font-size:15px;padding:10px 12px}.age{grid-template-columns:1fr}.age .t{margin-bottom:8px}}
 .grp{margin:22px 0 6px;font-size:14px;font-weight:700;color:var(--soft)}
-.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:var(--bg)}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:4px;padding:12px 14px;margin-bottom:8px;background:var(--bg)}
 .card:hover,.card:focus{border-color:var(--cob)}
-.card b{font-size:18px}
+.card b{font-size:18px;color:var(--cob)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--paper);border:1px solid var(--line);white-space:nowrap}
 .chip.k{background:var(--hl);border-color:transparent}
@@ -61,7 +63,7 @@ section.s{border-top:2px solid var(--ink);margin-top:26px;padding-top:6px}
 mark.fq{background:var(--hl);color:inherit;padding:0 3px;border-radius:3px;font-weight:700}
 .urg{background:var(--redbg);border-left:5px solid var(--red);padding:10px 14px;border-radius:6px}
 .urg li{margin:4px 0}
-details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0}
+details{border:1px solid var(--line);border-radius:4px;padding:8px 12px;margin:10px 0}
 summary{cursor:pointer;font-weight:600;min-height:32px}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -72,20 +74,23 @@ td.q{white-space:nowrap}
 .src{font-size:13px;color:var(--soft)}
 .ev{border-left:3px solid var(--cob);padding:6px 10px;margin:6px 0;background:var(--paper);border-radius:4px;font-size:15px}
 .back{display:inline-block;margin:4px 0 8px;font-weight:600;min-height:44px;padding-top:10px}
-.box{background:var(--paper);border-radius:10px;padding:12px 14px;margin:10px 0}
+.box{background:var(--paper);border-left:4px solid var(--cob);border-radius:2px;padding:12px 14px;margin:10px 0}
 :root{--vi:light-dark(#6a35a8,#c6a4ff)}
-.lab{display:inline-block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:3px 8px;border-radius:4px;background:var(--vi);color:var(--bg);margin-top:12px}
+.lab{display:inline-block;font-size:13px;font-weight:700;padding:3px 9px;border-radius:2px;background:var(--vi);color:var(--bg);margin-top:12px}
 .lab.of{background:var(--cob)}
-.inv{border:2px solid var(--vi);border-radius:12px;padding:2px 14px 12px;margin:14px 0 22px}
+.inv{border:1px solid var(--line);border-top:4px solid var(--vi);border-radius:2px;padding:2px 14px 12px;margin:14px 0 22px}
 .inv h3{margin-top:10px}.inv h4{font-size:17px;margin:18px 0 4px;line-height:1.3}
 .inv .pt{border-top:1px solid var(--line);margin-top:12px}
 .inv .pt p{margin:4px 0}
 .peso{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;border:1.5px solid currentColor;vertical-align:2px;white-space:nowrap}
 .p-solida{color:light-dark(#17703a,#6fdc97)}.p-moderada{color:light-dark(#1f47c4,#8fa8ff)}.p-limitada{color:light-dark(#9a5a00,#ffc266)}.p-teorica{color:var(--soft)}
-.lab.bk{background:var(--soft)}.deb{border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:0 14px}.deb>summary{cursor:pointer;padding:12px 0;list-style:none}.deb>summary::-webkit-details-marker{display:none}.deb>summary b{display:block;font-size:18px;line-height:1.3}.deb>summary span{color:var(--soft);font-size:15px}.deb>summary:after{display:block;margin-top:4px;content:"Ver ▾";color:var(--cob);font-weight:700;font-size:14px}.deb[open]>summary:after{content:"Cerrar ▴"}.deb .it{margin:6px 0 10px}.deb .it p{margin:4px 0}.deb ol{padding-left:22px;font-size:14px}.deb ol li{margin:6px 0}
+.lab.bk{background:var(--soft)}.deb{border:1px solid var(--line);border-left:4px solid var(--cob);border-radius:2px;margin:12px 0;padding:0 14px}.deb>summary{cursor:pointer;padding:12px 0;list-style:none}.deb>summary::-webkit-details-marker{display:none}.deb>summary b{display:block;font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.3}.deb>summary span{color:var(--soft);font-size:15px}.deb>summary:after{display:block;margin-top:4px;content:"Ver ▾";color:var(--cob);font-weight:700;font-size:14px}.deb[open]>summary:after{content:"Cerrar ▴"}.deb .it{margin:6px 0 10px}.deb .it p{margin:4px 0}.deb ol{padding-left:22px;font-size:14px}.deb ol li{margin:6px 0}
 .inv ol{padding-left:22px;font-size:14px}.inv ol li{margin:6px 0}
 .ilink{display:inline-block;font-size:14px;font-weight:600;margin-left:4px}
-footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--soft)}
+footer{border-top:6px solid var(--band);background:var(--paper);padding:24px 0 44px;font-size:14px;color:var(--soft)}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:4px 32px}
+footer h4{font-family:var(--serif);font-size:17px;color:var(--ink);margin:12px 0 4px}
+footer p{margin:4px 0}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700;font-size:13px;color:var(--soft)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.view{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 </style>
@@ -93,7 +98,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color
 <body>
 <header><div class="wrap">
 <h1>Vacunas del calendario en España</h1>
-<p>Qué vacunas tocan a cada edad y qué lleva cada una: ingredientes, efectos secundarios y cuándo no ponerla. Datos tomados de las fuentes oficiales (Ministerio de Sanidad y CIMA de la AEMPS).</p>
+<p>Guía de consulta de las vacunas del calendario común: qué toca a cada edad y qué lleva cada vacuna, con datos de la ficha técnica y el prospecto autorizados (CIMA, AEMPS).</p>
+<div class="meta"><span><b>Fuentes revisadas:</b> 8 de diciembre de 2026</span><span><b>Fichas:</b> 49 vacunas, texto literal de CIMA</span><span><b>Guía independiente:</b> no es una web del Ministerio ni de la AEMPS</span></div>
 </div></header>
 <div class="wrap"><div class="warn" role="note"><b>Aviso:</b> esta web es solo informativa y <b>no sustituye la consulta con tu médico, enfermera o farmacéutico</b>. Ante cualquier duda o síntoma, consulta a un profesional sanitario. En caso de urgencia, llama al 112.</div></div>
 <div class="bar"><div class="wrap">
@@ -102,7 +108,11 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color
 <nav id="nav"><a href="#calendario">Calendario</a><a href="#vacunas">Vacunas</a><a href="#ingredientes">Ingredientes</a><a href="#debates">Debates</a><a href="#fuentes">Fuentes</a></nav>
 </div></div>
 <main class="wrap"><div id="app" class="view"><p id="load">Cargando datos oficiales…</p></div></main>
-<footer><div class="wrap">Calendario: «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026», aprobado por el Consejo Interterritorial del SNS el 12 de diciembre de 2025. Fichas técnicas y prospectos: CIMA (AEMPS), consultados el 8 de diciembre de 2026. Esta web no sustituye la consulta con un profesional sanitario.</div></footer>
+<footer><div class="wrap"><div class="cols">
+<div><h4>Fuentes</h4><p>Calendario: «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026», aprobado por el Consejo Interterritorial del SNS el 12 de diciembre de 2025.</p><p>Fichas técnicas y prospectos: CIMA (AEMPS), consultados el 8 de diciembre de 2026. Detalle en <a href="#fuentes">Fuentes y método</a>.</p></div>
+<div><h4>Quién hace esta guía</h4><p>Es una guía independiente, sin relación con el Ministerio de Sanidad, la AEMPS ni ningún laboratorio. Reproduce el texto oficial de cada ficha y separa con etiquetas lo que procede de estudios, libros u otras fuentes.</p><p>Código y datos abiertos en <a href="https://github.com/ghcla24/vacunas-espana">GitHub</a>.</p></div>
+<div><h4>Antes de vacunarte</h4><p>Esta web es solo informativa y no sustituye la consulta con tu médico, enfermera o farmacéutico. En caso de urgencia, llama al 112.</p></div>
+</div></div></footer>
 <script>
 {
 const MIN='https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/';
@@ -183,17 +193,17 @@ return '<h2>Ingredientes que más preocupan</h2><p>Elige un ingrediente para ver
 const AVISO='<div class="warn" role="note"><b>Aviso:</b> esta web es solo informativa y <b>no sustituye la consulta con tu médico, enfermera o farmacéutico</b>. Ante cualquier duda o síntoma, consulta a un profesional sanitario. En caso de urgencia, llama al 112.</div>';
 function debItems(lab,cls,a){return a&&a.length?'<span class="lab'+cls+'">'+lab+'</span>'+a.map(x=>'<div class="it"><p>'+esc(x.t)+'</p><p class="src">Fuente: '+refl(x.r)+'</p></div>').join(''):''}
 function vDeb(open){setNav('debates');if(!RI||!RI.debates)return '<h2>Debates</h2>'+AVISO+'<p class="na">No se pudo cargar esta sección (pendiente). Recarga la página.</p>';
-return '<h2>Debates: lo que plantean dos libros críticos</h2>'+AVISO+'<p>'+esc(RI.librosNota)+'</p>'
+return '<h2>Debates: lo que plantean las voces críticas</h2>'+AVISO+'<p>'+esc(RI.librosNota)+'</p>'
 +'<p class="muted"><span class="lab bk">Lo que dice el libro</span> es la opinión de los autores del libro. <span class="lab">Comprobado</span> y <span class="lab">Otras fuentes</span> resumen estudios y documentos. <span class="lab of">Fichas oficiales</span> viene de las fichas técnicas de la AEMPS. El «En resumen» de cada tema es la valoración de esta web.</p>'
 +RI.debates.map(d=>{const ids=[];[d.libro,d.comp,d.web,d.otros].forEach(a=>(a||[]).forEach(x=>x.r.forEach(i=>{if(!ids.includes(i))ids.push(i)})));
 return '<details class="deb" id="debate-'+esc(d.id)+'"'+(open===d.id?' open':'')+'><summary><b>'+esc(d.h)+'</b><span>'+esc(d.q)+'</span></summary>'
-+debItems('Lo que dice el libro',' bk',d.libro)+debItems('Comprobado en sus fuentes','',d.comp)+debItems('Fichas oficiales (AEMPS)',' of',d.web)+debItems('Otras fuentes','',d.otros)
++debItems(d.libroLab||'Lo que dice el libro',' bk',d.libro)+debItems(d.compLab||'Comprobado en sus fuentes','',d.comp)+debItems('Fichas oficiales (AEMPS)',' of',d.web)+debItems('Otras fuentes','',d.otros)
 +'<div class="box"><b>En resumen (valoración de esta web).</b> '+esc(d.balance)+'</div>'
 +(d.practico?'<div class="box"><b>Qué puedes hacer.</b> '+esc(d.practico)+'</div>':'')
 +(d.pend&&d.pend.length?'<p class="na">Pendiente: '+esc(d.pend.join(' '))+'</p>':'')
 +'<details><summary>Referencias ('+ids.length+')</summary><ol>'+ids.map(i=>{const f=RI.refs[i];return '<li>'+esc(f.c)+' <span class="muted">· '+esc(f.t)+'</span>'+(f.u?' · <a href="'+esc(f.u)+'">Ver fuente</a>':'')+'</li>'}).join('')+'</ol></details><p>Ante cualquier duda, consulta con tu médico, enfermera o farmacéutico.</p></details>'}).join('')
 +'<p class="muted">'+esc(RI.noIncluido)+' Fecha de consulta de las fuentes: '+esc(RI.fecha)+'. De los artículos se ha leído el resumen de PubMed y, cuando estaba disponible gratis, el texto completo.</p>'}
-function vFue(){setNav('fuentes');return '<h2>Fuentes y método</h2><ul><li><b>Calendario</b>: Ministerio de Sanidad, <a href="'+CAL_PDF+'">Calendario común de vacunación e inmunización a lo largo de toda la vida, 2026</a> (aprobado el 12/12/2025). <a href="'+CCAA+'">Calendarios de las comunidades autónomas</a>.</li><li><b>Vacunas</b>: todas las autorizadas y comercializadas en CIMA (AEMPS) para cada tipo de vacuna del calendario. El calendario del Ministerio no dice qué marca se usa: lo decide cada comunidad.</li><li><b>Ingredientes</b>: ficha técnica, secciones 2 y 6.1; función de adyuvantes según el prospecto (sección 6) o el Ministerio.</li><li><b>Efectos secundarios, contraindicaciones y advertencias</b>: texto literal del prospecto (secciones 2 y 4) y de la ficha técnica (4.3).</li><li><b>Enfermedades</b>: páginas para la ciudadanía del Ministerio de Sanidad.</li><li><b>Riesgos de los ingredientes</b> (pestaña Ingredientes, recuadro morado): investigación científica fuera de las fichas oficiales. Se buscaron en PubMed revisiones sistemáticas, metaanálisis y estudios grandes, y también los que encuentran posibles riesgos. Se usaron además documentos de la FDA, del manual de vacunas de la AEP y del Ministerio de Sanidad. Cada afirmación enlaza a su fuente.'+(RI&&RI.pendientes.length?' Pendiente: '+esc(RI.pendientes.join(' ')):'')+'</li><li><b>Debates</b>: dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022, versión española traducida automáticamente, con su documento de referencias) y «Desvaneciendo ilusiones» (S. Humphries y R. Bystrianyk, Octaedro, 2015). Se usan como fuentes secundarias con posición propia: se atribuye cada afirmación al libro, se buscaron sus fuentes originales y se contrastaron con otras.</li><li><b>Comirnaty</b>: CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA).</li></ul><p>Fecha de consulta de todas las fuentes: 8 de diciembre de 2026.'+(D.pendientes.length?' Datos pendientes: '+esc(D.pendientes.join('; ')):' No quedó ningún dato pendiente: se pudieron abrir todas las fuentes.')+'</p><p>Se han dejado fuera Fendrix y HBVAXPRO 40 (indicadas para personas en diálisis o con insuficiencia renal, grupo de riesgo), Imovax Polio (la polio del calendario común va en vacunas combinadas) y Qdenga (vacuna del dengue, fuera del calendario).</p><h3>Todas las fichas</h3><div class="scroll"><table class="stack"><thead><tr><th>Vacuna</th><th>Nº registro</th><th>Documentos</th></tr></thead><tbody>'+V.map(v=>'<tr><td data-l="Vacuna"><a href="#vacuna-'+esc(v.id)+'">'+esc(v.nombre)+'</a></td><td data-l="Nº registro">'+esc(v.nregistro)+'</td><td data-l="Documentos"><a href="'+esc(v.ft)+'">Ficha técnica</a> · <a href="'+esc(v.pr)+'">Prospecto</a> · <a href="'+esc(v.cima)+'">CIMA</a></td></tr>').join('')+'</tbody></table></div>'}
+function vFue(){setNav('fuentes');return '<h2>Fuentes y método</h2><ul><li><b>Calendario</b>: Ministerio de Sanidad, <a href="'+CAL_PDF+'">Calendario común de vacunación e inmunización a lo largo de toda la vida, 2026</a> (aprobado el 12/12/2025). <a href="'+CCAA+'">Calendarios de las comunidades autónomas</a>.</li><li><b>Vacunas</b>: todas las autorizadas y comercializadas en CIMA (AEMPS) para cada tipo de vacuna del calendario. El calendario del Ministerio no dice qué marca se usa: lo decide cada comunidad.</li><li><b>Ingredientes</b>: ficha técnica, secciones 2 y 6.1; función de adyuvantes según el prospecto (sección 6) o el Ministerio.</li><li><b>Efectos secundarios, contraindicaciones y advertencias</b>: texto literal del prospecto (secciones 2 y 4) y de la ficha técnica (4.3).</li><li><b>Enfermedades</b>: páginas para la ciudadanía del Ministerio de Sanidad.</li><li><b>Riesgos de los ingredientes</b> (pestaña Ingredientes, recuadro morado): investigación científica fuera de las fichas oficiales. Se buscaron en PubMed revisiones sistemáticas, metaanálisis y estudios grandes, y también los que encuentran posibles riesgos. Se usaron además documentos de la FDA, del manual de vacunas de la AEP y del Ministerio de Sanidad. Cada afirmación enlaza a su fuente.'+(RI&&RI.pendientes.length?' Pendiente: '+esc(RI.pendientes.join(' ')):'')+'</li><li><b>Debates</b>: dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022, versión española traducida automáticamente, con su documento de referencias) y «Desvaneciendo ilusiones» (S. Humphries y R. Bystrianyk, Octaedro, 2015). Se usan como fuentes secundarias con posición propia: se atribuye cada afirmación al libro, se buscaron sus fuentes originales y se contrastaron con otras. También el borrador sin publicar de Henry Ford Health (Lamerato y otros) que presentó Aaron Siri en el Senado de EE. UU., leído completo en la copia del registro del Senado, junto con la respuesta de Henry Ford Health y las críticas publicadas.</li><li><b>Comirnaty</b>: CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA).</li></ul><p>Fecha de consulta de todas las fuentes: 8 de diciembre de 2026.'+(D.pendientes.length?' Datos pendientes: '+esc(D.pendientes.join('; ')):' No quedó ningún dato pendiente: se pudieron abrir todas las fuentes.')+'</p><p>Se han dejado fuera Fendrix y HBVAXPRO 40 (indicadas para personas en diálisis o con insuficiencia renal, grupo de riesgo), Imovax Polio (la polio del calendario común va en vacunas combinadas) y Qdenga (vacuna del dengue, fuera del calendario).</p><h3>Todas las fichas</h3><div class="scroll"><table class="stack"><thead><tr><th>Vacuna</th><th>Nº registro</th><th>Documentos</th></tr></thead><tbody>'+V.map(v=>'<tr><td data-l="Vacuna"><a href="#vacuna-'+esc(v.id)+'">'+esc(v.nombre)+'</a></td><td data-l="Nº registro">'+esc(v.nregistro)+'</td><td data-l="Documentos"><a href="'+esc(v.ft)+'">Ficha técnica</a> · <a href="'+esc(v.pr)+'">Prospecto</a> · <a href="'+esc(v.cima)+'">CIMA</a></td></tr>').join('')+'</tbody></table></div>'}
 function route(keep){if(!D)return;const h=location.hash.slice(1);let html;
 if(Q.trim())html=search();else if(h.startsWith('vacuna-'))html=vDet(h.slice(7));else if(h==='vacunas'||h.startsWith('grupo-'))html=vList();else if(h==='ingredientes')html=vIng();else if(h.startsWith('ingrediente-')){const k=h.slice(12);if(KEYS.includes(k))KSEL=k;html=vIng()}else if(h==='fuentes')html=vFue();else if(h==='debates')html=vDeb();else if(h.startsWith('debate-'))html=vDeb(h.slice(7));else html=vCal();
 app.classList.remove('view');void app.offsetWidth;app.classList.add('view');app.innerHTML=html;
