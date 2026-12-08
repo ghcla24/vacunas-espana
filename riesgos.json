@@ -579,6 +579,60 @@
    "t": "Reportaje periodístico",
    "s": "Michigan Public 2025"
   },
+  "mitteldorf2026": {
+   "c": "Mitteldorf J, Hooker B, 18/11/2026. Health Correlates of Vaccination: Lessons from Florida's Medicaid Data. Journal of Independent Medicine, vol. 2, n.º 6. doi:10.71189/JIM/2026/V02N06A06. Leído solo el resumen: el texto completo exige registrarse.",
+   "u": "https://journalofindependentmedicine.org/articles/v02n06a06/",
+   "t": "Estudio retrospectivo (EE. UU.), revista de la Independent Medical Alliance",
+   "s": "Mitteldorf y Hooker 2026"
+  },
+  "hulscher2026": {
+   "c": "Hulscher N, 19/11/2026. «Breaking study: over 3x higher autism rates in children who took multiple MMR and hepatitis B vaccinations compared to unvaccinated children». The Focal Points (Substack de Peter McCullough).",
+   "u": "https://www.thefocalpoints.com/p/breaking-study-over-3x-higher-autism",
+   "t": "Blog",
+   "s": "Hulscher 2026 (blog)"
+  },
+  "hulscher2026r": {
+   "c": "Hulscher N, Leake JS, Troupe S, Rogers C, Cosgrove K, Mead MN, Craven B, Radetich M, Wakefield A, McCullough PA, 13/5/2026. Determinants of Autism Spectrum Disorder. Journal of Independent Medicine, vol. 2, n.º 3. doi:10.71189/JIM/2026/V02N03A05. Leído solo el resumen.",
+   "u": "https://journalofindependentmedicine.org/articles/v02n03a05/",
+   "t": "Revisión narrativa",
+   "s": "Hulscher y otros 2026 (revisión)"
+  },
+  "defender2026": {
+   "c": "Baletti B, 19/11/2026. Study of 14,000 Children Links Vaccination to Higher Rates of Chronic Illness. The Defender (web de noticias de Children's Health Defense); leído en la copia de Aletho News.",
+   "u": "https://alethonews.com/2026/11/20/study-of-14000-children-links-vaccination-to-higher-rates-of-chronic-illness/",
+   "t": "Prensa de una organización crítica (CHD)",
+   "s": "The Defender 2026"
+  },
+  "ima2026": {
+   "c": "Independent Medical Alliance, 18/11/2026. Journal of Independent Medicine Closes 2026 by Challenging Old Assumptions… (presentación del número de noviembre).",
+   "u": "https://imahealth.org/journal-of-independent-medicine-challenging-old-assumptions/",
+   "t": "Editorial de la revista",
+   "s": "IMA 2026"
+  },
+  "jim2026": {
+   "c": "Journal of Independent Medicine. About / Editors (página de presentación de la revista). Consultada el 8/12/2026.",
+   "u": "https://journalofindependentmedicine.org/about/",
+   "t": "Presentación de la revista",
+   "s": "Journal of Independent Medicine"
+  },
+  "hooker2020": {
+   "c": "Hooker BS, Miller NZ, 2020. Analysis of health outcomes in vaccinated and unvaccinated children: Developmental delays, asthma, ear infections and gastrointestinal disorders. SAGE Open Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32537156/",
+   "t": "Estudio observacional (EE. UU.)",
+   "s": "Hooker y Miller 2020"
+  },
+  "wakefield1998": {
+   "c": "Wakefield AJ y otros, 1998. Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet. Artículo retirado por la revista (así figura en PubMed).",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/9500320/",
+   "t": "Serie de 12 casos (artículo retirado)",
+   "s": "Wakefield 1998 (retirado)"
+  },
+  "sciencefeedback2025b": {
+   "c": "Science Feedback, 31/1/2025. Flawed analysis of Florida Medicaid data used to promote false claim that vaccines cause autism. Analiza el estudio de Mawson y otros publicado en Science, Public Health Policy and the Law.",
+   "u": "https://science.feedback.org/review/flawed-analysis-florida-medicaid-data-used-promote-false-claim-vaccines-cause-autism/",
+   "t": "Verificador de datos",
+   "s": "Science Feedback 2025 (Mawson)"
+  },
   "aep21": {
    "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Difteria. Manual de inmunizaciones en línea de la AEP, capítulo 21. Actualizado en agosto de 2026.",
    "u": "https://vacunasaep.org/documentos/manual/cap-21",
@@ -1570,6 +1624,133 @@
    ]
   },
   {
+   "id": "florida",
+   "h": "El estudio de Medicaid de Florida (2026): vacunas, autismo, asma y TDAH",
+   "q": "¿Qué encontraron Mitteldorf y Hooker en los historiales de 14.235 niños de Florida?",
+   "libroLab": "Lo que dice quien lo difunde",
+   "libro": [
+    {
+     "t": "El blog The Focal Points, de Peter McCullough, lo presentó el 19 de noviembre de 2026 como «estudio de última hora» con este titular: más de 3 veces más autismo en los niños que recibieron varias dosis de triple vírica y de hepatitis B que en los no vacunados. Lo firma Nicolas Hulscher, que se presenta como epidemiólogo y administrador de la Fundación McCullough.",
+     "r": [
+      "hulscher2026"
+     ]
+    },
+    {
+     "t": "Cifras que da el blog: 14.235 niños, de ellos 4.532 sin ninguna vacuna registrada, seguidos de 1990 a 2010 (156.585 años-paciente). Autismo, frente a niños sin vacunas registradas: +64 % con una dosis de triple vírica, +95 % con una de triple vírica y una de hepatitis B y +218 % en la categoría con más dosis de ambas. Con la vacuna de la gripe, 4 veces más asma y 3 veces más autismo. Infecciones respiratorias diagnosticadas cada año: 47 % en los totalmente vacunados frente a 21 % en los no vacunados. Retraso del desarrollo: +150 % en los más vacunados.",
+     "r": [
+      "hulscher2026"
+     ]
+    },
+    {
+     "t": "El blog reconoce que, al tener en cuenta las visitas al médico, el aumento del autismo se mantuvo solo «en algunas comparaciones»: con la triple vírica y la hepatitis B, en los niños con exactamente 3 revisiones al año, y con la de la gripe, en los niños con 1 o 2.",
+     "r": [
+      "hulscher2026"
+     ]
+    },
+    {
+     "t": "El blog dice que el resultado coincide con otros 12 estudios de vacunados frente a no vacunados reunidos en una revisión propia, «Determinants of Autism Spectrum Disorder». Esa revisión la firman Hulscher, McCullough y otros, entre ellos Andrew Wakefield; según su resumen, de 136 estudios sobre vacunas o sus componentes, 29 no encontraron relación con el autismo u otros trastornos del neurodesarrollo y 107 «infirieron un posible vínculo».",
+     "r": [
+      "hulscher2026",
+      "hulscher2026r"
+     ]
+    }
+   ],
+   "compLab": "Lo que dice el resumen del estudio (el texto completo no se ha podido leer)",
+   "comp": [
+    {
+     "t": "Autores y revista: Josh Mitteldorf y Brian Hooker, publicado el 18 de noviembre de 2026 en el Journal of Independent Medicine. Datos de Medicaid de Florida (el seguro público para familias con pocos ingresos) de 1990 a 2010: 14.235 niños con historial completo desde el nacimiento hasta los 10 años y nueve diagnósticos estudiados.",
+     "r": [
+      "mitteldorf2026"
+     ]
+    },
+    {
+     "t": "Cómo intentan corregir el sesgo de las visitas al médico: agrupan cada año de cada niño según el número de revisiones del niño sano registradas, y comparan vacunados y no vacunados solo dentro de cada grupo. Así, dicen, igualan la tendencia a ir al médico.",
+     "r": [
+      "mitteldorf2026"
+     ]
+    },
+    {
+     "t": "Resultados que da el resumen: las vacunas con resultados «menos perjudiciales» fueron la DTP-Hib, la del papiloma y la neumocócica; las «más perjudiciales», la de la gripe, la triple vírica y las combinaciones de difteria y tétanos. La de la gripe tuvo la correlación más alta con el total de diagnósticos (R = 0,172) y se asoció con 4 veces más asma y 3 veces más autismo. Los totalmente vacunados tuvieron más diagnósticos de infección respiratoria (47 % frente a 21 % al año). El número total de vacunas se asoció con más del doble de TDAH, autismo y asma, y con más diagnósticos en 8 de las 9 enfermedades.",
+     "r": [
+      "mitteldorf2026"
+     ]
+    },
+    {
+     "t": "Más datos, según The Defender, la web de noticias de Children's Health Defense: 9.703 niños tenían al menos una vacuna registrada y 4.532 ninguna. En total hubo 4.360 diagnósticos de asma, 2.267 de TDAH, 4.411 de retraso del desarrollo y 152 de autismo. El estudio también vio asociaciones en sentido contrario: menos otitis con las vacunas de la hepatitis A y de la gripe, y menos TDAH con la del Hib; los autores piden prudencia porque podrían deberse al mismo sesgo.",
+     "r": [
+      "defender2026"
+     ]
+    },
+    {
+     "t": "Limitaciones que reconocen los propios autores (según The Defender): el estudio no puede demostrar causa y puede haber factores de confusión; por ejemplo, un niño con asma tiene más motivos para recibir la vacuna de la gripe. Como los datos van por años y no por fechas, no siempre saben si la vacuna fue antes que el diagnóstico. Los datos pueden estar incompletos porque los niños pueden recibir atención fuera de Medicaid. No hay datos de semanas de gestación ni de salud de la madre. En aquellos años el autismo y el TDAH se diagnosticaban menos y el calendario tenía la mitad de vacunas. Llaman a sus resultados «sugerentes, no definitivos» y piden repetir el análisis con datos más amplios y completos. La propia revista, al presentar el número, advierte que por ser observacional sus correlaciones no demuestran causa.",
+     "r": [
+      "defender2026",
+      "ima2026"
+     ]
+    },
+    {
+     "t": "Lo que no hemos podido ver: los intervalos de confianza, cuántos niños hay en cada grupo de revisiones, cómo se decidió exactamente quién estaba vacunado y quién financió el estudio.",
+     "r": [
+      "mitteldorf2026"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "Quién lo firma. The Defender presenta a Josh Mitteldorf como investigador independiente y a Brian Hooker como director científico de Children's Health Defense, la organización que edita esa web.",
+     "r": [
+      "defender2026"
+     ]
+    },
+    {
+     "t": "En un estudio anterior de 2020 sobre niños vacunados y no vacunados, Hooker declaró ser asesor científico pagado de Focus for Health, miembro del patronato de Children's Health Defense y contratista pagado de esa organización, y padre de un hijo con autismo. Ese estudio de 2020, con datos de tres consultas de EE. UU., asoció la vacunación en el primer año con más retraso del desarrollo (OR 2,18), asma (OR 4,49) e infecciones de oído (OR 2,13); sus autores advierten que solo permitía calcular asociaciones sin ajustar.",
+     "r": [
+      "hooker2020"
+     ]
+    },
+    {
+     "t": "La revista la edita la Independent Medical Alliance (antes FLCCC Alliance). Se presenta como revisada por otros científicos y dice que funcionará sin financiación de farmacéuticas ni de agencias gubernamentales.",
+     "r": [
+      "jim2026"
+     ]
+    },
+    {
+     "t": "Andrew Wakefield, coautor de la revisión que cita el blog, firmó el artículo de 1998 en The Lancet sobre la triple vírica, que la revista retiró.",
+     "r": [
+      "wakefield1998",
+      "hulscher2026r"
+     ]
+    },
+    {
+     "t": "No hemos encontrado críticas publicadas de este estudio de 2026. Sí las hay de un análisis anterior con datos de Medicaid de Florida (Mawson y otros, 2025, niños nacidos de 1999 a 2002), que también asoció las vacunas con trastornos del neurodesarrollo. Science Feedback le reprochaba tres cosas: no tener en cuenta que los niños vacunados van más al médico; decidir quién estaba vacunado solo por las facturas a Medicaid, de modo que un niño vacunado por otro programa público (Vaccines for Children) podía contarse como no vacunado; y contar solo los diagnósticos hechos entre los 5 y los 9 años. Añade que ese análisis lo financió el National Vaccine Information Center, una organización que Science Feedback describe como contraria a las vacunas.",
+     "r": [
+      "sciencefeedback2025b"
+     ]
+    },
+    {
+     "t": "Qué cambia en el estudio de 2026, según su resumen: sí intenta corregir las visitas al médico (agrupando por revisiones del niño sano) y cuenta los diagnósticos desde el nacimiento hasta los 10 años. Los propios autores reconocen que los niños pueden recibir atención fuera de Medicaid; sin el texto completo no sabemos cuántos de los «no vacunados» podrían estar vacunados por otra vía.",
+     "r": [
+      "mitteldorf2026",
+      "sciencefeedback2025b"
+     ]
+    },
+    {
+     "t": "Estudios grandes con otros resultados: 657.461 niños daneses sin más autismo con la triple vírica (HR 0,93; intervalo 0,85 a 1,02), tampoco en hermanos de niños con autismo; 1,2 millones de niños daneses sin más asma, alergias, enfermedades autoinmunes ni trastornos del neurodesarrollo según el aluminio recibido con las vacunas. Ninguno de los dos compara con niños sin ninguna vacuna.",
+     "r": [
+      "hviid2019",
+      "andersson2025"
+     ]
+    }
+   ],
+   "balance": "Es un estudio publicado con un diseño que intenta corregir el sesgo más criticado en estos trabajos, el de las visitas al médico, y encuentra asociaciones entre vacunas y varios diagnósticos. Pero no hemos podido leer el texto completo: no sabemos con qué margen de error se calcula cada cifra, cómo se clasificó a los vacunados ni quién lo pagó, y hay pocos casos de autismo (152 en total). Los propios autores lo llaman «sugerente, no definitivo». Uno de ellos es director científico de Children's Health Defense, lo difunde la Fundación McCullough y lo publica la revista de una organización que se presenta como independiente de farmacéuticas y gobiernos. Eso no invalida los datos; es la misma información que esta web da de los estudios pagados por fabricantes (ver la pestaña Financiación). Los estudios grandes de Dinamarca no encuentran relación entre la triple vírica y el autismo.",
+   "pend": [
+    "Texto completo del estudio: la revista exige registrarse y no hemos creado una cuenta. Si nos lo pasas en PDF, lo leemos y completamos este apartado.",
+    "Financiación y conflictos de interés declarados en el estudio de 2026 (están en el texto completo).",
+    "Críticas publicadas a este estudio concreto: no hemos encontrado ninguna a 8 de diciembre de 2026. Un buscador atribuye una crítica a un «profesor Morris», pero no hemos encontrado dónde se publicó.",
+    "Texto completo de la revisión «Determinants of Autism Spectrum Disorder», incluida su tabla 4 con los 12 estudios de vacunados frente a no vacunados."
+   ]
+  },
+  {
    "id": "simultaneas",
    "h": "Varias vacunas el mismo día",
    "q": "¿Dan más efectos secundarios varias vacunas juntas que por separado?",
@@ -1835,8 +2016,894 @@
    "pend": []
   }
  ],
- "librosNota": "Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), y un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025. Son fuentes con una posición propia, no fuentes oficiales ni estudios revisados por otros científicos. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. Lo que no se ha podido abrir figura como pendiente.",
+ "librosNota": "Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025 y un estudio de 2026 con datos de Medicaid de Florida (Mitteldorf y Hooker). Son fuentes con una posición propia, no fuentes oficiales. Salvo el estudio de Florida, publicado en una revista que dice someter los artículos a revisión por otros científicos, no han pasado esa revisión. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. Lo que no se ha podido abrir figura como pendiente.",
  "noIncluido": "No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. Tratan de historia o de vacunas que no están en esta web, o necesitarían comprobar muchas fuentes que no hemos podido revisar todavía.",
+ "fund": {
+  "intro": [
+   "Para cada fuente que cita esta web indicamos quién la firma, quién la paga y qué conflictos de interés declaran sus autores. Aplicamos el mismo criterio a los estudios de los fabricantes, a los de agencias públicas y a los de autores que cuestionan las vacunas.",
+   "Saber quién paga un estudio no dice si sus resultados son correctos o falsos: un estudio pagado por un fabricante puede estar bien hecho, y uno independiente puede tener errores. Sí ayuda a leerlo con más cuidado y a buscar si otros, con otros intereses, llegan a lo mismo.",
+   "De dónde salen estos datos: de PubMed (dónde trabajan los autores, financiación registrada y declaración de conflictos) y, cuando el artículo completo es gratuito, de PubMed Central; del resto, de la propia fuente. «No consta en PubMed» significa que PubMed no lo recoge, no que no exista: para saberlo habría que leer el artículo completo. En cada referencia de la web, la etiqueta pequeña junto al nombre lleva aquí."
+  ],
+  "pend": [
+   "Declaraciones de conflictos de interés de los miembros del Comité Asesor de Vacunas de la AEP: la página no se pudo abrir.",
+   "Financiación de Science Feedback: sus páginas de financiación y transparencia devolvieron error 404.",
+   "Financiación de los grandes ensayos de las vacunas del rotavirus (Ruiz-Palacios 2006 y Vesikari 2006) y de otros 33 artículos: no consta en PubMed; habría que leer cada artículo completo. El registro de ensayos clinicaltrials.gov no es accesible desde nuestro entorno.",
+   "Estudio de Medicaid de Florida (Mitteldorf y Hooker 2026): su financiación y conflictos están en el texto completo, que exige registrarse.",
+   "Andersson 2025: los formularios de conflictos de interés publicados con el artículo no se han abierto."
+  ],
+  "cats": [
+   {
+    "k": "fab",
+    "n": "Fabricante",
+    "d": "La paga una empresa que fabrica vacunas o la firman empleados suyos."
+   },
+   {
+    "k": "mix",
+    "n": "Con vínculos con fabricantes",
+    "d": "El estudio no lo paga un fabricante (o no consta), pero algún autor o su institución declara pagos o relación con fabricantes."
+   },
+   {
+    "k": "ag",
+    "n": "Agencia o instituto sanitario público",
+    "d": "La firman trabajadores de agencias o institutos sanitarios públicos (CDC, FDA, institutos nacionales)."
+   },
+   {
+    "k": "ind",
+    "n": "Universidad, hospital o fundación",
+    "d": "Financiación pública o de fundaciones, o sin financiación, y sin conflictos con fabricantes en lo declarado."
+   },
+   {
+    "k": "nd",
+    "n": "No consta quién la paga",
+    "d": "Sabemos dónde trabajan los autores, pero PubMed no recoge su financiación ni sus conflictos de interés."
+   },
+   {
+    "k": "crit",
+    "n": "Autores o entidades que cuestionan las vacunas",
+    "d": "Libros, estudios o personas que sostienen que las vacunas causan más daño del reconocido, o con demandas contra ellas."
+   },
+   {
+    "k": "of",
+    "n": "Documento oficial",
+    "d": "Fichas técnicas, calendario, organismos (OMS, FDA, Ministerio) y sociedades científicas. No son estudios."
+   },
+   {
+    "k": "otro",
+    "n": "Prensa, institución o verificador",
+    "d": "Notas de prensa, periodistas y verificadores de datos."
+   }
+  ],
+  "items": {
+   "yang2010": {
+    "cat": "fab",
+    "quien": "MedImmune (EE. UU.): el autor principal trabaja allí.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "pellegrini2009": {
+    "cat": "fab",
+    "quien": "Novartis Vaccines and Diagnostics (Siena, Italia): el autor principal trabaja allí.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "verstraeten2008": {
+    "cat": "fab",
+    "quien": "GlaxoSmithKline Biologicals (Bélgica): el autor principal trabaja allí.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "angelo2014": {
+    "cat": "fab",
+    "quien": "GlaxoSmithKline Vaccines (Bélgica).",
+    "paga": "No consta la fuente de financiación en el resumen; los autores son empleados de GSK. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Siete autores son empleados de GSK Vaccines y seis tienen acciones de la empresa; uno tiene patentes y cobró derechos de Wyeth Vaccines."
+   },
+   "manzotti2026": {
+    "cat": "fab",
+    "quien": "Hospital Alemán y Fundación Stamboulian (Buenos Aires).",
+    "paga": "CSL Seqirus (fabricante de vacunas de la gripe), para aspectos operativos del estudio.",
+    "coi": "Dos autores han cobrado asesorías de Seqirus, Sanofi, Pfizer, MSD o GSK; uno participa en un comité de ensayos de Sanofi. Dicen que el financiador no intervino en el diseño ni en el análisis."
+   },
+   "dosreis2026": {
+    "cat": "fab",
+    "quien": "Universidad de Maryland (EE. UU.) y GSK.",
+    "paga": "GlaxoSmithKline Biologicals.",
+    "coi": "Cinco autores son empleados de GSK con acciones de la empresa; otra autora recibe fondos de los NIH, PCORI y Genentech y asesora a Alexion."
+   },
+   "kluberg2026": {
+    "cat": "fab",
+    "quien": "Harvard Pilgrim Health Care Institute (EE. UU.), con aseguradoras sanitarias.",
+    "paga": "GlaxoSmithKline Biologicals.",
+    "coi": "El instituto recibió dinero de GSK para este estudio; varios autores trabajan para aseguradoras o tienen acciones de ellas."
+   },
+   "razzini2026": {
+    "cat": "fab",
+    "quien": "Instituto de Investigación Sanitaria de Santiago de Compostela (España) y Sanofi Vaccines (Francia).",
+    "paga": "Sanofi y AstraZeneca. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Tres autores son empleados de Sanofi con acciones; el investigador principal ha dirigido ensayos y ha cobrado asesorías o viajes de numerosos fabricantes (GSK, Pfizer, Sanofi, MSD y otros)."
+   },
+   "chen2017": {
+    "cat": "fab",
+    "quien": "Institutos Nacionales de Control de Alimentos y Medicamentos (Pekín, China); un coautor trabaja en Sino Vac Biotech, fabricante de vacunas.",
+    "paga": "Fondos públicos chinos (Fondo Nacional de Ciencia y Tecnología, Academia China de Ciencias, Fundación Postdoctoral). PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Declaran no tener conflictos de interés."
+   },
+   "vygen2020": {
+    "cat": "mix",
+    "quien": "Instituto Robert Koch (Alemania, instituto público).",
+    "paga": "No consta en PubMed.",
+    "coi": "Un autor participa en dos iniciativas sobre la tosferina financiadas por Sanofi; los demás declaran no tener conflictos."
+   },
+   "arbyn2018": {
+    "cat": "mix",
+    "quien": "Sciensano (Bélgica) y otros; revisión Cochrane.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Varios autores recibieron ayudas para viajes de GSK y MSD-Sanofi Pasteur hasta 2007-2008. Cochrane revisó los conflictos de los autores tras recibir quejas. Casi todos los ensayos que analiza los pagaron los fabricantes."
+   },
+   "sumsuzzman2025": {
+    "cat": "mix",
+    "quien": "Universidad de York (Canadá) y otros.",
+    "paga": "Consejo de Investigación en Ciencias Naturales e Ingeniería de Canadá y Red Canadiense de Investigación en Inmunización. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "La universidad de un autor ha recibido dinero de GSK, Janssen, Sanofi, Merck, Pfizer y otros para ensayos, y él ha cobrado asesorías (pagadas a la universidad); otro autor ha cobrado asesorías de Sanofi y Janssen. Dicen que no tienen relación con este estudio."
+   },
+   "trusinska2026": {
+    "cat": "mix",
+    "quien": "Universidad de Edimburgo e Imperial College de Londres (Reino Unido).",
+    "paga": "Sin financiación para el estudio.",
+    "coi": "La institución de un autor recibió dinero de Pfizer para otro estudio sobre neumonía (terminado en 2023); ese autor preside sin cobrar el comité de vacunas del Reino Unido (JCVI). Los demás, sin conflictos."
+   },
+   "daley2023": {
+    "cat": "mix",
+    "quien": "Kaiser Permanente Colorado (EE. UU.), dentro de la red Vaccine Safety Datalink.",
+    "paga": "Contrato de los CDC (gobierno de EE. UU.) para el proyecto Vaccine Safety Datalink. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Declaran no tener conflictos; una autora indica que un familiar directo tiene acciones de Merck, Abbott y AstraZeneca."
+   },
+   "mitkus2011": {
+    "cat": "ag",
+    "quien": "FDA (agencia del medicamento de EE. UU.), Centro de Evaluación de Productos Biológicos.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "mitkus2013": {
+    "cat": "ag",
+    "quien": "FDA (agencia del medicamento de EE. UU.), Centro de Evaluación de Productos Biológicos.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "ball2001": {
+    "cat": "ag",
+    "quien": "FDA (EE. UU.), Oficina de Investigación y Revisión de Vacunas.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "varricchio2004": {
+    "cat": "ag",
+    "quien": "FDA (EE. UU.), Centro de Evaluación de Productos Biológicos.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "goud2021": {
+    "cat": "ag",
+    "quien": "FDA (EE. UU.) y la empresa contratista Acumen.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Cinco autores recibieron dinero de Acumen (contratista de la FDA) durante el estudio."
+   },
+   "destefano2013": {
+    "cat": "ag",
+    "quien": "Oficina de Seguridad de las Inmunizaciones de los CDC (EE. UU.).",
+    "paga": "PubMed la marca como financiada por el Servicio de Salud Pública del gobierno de EE. UU..",
+    "coi": "No consta en PubMed."
+   },
+   "thompson2007": {
+    "cat": "ag",
+    "quien": "CDC (EE. UU.).",
+    "paga": "PubMed la marca como financiada por el Servicio de Salud Pública del gobierno de EE. UU..",
+    "coi": "No consta en PubMed."
+   },
+   "roush2007": {
+    "cat": "ag",
+    "quien": "CDC (EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "papania1999": {
+    "cat": "ag",
+    "quien": "CDC (EE. UU.), Programa Nacional de Inmunización.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "armstrong1999": {
+    "cat": "ag",
+    "quien": "Fundación Nacional de Enfermedades Infecciosas y CDC (EE. UU.).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "phillips2009": {
+    "cat": "ag",
+    "quien": "Centro de Investigación en Salud del Departamento de Defensa de EE. UU.",
+    "paga": "PubMed la marca como financiada por el gobierno de EE. UU. (fuera del Servicio de Salud Pública).",
+    "coi": "No consta en PubMed."
+   },
+   "sakaguchi1996": {
+    "cat": "ag",
+    "quien": "Instituto Nacional de Salud (Tokio, Japón).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "hviid2003": {
+    "cat": "ag",
+    "quien": "Statens Serum Institut (Dinamarca).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "hviid2019": {
+    "cat": "ag",
+    "quien": "Statens Serum Institut (Dinamarca) y otros.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "andersson2025": {
+    "cat": "ag",
+    "quien": "Statens Serum Institut y hospitales universitarios (Dinamarca).",
+    "paga": "No consta en PubMed.",
+    "coi": "Los formularios de conflictos están publicados con el artículo (no los hemos abierto: pendiente)."
+   },
+   "matsumura2023": {
+    "cat": "ind",
+    "quien": "Universidad Kindai (Japón).",
+    "paga": "Sociedad Japonesa para la Promoción de la Ciencia y NIH (EE. UU.).",
+    "coi": "No consta en PubMed."
+   },
+   "lidholm2022": {
+    "cat": "ind",
+    "quien": "Universidad de Gotemburgo y Hospital Universitario Sahlgrenska (Suecia).",
+    "paga": "Fondos del Estado sueco (acuerdo ALF) y del propio departamento.",
+    "coi": "Declaran no tener conflictos."
+   },
+   "lidholm2023": {
+    "cat": "ind",
+    "quien": "Universidad de Gotemburgo y Hospital Universitario Sahlgrenska (Suecia).",
+    "paga": "Fondos del Estado sueco (acuerdo ALF).",
+    "coi": "No consta en PubMed."
+   },
+   "tang2023": {
+    "cat": "ind",
+    "quien": "Hospital universitario de Zhejiang (China).",
+    "paga": "No consta en PubMed.",
+    "coi": "Declaran no tener conflictos."
+   },
+   "klute2025": {
+    "cat": "ind",
+    "quien": "Hospital Universitario de Ulm (Alemania) y otros.",
+    "paga": "No consta en PubMed.",
+    "coi": "Declaran no tener conflictos."
+   },
+   "czerniel2025": {
+    "cat": "ind",
+    "quien": "Universidad de Ciencias Médicas de Poznan (Polonia).",
+    "paga": "Centro Nacional de Investigación y Desarrollo de Polonia. La empresa Lipoid les cedió las sustancias.",
+    "coi": "Declaran no tener conflictos."
+   },
+   "gadad2015": {
+    "cat": "ind",
+    "quien": "Centro Médico de la Universidad de Texas y Centro Nacional de Primates de Washington (EE. UU.).",
+    "paga": "PubMed la marca como financiada por los Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "coi": "Declaran no tener conflictos."
+   },
+   "fry2025": {
+    "cat": "ind",
+    "quien": "Universidad Case Western Reserve (EE. UU.).",
+    "paga": "PubMed la marca como financiada por los Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "coi": "Dos autores recibieron becas de los NIH; ningún otro conflicto."
+   },
+   "gidengil2021": {
+    "cat": "ind",
+    "quien": "RAND Corporation y otros (EE. UU.).",
+    "paga": "PubMed la marca como financiada por el Servicio de Salud Pública del gobierno de EE. UU..",
+    "coi": "Declaran no tener conflictos."
+   },
+   "dipietrantonj2021": {
+    "cat": "ind",
+    "quien": "Servicios de salud pública regionales (Italia); revisión Cochrane.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Todos los autores: «ninguno conocido»."
+   },
+   "olshansky2017": {
+    "cat": "ind",
+    "quien": "S. Jay Olshansky y Leonard Hayflick, creador de la línea celular WI-38.",
+    "paga": "En parte, Fundación MacArthur.",
+    "coi": "Declaran no tener conflictos."
+   },
+   "chung2014": {
+    "cat": "ind",
+    "quien": "Chung EH, revisión en Clinical and Experimental Vaccine Research.",
+    "paga": "No consta en PubMed.",
+    "coi": "Declara no tener conflictos."
+   },
+   "rid2014": {
+    "cat": "ind",
+    "quien": "King's College de Londres, OMS y otros: informe de una consulta de expertos de la OMS.",
+    "paga": "La consulta la apoyó PATH, organización sin ánimo de lucro financiada por la Fundación Bill y Melinda Gates; una autora tenía una beca de la Unión Europea. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Varios autores han participado en ensayos de vacunas con placebo."
+   },
+   "mcgirr2015": {
+    "cat": "ind",
+    "quien": "Universidad de Toronto (Canadá).",
+    "paga": "Institutos Canadienses de Investigación en Salud (públicos). PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "pichichero2008": {
+    "cat": "ind",
+    "quien": "Universidad de Rochester (EE. UU.).",
+    "paga": "Instituto Nacional de Alergias y Enfermedades Infecciosas (NIH, EE. UU.). PubMed la marca como financiada por los Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "coi": "No consta en PubMed."
+   },
+   "burbacher2005": {
+    "cat": "ind",
+    "quien": "Universidad de Washington (EE. UU.).",
+    "paga": "Varios institutos de los NIH (EE. UU.). PubMed la marca como financiada por los Institutos Nacionales de Salud de EE. UU. (NIH). PubMed la marca como financiada por el Servicio de Salud Pública del gobierno de EE. UU..",
+    "coi": "No consta en PubMed."
+   },
+   "klein2012": {
+    "cat": "ind",
+    "quien": "Centro de Estudio de Vacunas de Kaiser Permanente (EE. UU.).",
+    "paga": "Kaiser Permanente, según el resumen. PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "lazarus2011": {
+    "cat": "ind",
+    "quien": "Lazarus R y otros (EE. UU.): informe final de una subvención pública.",
+    "paga": "Subvención de la Agencia de Investigación y Calidad Sanitaria del gobierno de EE. UU. (AHRQ).",
+    "coi": "No consta en el informe."
+   },
+   "lamerato2020": {
+    "cat": "ind",
+    "quien": "Henry Ford Health y Universidad Wayne State (Detroit, EE. UU.). Según el abogado Aaron Siri, él y la organización ICAN pidieron el estudio.",
+    "paga": "El borrador dice que no tuvo financiación externa.",
+    "coi": "No consta en el borrador."
+   },
+   "jefferson2004": {
+    "cat": "nd",
+    "quien": "Cochrane Vaccines Field (Italia).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "masson2022": {
+    "cat": "nd",
+    "quien": "INSERM y Universidad Paris-Est Créteil (Francia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "boretti2021": {
+    "cat": "nd",
+    "quien": "Universidad Príncipe Mohammad bin Fahd (Arabia Saudí).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "bergfors2003": {
+    "cat": "nd",
+    "quien": "Universidad de Gotemburgo (Suecia).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "trollfors2020": {
+    "cat": "nd",
+    "quien": "Hospital Universitario Sahlgrenska (Suecia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "taylor2014": {
+    "cat": "nd",
+    "quien": "Universidad de Sídney (Australia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "yoshimasu2014": {
+    "cat": "nd",
+    "quien": "Universidad Médica de Wakayama (Japón).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "barbaud2022": {
+    "cat": "nd",
+    "quien": "Sorbona e INSERM (Francia) y Hospital de Gentofte (Dinamarca).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "sellaturay2022": {
+    "cat": "nd",
+    "quien": "Hospitales Universitarios de Cambridge (Reino Unido).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "gajdova1993": {
+    "cat": "nd",
+    "quien": "Instituto de Medicina Preventiva y Clínica (Bratislava, Eslovaquia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "sipahi2025": {
+    "cat": "nd",
+    "quien": "Universidad de Ciencias de la Salud (Turquía).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "sarti2020": {
+    "cat": "nd",
+    "quien": "Hospital Pediátrico Meyer (Florencia) y Hospital Necker (París).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "kelso1993": {
+    "cat": "nd",
+    "quien": "Hospital Naval de San Diego (EE. UU.).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "lippi2010": {
+    "cat": "nd",
+    "quien": "Hospital universitario de Verona (Italia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "asa2002": {
+    "cat": "nd",
+    "quien": "Universidad Tulane (EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "hewitson2010": {
+    "cat": "nd",
+    "quien": "Universidad de Pittsburgh (EE. UU.).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "hewitson2009": {
+    "cat": "nd",
+    "quien": "Universidad de Pittsburgh y Thoughtful House Center for Children (Austin, EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "hazell2006": {
+    "cat": "nd",
+    "quien": "Drug Safety Research Unit (Southampton, Reino Unido).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "werzberger1992": {
+    "cat": "nd",
+    "quien": "Kiryas Joel Institute of Medicine (Nueva York, EE. UU.).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "ruizpalacios2006": {
+    "cat": "nd",
+    "quien": "Instituto Nacional de Ciencias Médicas y Nutrición (México) y otros. Gran ensayo de una vacuna atenuada contra el rotavirus.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "vesikari2006": {
+    "cat": "nd",
+    "quien": "Universidad de Tampere (Finlandia) y otros. Gran ensayo de una vacuna pentavalente contra el rotavirus.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "block2007": {
+    "cat": "nd",
+    "quien": "Kentucky Pediatric/Adult Research (EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "grimaldi2014": {
+    "cat": "nd",
+    "quien": "LA-SER y Conservatorio Nacional de Artes y Oficios (París, Francia).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "glanz2013": {
+    "cat": "nd",
+    "quien": "Kaiser Permanente Colorado (EE. UU.).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "shneyer2009": {
+    "cat": "nd",
+    "quien": "Universidad de Haifa (Israel).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "madsen2002": {
+    "cat": "nd",
+    "quien": "Centro Danés de Epidemiología (Aarhus, Dinamarca).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "mckeever2004": {
+    "cat": "nd",
+    "quien": "Universidad de Nottingham (Reino Unido).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "fombonne2006": {
+    "cat": "nd",
+    "quien": "Universidad McGill (Montreal, Canadá).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "shah2007": {
+    "cat": "nd",
+    "quien": "Universidad Johns Hopkins (EE. UU.).",
+    "paga": "PubMed la marca como financiada por los Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "coi": "No consta en PubMed."
+   },
+   "leuridan2010": {
+    "cat": "nd",
+    "quien": "Universidad de Amberes (Bélgica).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "silfverdal2009": {
+    "cat": "nd",
+    "quien": "Hospital Universitario de Örebro (Suecia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "christie1994": {
+    "cat": "nd",
+    "quien": "Universidad de Cincinnati (EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "wakefield1998": {
+    "cat": "nd",
+    "quien": "Royal Free Hospital (Londres). Artículo retirado por la revista.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "mckinlay1977": {
+    "cat": "nd",
+    "quien": "McKinlay JB y McKinlay SM (EE. UU.); PubMed no recoge su afiliación.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "vanpanhuis2013": {
+    "cat": "nd",
+    "quien": "van Panhuis WG y otros (EE. UU.).",
+    "paga": "No hemos encontrado la declaración de financiación (pendiente).",
+    "coi": "No hemos encontrado la declaración (pendiente)."
+   },
+   "deisher2015": {
+    "cat": "crit",
+    "quien": "Deisher TA y otros. PubMed no recoge su afiliación. Concluye que las vacunas hechas con células fetales pueden causar autismo.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "hooker2020": {
+    "cat": "crit",
+    "quien": "Brian Hooker y Neil Z. Miller (EE. UU.).",
+    "paga": "No consta en PubMed.",
+    "coi": "Hooker: asesor científico pagado de Focus for Health, miembro del patronato de Children's Health Defense y contratista pagado de esa organización; padre de un joven con autismo. Miller: director del Thinktwice Global Vaccine Institute y consultor pagado de Physicians for Informed Consent."
+   },
+   "mitteldorf2026": {
+    "cat": "crit",
+    "quien": "Josh Mitteldorf (investigador independiente) y Brian Hooker (director científico de Children's Health Defense), según The Defender.",
+    "paga": "Pendiente: está en el texto completo, que exige registrarse. La revista dice no aceptar dinero de farmacéuticas ni de gobiernos.",
+    "coi": "Pendiente (texto completo)."
+   },
+   "hulscher2026": {
+    "cat": "crit",
+    "quien": "Nicolas Hulscher, administrador de la Fundación McCullough, en el blog de Peter McCullough, coautor de la revisión que cita.",
+    "paga": "No consta.",
+    "coi": "No declara ninguno."
+   },
+   "hulscher2026r": {
+    "cat": "crit",
+    "quien": "Hulscher, McCullough, Wakefield y otros.",
+    "paga": "Pendiente (texto completo).",
+    "coi": "Pendiente (texto completo)."
+   },
+   "siri2025": {
+    "cat": "crit",
+    "quien": "Aaron Siri, abogado; su despacho lleva cientos de demandas por daños de vacunas y representa a la organización ICAN.",
+    "paga": "Declaración ante el Senado de EE. UU.",
+    "coi": "Interés en litigios: lo declara él mismo."
+   },
+   "tortugas": {
+    "cat": "crit",
+    "quien": "Autores anónimos (2022).",
+    "paga": "No consta.",
+    "coi": "No consta (autores anónimos)."
+   },
+   "tortugasrefs": {
+    "cat": "crit",
+    "quien": "Documento de referencias de «Tortugas hasta el final».",
+    "paga": "No consta.",
+    "coi": "No consta."
+   },
+   "desv": {
+    "cat": "crit",
+    "quien": "Suzanne Humphries (médica) y Roman Bystrianyk (2015).",
+    "paga": "No consta.",
+    "coi": "No consta."
+   },
+   "defender2026": {
+    "cat": "crit",
+    "quien": "Brenda Baletti en The Defender, la web de noticias de Children's Health Defense, organización en la que trabaja Brian Hooker, coautor del estudio.",
+    "paga": "Children's Health Defense, que edita la web (la copia pide donaciones para ella).",
+    "coi": "Hooker, coautor del estudio que se comenta, es director científico de la organización."
+   },
+   "fda": {
+    "cat": "of",
+    "quien": "FDA, agencia del medicamento de EE. UU.",
+    "paga": "Gobierno de EE. UU.",
+    "coi": "No aplica."
+   },
+   "min_tio": {
+    "cat": "of",
+    "quien": "Ministerio de Sanidad de España.",
+    "paga": "Gobierno de España.",
+    "coi": "No aplica."
+   },
+   "calendario": {
+    "cat": "of",
+    "quien": "Ministerio de Sanidad de España.",
+    "paga": "Gobierno de España.",
+    "coi": "No aplica."
+   },
+   "fichas": {
+    "cat": "of",
+    "quien": "Fichas técnicas aprobadas y publicadas por la AEMPS en CIMA.",
+    "paga": "Cada ficha corresponde a un titular (laboratorio): ver cada vacuna.",
+    "coi": "No aplica."
+   },
+   "ft_hexyon": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Sanofi Winthrop Industrie.",
+    "coi": "No aplica."
+   },
+   "ft_infanrixhexa": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline Biologicals.",
+    "coi": "No aplica."
+   },
+   "ft_vaxelis": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): MCM Vaccine B.V..",
+    "coi": "No aplica."
+   },
+   "ft_prevenar20": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Pfizer Europe MA EEIG.",
+    "coi": "No aplica."
+   },
+   "ft_bexsero": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline Vaccines S.r.l..",
+    "coi": "No aplica."
+   },
+   "ft_rotarix": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline Biologicals.",
+    "coi": "No aplica."
+   },
+   "ft_priorix": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline S.A..",
+    "coi": "No aplica."
+   },
+   "ft_varivax": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Schering Plough S.A..",
+    "coi": "No aplica."
+   },
+   "ft_varilrix": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline S.A..",
+    "coi": "No aplica."
+   },
+   "ft_gardasil9": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Merck Sharp & Dohme B.V..",
+    "coi": "No aplica."
+   },
+   "ft_beyfortus": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Sanofi Winthrop Industrie.",
+    "coi": "No aplica."
+   },
+   "ft_engerixjunior": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): GlaxoSmithKline S.A..",
+    "coi": "No aplica."
+   },
+   "aep1": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep3": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep21": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep27": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep29": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep30": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep31": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep32": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep33": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep35": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep36": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep37": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep38": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep39": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep41": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep42": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "aep43": {
+    "cat": "of",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el capítulo.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "who_hepb": {
+    "cat": "of",
+    "quien": "Organización Mundial de la Salud.",
+    "paga": "No consta en la nota.",
+    "coi": "No aplica."
+   },
+   "who_rub": {
+    "cat": "of",
+    "quien": "Organización Mundial de la Salud.",
+    "paga": "No consta en la nota.",
+    "coi": "No aplica."
+   },
+   "who_sar": {
+    "cat": "of",
+    "quien": "Organización Mundial de la Salud.",
+    "paga": "No consta en la nota.",
+    "coi": "No aplica."
+   },
+   "iom2011": {
+    "cat": "of",
+    "quien": "Instituto de Medicina de EE. UU. (National Academies).",
+    "paga": "No se pudo abrir el informe (pendiente).",
+    "coi": "Pendiente."
+   },
+   "iom2013": {
+    "cat": "of",
+    "quien": "Instituto de Medicina de EE. UU. (National Academies).",
+    "paga": "No se pudo abrir el informe (pendiente).",
+    "coi": "Pendiente."
+   },
+   "mmwr1999": {
+    "cat": "of",
+    "quien": "CDC (EE. UU.), boletín MMWR.",
+    "paga": "Gobierno de EE. UU.",
+    "coi": "No aplica."
+   },
+   "henryford2025": {
+    "cat": "otro",
+    "quien": "Henry Ford Health, institución donde se hizo el borrador de Lamerato.",
+    "paga": "Nota de prensa de la institución.",
+    "coi": "Es parte interesada: defiende su decisión de no publicar el estudio."
+   },
+   "sciencefeedback2025": {
+    "cat": "otro",
+    "quien": "Science Feedback, verificador de datos.",
+    "paga": "Pendiente: sus páginas de financiación devolvieron error 404.",
+    "coi": "Pendiente."
+   },
+   "sciencefeedback2025b": {
+    "cat": "otro",
+    "quien": "Science Feedback, verificador de datos.",
+    "paga": "Pendiente: sus páginas de financiación devolvieron error 404.",
+    "coi": "Pendiente."
+   },
+   "michiganpublic2025": {
+    "cat": "otro",
+    "quien": "Michigan Public, radio pública asociada a NPR.",
+    "paga": "No consta en el artículo.",
+    "coi": "No consta."
+   },
+   "jim2026": {
+    "cat": "otro",
+    "quien": "Journal of Independent Medicine, revista de la Independent Medical Alliance (antes FLCCC Alliance).",
+    "paga": "Dice que funcionará sin dinero de farmacéuticas ni de agencias gubernamentales y pide donaciones.",
+    "coi": "No consta."
+   },
+   "ima2026": {
+    "cat": "otro",
+    "quien": "Independent Medical Alliance, editora de la revista.",
+    "paga": "No consta en la página.",
+    "coi": "No consta."
+   }
+  }
+ },
  "rb": {
   "intro": [
    {
@@ -1853,7 +2920,7 @@
   "caveat": "Cómo leer el gráfico: el riesgo de la enfermedad es lo que puede pasar si te contagias; el de la vacuna es por dosis o por persona vacunada. No se pueden comparar directamente: falta la probabilidad de contagiarte, que depende de cuánto circule la enfermedad, de tu edad y de tu situación. La escala va de «1 de cada 1» (todos) a «1 de cada 10 millones»; cada marca es diez veces más rara que la anterior.",
   "general": [
    {
-    "t": "Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates.",
+    "t": "Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.",
     "r": [],
     "deb": [
      "placebo",
@@ -1861,6 +2928,7 @@
      "causalidad",
      "calendario",
      "henryford",
+     "florida",
      "simultaneas"
     ],
     "ing": []
@@ -2607,6 +3675,16 @@
       "ing": [
        "aluminio"
       ]
+     },
+     {
+      "t": "Un estudio de 2026 con datos de Medicaid de Florida asocia la vacuna de la hepatitis B combinada con la triple vírica con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.",
+      "r": [
+       "mitteldorf2026"
+      ],
+      "deb": [
+       "florida"
+      ],
+      "ing": []
      }
     ],
     "of": [
@@ -3070,6 +4148,16 @@
        "celulashumanas",
        "gelatina"
       ]
+     },
+     {
+      "t": "Un estudio de 2026 con datos de Medicaid de Florida asocia la triple vírica, sola o con la vacuna de la hepatitis B, con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.",
+      "r": [
+       "mitteldorf2026"
+      ],
+      "deb": [
+       "florida"
+      ],
+      "ing": []
      }
     ],
     "of": [

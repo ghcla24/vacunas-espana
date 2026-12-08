@@ -71,7 +71,7 @@ RB_INTRO = [
 ]
 RB_CAVEAT = 'Cómo leer el gráfico: el riesgo de la enfermedad es lo que puede pasar si te contagias; el de la vacuna es por dosis o por persona vacunada. No se pueden comparar directamente: falta la probabilidad de contagiarte, que depende de cuánto circule la enfermedad, de tu edad y de tu situación. La escala va de «1 de cada 1» (todos) a «1 de cada 10 millones»; cada marca es diez veces más rara que la anterior.'
 RB_GENERAL = [
- CV('Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates.', [], deb=['placebo', 'notificacion', 'causalidad', 'calendario', 'henryford', 'simultaneas']),
+ CV('Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.', [], deb=['placebo', 'notificacion', 'causalidad', 'calendario', 'henryford', 'florida', 'simultaneas']),
 ]
 RB_CIERRE = 'La decisión depende de tu situación: coméntala con tu médico, enfermera o farmacéutico.'
 
@@ -246,6 +246,7 @@ RB.append({'id': 'hepatitisB', 'h': 'Hepatitis B',
  ] + HEXA_C,
  'crit': [
   CV('Aplican las críticas generales y las del aluminio como adyuvante.', [], ing=['aluminio']),
+  CV('Un estudio de 2026 con datos de Medicaid de Florida asocia la vacuna de la hepatitis B combinada con la triple vírica con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.', ['mitteldorf2026'], deb=['florida']),
  ],
  'of': [HEXA_OF],
  'pend': [],
@@ -360,6 +361,7 @@ RB.append({'id': 'sarampion', 'h': 'Sarampión',
  'crit': [
   CV('«Desvaneciendo ilusiones» sostiene que las madres vacunadas pasan menos anticuerpos a sus bebés. Está confirmado; los estudios concluyen que hay que proteger a los bebés vacunando a tiempo.', ['desv', 'leuridan2010'], deb=['sarampion']),
   CV('«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Debates.', ['tortugas'], deb=['epidemiologia'], ing=['celulashumanas', 'gelatina']),
+  CV('Un estudio de 2026 con datos de Medicaid de Florida asocia la triple vírica, sola o con la vacuna de la hepatitis B, con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.', ['mitteldorf2026'], deb=['florida']),
  ],
  'of': [
   DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario']),

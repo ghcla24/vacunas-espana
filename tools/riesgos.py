@@ -78,6 +78,7 @@ ref('gadad2015', 'Gadad BS y otros (entre ellos Hewitson L y Sackett GP), 2015. 
 import os as _os
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'rb_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fund_data.py'), encoding='utf-8').read())
 
 def P(titulo, peso, texto, refs):
     for r in refs:
@@ -331,6 +332,7 @@ out = {
  'debates': DEB,
  'librosNota': LIBROS_NOTA,
  'noIncluido': NO_INCLUIDO,
+ 'fund': {'intro': FUND_INTRO, 'pend': FUND_PEND, 'cats': [{'k': k, 'n': n, 'd': d} for k, n, d in FUND_CATS], 'items': FUND},
  'rb': {'intro': RB_INTRO, 'caveat': RB_CAVEAT, 'general': RB_GENERAL, 'cierre': RB_CIERRE, 'items': RB, 'pend': RB_PEND},
 }
 # Comprobación: todas las referencias usadas existen y todas las definidas se usan
@@ -351,9 +353,12 @@ for c in RB:
             used.update(it['r'])
 unused = set(R) - used
 assert not unused, unused
+assert set(FUND) == set(R), (set(R) - set(FUND), set(FUND) - set(R))
+assert all(f['cat'] in [c[0] for c in FUND_CATS] for f in FUND.values())
 SHORT={'lamerato2020':'Lamerato y otros (borrador)','henryford2025':'Henry Ford Health 2025','sciencefeedback2025':'Science Feedback 2025','michiganpublic2025':'Michigan Public 2025','tortugas':'Tortugas hasta el final','desv':'Desvaneciendo ilusiones','tortugasrefs':'Referencias de «Tortugas»','fichas':'Fichas técnicas (CIMA)','calendario':'Calendario 2026','iom2011':'IOM 2011','iom2013':'IOM 2013','mmwr1999':'CDC 1999','vanpanhuis2013':'van Panhuis 2013','ruizpalacios2006':'Ruiz-Palacios 2006','vygen2020':'Vygen-Bonnet 2020','mcgirr2015':'McGirr 2015','mckeever2004':'McKeever 2004','mckinlay1977':'McKinlay 1977','destefano2013':'DeStefano 2013','grimaldi2014':'Grimaldi-Bensouda 2014','fda':'FDA','aep1':'AEP, manual cap. 1','aep3':'AEP, manual cap. 3','min_tio':'Ministerio de Sanidad','dosreis2026':'Dos Reis 2026','sipahi2025':'Sipahi Cimen 2025','olshansky2017':'Olshansky y Hayflick 2017'}
 import re as _re
 SHORT.update(FT_SHORT)
+SHORT.update({'mitteldorf2026':'Mitteldorf y Hooker 2026','hulscher2026':'Hulscher 2026 (blog)','hulscher2026r':'Hulscher y otros 2026 (revisión)','jim2026':'Journal of Independent Medicine','ima2026':'IMA 2026','defender2026':'The Defender 2026','sciencefeedback2025b':'Science Feedback 2025 (Mawson)','hooker2020':'Hooker y Miller 2020','wakefield1998':'Wakefield 1998 (retirado)'})
 SHORT.update({'aep%d'%n:'AEP, manual cap. %d'%n for n in (21,27,29,30,31,32,33,35,36,37,38,39,41,42,43)})
 SHORT.update({'who_hepb':'OMS 2026 (hepatitis B)','who_rub':'OMS 2026 (rubéola)','who_sar':'OMS 2026 (sarampión)','dipietrantonj2021':'Di Pietrantonj 2021 (Cochrane)','arbyn2018':'Arbyn 2018 (Cochrane)'})
 for k,v in R.items():
