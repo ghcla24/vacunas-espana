@@ -645,6 +645,12 @@
    "t": "Comentarios y respuestas publicados por la revista",
    "s": "Comentarios y respuestas en Annals"
   },
+  "andersson2025s": {
+   "c": "Andersson NW y otros, 2025. Supplementary Material de «Aluminum-adsorbed vaccines and chronic diseases in childhood» (21 páginas, sin corrección editorial de la revista). PDF descargable en la página del artículo. Leído completo: es la versión corregida, con 5.200 casos del neurodesarrollo, igual que el texto principal.",
+   "u": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-00997",
+   "t": "Material suplementario del estudio danés",
+   "s": "Suplemento de Andersson 2025"
+  },
   "jablonowski2026": {
    "c": "Jablonowski K, Hooker B, 2026. Neurodevelopmental Disorder Associated with Aluminum-Adsorbed Vaccines: Reanalysis of Data from a Danish Nationwide Cohort Study. Integr Med (Encinitas) 25(4):10-14. Texto completo en PMC.",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13567156/",
@@ -1811,6 +1817,12 @@
       "andersson2025",
       "annals2025"
      ]
+    },
+    {
+     "t": "Qué hay en el suplemento: las definiciones de cada enfermedad (diagnósticos de hospital, también de consultas externas, y para asma, alergias, dermatitis y TDAH también dos recetas en un año), el aluminio de cada vacuna danesa por años (la de difteria, tétanos, tosferina, polio y Hib, 1 mg por dosis de 1997 a 2019 y 0,3 mg desde 2019; neumococo 0,5 mg hasta 2010 y 0,125 mg después; triple vírica sin aluminio), el código de análisis y once análisis más: por sexo, por año de nacimiento, sin los niños no vacunados, contando desde los 14 meses, siguiendo hasta los 3, 4 u 8 años, solo con datos completos y por grupos de dosis. En los análisis por miligramo, los tres grandes grupos de enfermedades dan resultados parecidos al principal: por ejemplo, el neurodesarrollo sale entre 0,90 y 0,96 por miligramo, y 0,91 comparando a los niños por encima y por debajo de la mediana. La excepción es la comparación por grupos de dosis, que se explica más abajo. Las enfermedades con menos de 20 casos (como el lupus o la esclerodermia) no se analizaron.",
+     "r": [
+      "andersson2025s"
+     ]
     }
    ],
    "libroLab": "Las críticas publicadas",
@@ -1828,16 +1840,18 @@
      ]
     },
     {
-     "t": "Falta la comparación con los no vacunados (Christopher Exley; Christof Kuhbandner, Universidad de Ratisbona; Stabell Benn y otros): con las cifras publicadas calculan que los 15.237 niños sin aluminio tuvieron, sin ajustar por nada, menos enfermedades atópicas o alérgicas (0,81; p < 0,00001), menos rinoconjuntivitis alérgica (0,66) y menos dermatitis atópica (0,73). En autismo la diferencia no era clara: trastorno autista 0,87 (p = 0,46) y espectro autista 0,89 (p = 0,40). Exley añade que no se puede estimar el aluminio recibido sumando lo que dicen los prospectos.",
+     "t": "Falta la comparación con los no vacunados (Christopher Exley; Christof Kuhbandner, Universidad de Ratisbona; Stabell Benn y otros): con las cifras publicadas calculan que los 15.237 niños sin aluminio tuvieron, sin ajustar por nada, menos enfermedades atópicas o alérgicas (0,81; p < 0,00001), menos rinoconjuntivitis alérgica (0,66) y menos dermatitis atópica (0,73). En autismo la diferencia no era clara: trastorno autista 0,87 (p = 0,46) y espectro autista 0,89 (p = 0,40). Exley añade que no se puede estimar el aluminio recibido sumando lo que dicen los prospectos. Hemos repetido sus cuentas con el suplemento y salen igual (ver «Otras fuentes»).",
      "r": [
-      "annals2025"
+      "annals2025",
+      "andersson2025s"
      ]
     },
     {
-     "t": "El Asperger y la comparación entre dosis (Karl Jablonowski, Children's Health Defense, y después Jablonowski y Hooker en un artículo de 2026): en los nacidos de 2007 a 2018, el Asperger aumentó por cada miligramo (1,67; 1,01 a 2,77); y los niños con más de 3 mg tuvieron 9,7 diagnósticos del neurodesarrollo más por cada 10.000 que los de 1,5 a 3 mg (5,4 a 14,1). Concluyen que el estudio está mal hecho y piden que se retire.",
+     "t": "El Asperger y la comparación entre dosis (Karl Jablonowski, Children's Health Defense, y después Jablonowski y Hooker en un artículo de 2026): en los nacidos de 2007 a 2018, el Asperger aumentó por cada miligramo (1,67; 1,01 a 2,77); y los niños con más de 3 mg tuvieron 9,7 diagnósticos del neurodesarrollo más por cada 10.000 que los de 1,5 a 3 mg (5,4 a 14,1). Concluyen que el estudio está mal hecho y piden que se retire. Las dos cifras están en el suplemento (figuras 4 y 11).",
      "r": [
       "annals2025",
-      "jablonowski2026"
+      "jablonowski2026",
+      "andersson2025s"
      ]
     },
     {
@@ -1863,6 +1877,26 @@
     {
      "t": "Sobre la comparación entre dosis, los autores explican que no era válida porque ningún niño nacido antes de 2002 pudo estar en el grupo de más de 3 mg. Repetida solo con los nacidos desde 2002, ninguna diferencia es clara: en trastornos del neurodesarrollo, 2,3 casos más por 10.000 en el grupo de más de 3 mg frente al de 1,5 a 3 mg (intervalo −2,6 a 7,2) y 12,4 casos más en el grupo de 0 a 1,5 mg frente al de más de 3 mg (−4,5 a 29,3).",
      "r": [
+      "annals2025"
+     ]
+    },
+    {
+     "t": "Comprobado en el suplemento, la comparación entre dosis completa: es cierto que el grupo de más de 3 mg tuvo 9,7 diagnósticos del neurodesarrollo más por 10.000 niños que el de 1,5 a 3 mg (figura 11). Pero los mismos dos grupos dan 0,98 (0,91 a 1,06) en la figura 10, es decir, sin diferencia clara. Y el grupo con menos aluminio (hasta 1,5 mg) tuvo más trastornos que el de más de 3 mg, no menos: neurodesarrollo 1,31 (1,13 a 1,52), espectro autista 1,29 (1,11 a 1,50), TDAH 1,45 (1,12 a 1,87), alergia alimentaria 1,80 (1,44 a 2,26), anafilaxia 1,74 (1,31 a 2,33) y asma 1,19 (1,11 a 1,28). En la figura 11, el grupo de 1,5 a 3 mg tuvo 48,7 casos de asma más por 10.000 que el de más de 3 mg. Estas comparaciones por grupos salen en las dos direcciones; los autores dicen que no valen porque los grupos nacieron en años distintos, y los críticos solo citan la que va en una dirección.",
+     "r": [
+      "andersson2025s",
+      "annals2025"
+     ]
+    },
+    {
+     "t": "Comprobado en el suplemento, el Asperger por año de nacimiento (figura 4): 1,67 (1,01 a 2,77) en los nacidos de 2007 a 2018, con 51 casos, y 0,99 (0,76 a 1,29) en los nacidos de 1997 a 2006, con 124 casos. En esa misma figura hay otros resultados sueltos: más púrpura trombocitopénica en los nacidos de 1997 a 2006 (1,37; 1,07 a 1,76) y algo más de dermatitis atópica en los de 2007 a 2018 (1,03; 1,01 a 1,06), y otros por debajo de 1, como TDAH 0,82 o alergia alimentaria 0,82. Sin los niños no vacunados (figura 5), Asperger 1,22 (0,93 a 1,60). Contando desde los 14 meses (figura 6), la polimiositis o dermatomiositis da 1,91 (0,98 a 3,74), con 25 casos.",
+     "r": [
+      "andersson2025s"
+     ]
+    },
+    {
+     "t": "Cuenta de esta web con el suplemento, niños sin ningún aluminio frente a vacunados: restando los casos y los años de seguimiento del análisis sin no vacunados (figura 5) a los del análisis completo (figura 9) salen las cifras de los 15.237 niños sin aluminio, y coinciden con las de los críticos. Por años de seguimiento, frente a los vacunados: atópicas o alérgicas 0,81 (0,75 a 0,89; 509 casos), dermatitis atópica 0,73 (0,64 a 0,83), rinoconjuntivitis 0,66 (0,57 a 0,76), asma 0,93 (0,84 a 1,04), neurodesarrollo 0,93 (0,72 a 1,20; 60 casos), espectro autista 0,89 (0,68 a 1,17; 53 casos), TDAH 0,97 (0,62 a 1,53; 19 casos) y enfermedades autoinmunes 1,09 (0,86 a 1,38; 70 casos). Es decir, menos alergias, dermatitis y rinitis claras, y en autismo, TDAH y autoinmunes, diferencias que no se distinguen del azar. Son cifras sin ajustar por nada, y estos niños iban mucho menos al médico, lo que también puede hacer que se les diagnostique menos.",
+     "r": [
+      "andersson2025s",
       "annals2025"
      ]
     },
@@ -1894,9 +1928,9 @@
      ]
     }
    ],
-   "balance": "Es el estudio más grande sobre el aluminio de las vacunas, se publicó con todos sus datos y su debate está abierto en la propia revista. En su análisis principal no encuentra más enfermedades con más aluminio, tampoco autismo ni asma, y los análisis que pidieron los críticos (solo niños vacunados del todo, sin ajustar por visitas) dan resultados parecidos. Las críticas tienen puntos serios: se publicó primero un suplemento equivocado; casi todos los resultados salen «protectores», lo que sugiere un sesgo que podría ocultar efectos pequeños; no compara con los niños sin aluminio, y los autores reconocen que no pone a prueba si cualquier cantidad aumenta el riesgo; y en las cifras sin ajustar, los niños sin aluminio tuvieron menos alergias y dermatitis. Los resultados parciales de Asperger y de la comparación entre dosis pueden deberse al azar entre más de 540 comparaciones o a un fallo de diseño que los autores corrigieron. Para España hay que tener en cuenta que nuestro calendario da algo más de aluminio y antes.",
+   "balance": "Es el estudio más grande sobre el aluminio de las vacunas, se publicó con todos sus datos y su debate está abierto en la propia revista. En su análisis principal no encuentra más enfermedades con más aluminio, tampoco autismo ni asma, y los análisis que pidieron los críticos (solo niños vacunados del todo, sin ajustar por visitas) dan resultados parecidos. Las críticas tienen puntos serios: se publicó primero un suplemento equivocado; casi todos los resultados salen «protectores», lo que sugiere un sesgo que podría ocultar efectos pequeños; no compara con los niños sin aluminio, y los autores reconocen que no pone a prueba si cualquier cantidad aumenta el riesgo; y en las cifras sin ajustar, los niños sin aluminio tuvieron menos alergias y dermatitis. Hemos comprobado en el suplemento las cifras que citan los críticos y son correctas. Pero el suplemento también muestra que las comparaciones entre grupos de dosis salen en las dos direcciones (el grupo con menos aluminio tuvo más autismo, TDAH y alergias que el de más), así que el resultado del Asperger y el de 9,7 casos más pueden deberse al azar entre más de 540 comparaciones o a grupos que no son comparables. Sin ajustar, los niños sin aluminio tuvieron menos alergias, dermatitis y rinitis, y un autismo y TDAH parecidos. Para España hay que tener en cuenta que nuestro calendario da algo más de aluminio y antes.",
    "pend": [
-    "Suplemento del estudio (PDF aparte, 3,28 MB): no lo hemos leído, ni el original ni el corregido, ni sus figuras 4, 10 y 11. Sí hemos leído el artículo completo en PDF.",
+    "Primera versión, equivocada, del suplemento: solo hemos leído la corregida (la que tiene 5.200 casos del neurodesarrollo).",
     "Cálculos de Kuhbandner (en OSF), el trabajo de Mokeddem (aún no revisado por otros científicos), los artículos críticos de Brownstone Institute y el texto de Robert F. Kennedy Jr.: citados en los comentarios, no los hemos abierto.",
     "Formularios de conflictos de interés de cada autor del estudio, que la revista enlaza aparte."
    ]
@@ -3174,6 +3208,12 @@
     "quien": "Lectores, autores del estudio y editores de Annals of Internal Medicine.",
     "paga": "No aplica.",
     "coi": "Cada comentario lleva su propia declaración: por ejemplo, Black es consultor de CEPI, Salmon recibió una beca de Merck y Sarkisian declara becas de los NIH a su universidad. Varios críticos no declaran nada."
+   },
+   "andersson2025s": {
+    "cat": "ag",
+    "quien": "Los mismos autores del estudio (Statens Serum Institut y Universidad de Copenhague).",
+    "paga": "Sin financiación, como el estudio.",
+    "coi": "Los mismos que el estudio."
    },
    "andersson2025c": {
     "cat": "otro",

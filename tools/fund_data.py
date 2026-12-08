@@ -163,6 +163,7 @@ F('sciencefeedback2025b', 'otro', 'Science Feedback, verificador de datos.', 'Pe
 F('michiganpublic2025', 'otro', 'Michigan Public, radio pública asociada a NPR.', 'No consta en el artículo.', 'No consta.')
 F('jim2026', 'otro', 'Journal of Independent Medicine, revista de la Independent Medical Alliance (antes FLCCC Alliance).', 'Dice que funcionará sin dinero de farmacéuticas ni de agencias gubernamentales y pide donaciones.', 'No consta.')
 F('annals2025', 'otro', 'Lectores, autores del estudio y editores de Annals of Internal Medicine.', 'No aplica.', 'Cada comentario lleva su propia declaración: por ejemplo, Black es consultor de CEPI, Salmon recibió una beca de Merck y Sarkisian declara becas de los NIH a su universidad. Varios críticos no declaran nada.')
+F('andersson2025s', 'ag', 'Los mismos autores del estudio (Statens Serum Institut y Universidad de Copenhague).', 'Sin financiación, como el estudio.', 'Los mismos que el estudio.')
 F('andersson2025c', 'otro', 'Annals of Internal Medicine, la revista que publicó el estudio.', 'No aplica.', 'No aplica.')
 F('ima2026', 'otro', 'Independent Medical Alliance, editora de la revista.', 'No consta en la página.', 'No consta.')
 
