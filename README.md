@@ -4,6 +4,8 @@ Web informativa (en español, pensada para móvil) sobre el calendario común de
 
 **Esta web no sustituye la consulta con un médico, enfermera o farmacéutico.**
 
+La portada, «Lo esencial», resume la web en 10 preguntas sencillas con su fuente: efectos secundarios y su frecuencia, lo que no se sabe, con qué se comparan las vacunas en los ensayos, si se ha estudiado el calendario completo, el aluminio, cuánto dura la protección, quién paga los estudios, qué pasa si no te vacunas y te contagias, y dónde tienen o no razón las voces críticas. Termina con una lista para leer un estudio por tu cuenta. Los textos están en `tools/esencial_data.py`.
+
 ## Fuentes
 - Calendario: Ministerio de Sanidad, «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026».
 - Fichas técnicas y prospectos: CIMA (AEMPS), cima.aemps.es. Consulta: 8 de diciembre de 2026.

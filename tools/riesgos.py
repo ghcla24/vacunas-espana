@@ -79,6 +79,7 @@ import os as _os
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'rb_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fund_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'esencial_data.py'), encoding='utf-8').read())
 
 def P(titulo, peso, texto, refs):
     for r in refs:
@@ -332,6 +333,7 @@ out = {
  'debates': DEB,
  'librosNota': LIBROS_NOTA,
  'noIncluido': NO_INCLUIDO,
+ 'esencial': {'intro': ESEN_INTRO, 'items': ESEN, 'leer': ESEN_LEER},
  'fund': {'intro': FUND_INTRO, 'pend': FUND_PEND, 'cats': [{'k': k, 'n': n, 'd': d} for k, n, d in FUND_CATS], 'items': FUND},
  'rb': {'intro': RB_INTRO, 'caveat': RB_CAVEAT, 'general': RB_GENERAL, 'cierre': RB_CIERRE, 'items': RB, 'pend': RB_PEND},
 }
