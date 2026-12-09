@@ -12,11 +12,12 @@ _RS_ES = {
 FUND_CATS = [
  ('fab', 'Fabricante', 'La paga una empresa que fabrica vacunas o la firman empleados suyos.'),
  ('mix', 'Con vínculos con fabricantes', 'El estudio no lo paga un fabricante (o no consta), pero algún autor o su institución declara pagos o relación con fabricantes.'),
- ('ag', 'Agencia o instituto sanitario público', 'La firman trabajadores de agencias o institutos sanitarios públicos (CDC, FDA, institutos nacionales).'),
+ ('ag', 'Agencia o instituto sanitario público', 'La firman trabajadores de agencias o institutos sanitarios públicos (CDC, FDA, institutos nacionales). A menudo son las mismas instituciones que aprueban o recomiendan las vacunas que estudian.'),
  ('ind', 'Universidad, hospital o fundación', 'Financiación pública o de fundaciones, o sin financiación, y sin conflictos con fabricantes en lo declarado.'),
  ('nd', 'No consta quién la paga', 'Sabemos dónde trabajan los autores, pero PubMed no recoge su financiación ni sus conflictos de interés.'),
  ('crit', 'Autores o entidades que cuestionan las vacunas', 'Libros, estudios o personas que sostienen que las vacunas causan más daño del reconocido, o con demandas contra ellas.'),
- ('of', 'Documento oficial', 'Fichas técnicas, calendario, organismos (OMS, FDA, Ministerio) y sociedades científicas. No son estudios.'),
+ ('of', 'Documento oficial', 'Fichas técnicas, calendario, leyes, sentencias y documentos de organismos (OMS, FDA, Ministerio). No son estudios.'),
+ ('soc', 'Sociedad médica', 'Asociaciones de médicos, como el Comité Asesor de Vacunas de la Asociación Española de Pediatría. Sus manuales recogen datos clínicos útiles, pero recomiendan las vacunas y a menudo piden ampliar el calendario oficial: no son una fuente neutral.'),
  ('otro', 'Prensa, institución o verificador', 'Notas de prensa, periodistas y verificadores de datos.'),
 ]
 NC = 'No consta en PubMed.'
@@ -149,7 +150,7 @@ _FT_TIT = {'hexyon': 'Sanofi Winthrop Industrie', 'infanrixhexa': 'GlaxoSmithKli
 for _k, _t in _FT_TIT.items():
     F('ft_' + _k, 'of', 'Ficha técnica publicada por la AEMPS en CIMA.', 'Titular de la autorización (según CIMA): ' + _t + '.', 'No aplica.')
 for _i in ['aep1', 'aep3'] + ['aep%d' % n for n in (21, 27, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 41, 42, 43)]:
-    F(_i, 'of', 'Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.', 'No consta en el capítulo.', 'Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir.')
+    F(_i, 'soc', 'Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.', 'No consta en el capítulo.', 'Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir.')
 for _i in ('who_hepb', 'who_rub', 'who_sar'):
     F(_i, 'of', 'Organización Mundial de la Salud.', 'No consta en la nota.', 'No aplica.')
 F('iom2011', 'of', 'Instituto de Medicina de EE. UU. (National Academies).', 'No se pudo abrir el informe (pendiente).', 'Pendiente.')

@@ -1,24 +1,92 @@
-# Vacunas del calendario en España
+# Vacunas en España: datos y análisis crítico
 
-Web informativa (en español, pensada para móvil) sobre el calendario común de vacunación de España y las vacunas comercializadas que se usan en él: enfermedades que previenen, ingredientes, efectos secundarios con su frecuencia y contraindicaciones.
+Web informativa en español, pensada para móvil, sobre las vacunas del calendario común de España.
+
+**Enfoque.** De las fuentes oficiales del Estado español se toman solo tres cosas:
+- el calendario (Ministerio de Sanidad);
+- los ingredientes;
+- los efectos secundarios, contraindicaciones y advertencias, con el texto literal de la ficha técnica y el prospecto de CIMA (AEMPS).
+
+No se reproducen las valoraciones oficiales ni las de los fabricantes. Todo lo demás es análisis crítico:
+- se parte de las críticas;
+- se buscan los datos originales: ensayos, registros de casos, estadísticas de mortalidad, sentencias y documentos de las agencias;
+- se dice con la misma claridad qué se confirma y qué no.
 
 **Esta web no sustituye la consulta con un médico, enfermera o farmacéutico.**
 
-La portada, «Lo esencial», resume la web en 10 preguntas sencillas con su fuente: efectos secundarios y su frecuencia, lo que no se sabe, con qué se comparan las vacunas en los ensayos, si se ha estudiado el calendario completo, el aluminio, cuánto dura la protección, quién paga los estudios, qué pasa si no te vacunas y te contagias, y dónde tienen o no razón las voces críticas. Termina con una lista para leer un estudio por tu cuenta. Los textos están en `tools/esencial_data.py`.
+## Pestañas
+- **Inicio («Lo esencial»)**: 12 preguntas con respuesta corta y su fuente. Termina con una lista para leer un estudio por tu cuenta. Textos en `tools/esencial_data.py`. Las preguntas:
+  - quién responde de los daños;
+  - efectos que no se notifican;
+  - riesgos descubiertos después de autorizar;
+  - placebos;
+  - el calendario no estudiado en conjunto;
+  - la mortalidad que bajó antes de las vacunas;
+  - lo bien que funcionan (tosferina, gripe en mayores);
+  - el aluminio;
+  - quién paga los estudios;
+  - qué pasa si no vacunas;
+  - dónde tienen o no razón los críticos;
+  - qué puedes hacer tú.
+- **Calendario** (oficial): calendario común 2026. Recuerda que en España ninguna vacuna es obligatoria.
+- **Vacunas** (oficial): 49 fichas con ingredientes, efectos secundarios con su frecuencia, contraindicaciones y cuándo ir al médico. Cada ficha incluye:
+  - un aviso de cómo se obtienen esas frecuencias;
+  - cómo notificar una reacción en notificaram.es;
+  - enlaces a la enfermedad y a «Si no vacunas».
+- **Ingredientes**: lo que dicen las fichas técnicas y, en el recuadro morado, la investigación sobre sus riesgos.
+- **Análisis crítico**: 20 temas. Cada tema comprueba las afirmaciones en su fuente original. Los temas:
+  - el vídeo «Desmitificando la eficacia de las vacunas», revisado gráfico a gráfico;
+  - quién responde de los daños en España y EE. UU.;
+  - efectos no notificados;
+  - riesgos descubiertos tarde (RotaShield, Pandemrix, Dengvaxia, lotes de Moderna, VRS);
+  - placebos y causalidad;
+  - el calendario completo;
+  - el libro «Profiles of the Vaccine-Injured»;
+  - las vacunas de la COVID-19;
+  - los estudios de Henry Ford y de Florida;
+  - el aluminio y el estudio danés;
+  - varias vacunas el mismo día;
+  - la gripe en mayores;
+  - el VPH;
+  - la tosferina;
+  - el sarampión;
+  - críticas a estudios de seguridad;
+  - la historia del descenso de las infecciones;
+  - la contaminación de vacunas.
+- **Enfermedades**: una ficha por enfermedad infantil. Cada ficha recoge:
+  - lo que pasa si te contagias;
+  - la situación en España;
+  - lo que consigue la vacuna y sus riesgos graves con su frecuencia;
+  - las críticas y lo que dicen los datos;
+  - a qué edades la pone el calendario.
 
-## Fuentes
-- Calendario: Ministerio de Sanidad, «Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026».
-- Fichas técnicas y prospectos: CIMA (AEMPS), cima.aemps.es. Consulta: 8 de diciembre de 2026.
-- Explicaciones de enfermedades y de componentes: páginas para la ciudadanía del Ministerio de Sanidad.
-- Riesgos de los ingredientes (pestaña Ingredientes, recuadro morado): investigación científica fuera de las fichas oficiales. Incluye revisiones sistemáticas, metaanálisis y estudios de PubMed, también los que señalan posibles riesgos, además de documentos de la FDA, del manual de inmunizaciones de la AEP y del Ministerio de Sanidad. Se leyó el resumen de cada artículo en PubMed y, cuando era gratuito, el texto completo. Consulta: 8 de diciembre de 2026. Quedaron pendientes las páginas de la OMS (GACVS y TRS 978), que devolvieron error 404.
-- Riesgo y beneficio (pestaña Riesgo/beneficio): una ficha por enfermedad infantil (difteria, tétanos, tosferina, polio, Hib, hepatitis B, neumococo, meningococo, rotavirus, sarampión, rubeola, paperas, varicela, VPH y VRS en bebés) con lo que pasa si te contagias, la situación en España, lo que consigue la vacuna, sus riesgos graves con frecuencia, las voces críticas (enlazadas a Debates) y la valoración oficial. Fuentes: Manual de inmunizaciones del CAV-AEP (capítulos actualizados entre mayo y noviembre de 2026), sección 4.8 de las fichas técnicas de CIMA, notas descriptivas de la OMS, revisiones Cochrane (Di Pietrantonj 2021, Arbyn 2018) y estudios sobre nirsevimab (NIRSE-GAL 2026, Sumsuzzman 2025), consultados el 8/12/2026. No da un veredicto; lo que no se encontró se marca como pendiente. Los adultos (gripe, COVID-19, herpes zóster, VRS) quedan para una segunda tanda.
-- Debates (pestaña Debates): lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022, con su documento de referencias) y «Desvaneciendo ilusiones» (S. Humphries y R. Bystrianyk, Octaedro, 2015). Se tratan como fuentes secundarias con posición propia: cada afirmación se atribuye al libro, se buscaron sus fuentes originales en PubMed, AHRQ y las fichas técnicas de CIMA, y se contrastaron con otras fuentes. Los informes del IOM de 2011 y 2013 no se pudieron abrir (la web de las National Academies bloquea el acceso automático) y se citan a través del documento de referencias del libro; tampoco se abrieron los documentos que el libro aloja en Google Drive.
-- Quién paga (pestaña Quién paga): para cada una de las 141 fuentes citadas, quién la firma, quién la paga y qué conflictos de interés declara, agrupadas en ocho categorías (fabricante, vínculos con fabricantes, agencia pública, universidad o fundación, no consta, autores que cuestionan las vacunas, documento oficial, prensa). Datos de PubMed (afiliaciones, financiación, tipo de publicación y declaración de conflictos), de PubMed Central cuando el texto completo es gratuito y de la propia fuente. El mismo criterio para todas. Lo que no consta se indica así. Debates incluye además el estudio de Medicaid de Florida (Mitteldorf y Hooker, 2026), del que solo se ha podido leer el resumen, y el gran estudio danés sobre el aluminio (Andersson y otros, 2025), leído completo con los comentarios publicados en la revista, las respuestas de autores y editores y el reanálisis de Jablonowski y Hooker (2026).
+  Ya no incluye la «valoración oficial».
+- **Si no vacunas**: para cada enfermedad, las señales de alarma y qué tratamiento funciona, según la OMS y el manual de la AEP. Incluye también el análisis del libro «The Unvaccinated Child» (Thompson y Camp, 2017): qué remedios tienen apoyo y cuáles son peligrosos (plata coloidal, plantas con berberina en bebés, la pauta de vitamina A, la homeopatía). Datos en `tools/critica_data.py`.
+- **Quién paga**: para cada una de las 201 fuentes citadas, quién la firma, quién la paga y qué conflictos de interés declara. Las fuentes se agrupan en nueve categorías. Entre ellas, «sociedad médica», para la AEP, que recomienda las vacunas y no es una fuente neutral. El mismo criterio vale para fabricantes, agencias públicas y autores críticos.
+- **Fuentes**: método y lista de fichas.
+
+## Fuentes críticas analizadas
+Cada afirmación se atribuye a su fuente y se contrasta con los datos originales.
+- «Tortugas hasta el final» (autores anónimos, 2022).
+- «Desvaneciendo ilusiones» (Humphries y Bystrianyk, 2015).
+- «Profiles of the Vaccine-Injured» (Children's Health Defense, 2022), leído completo.
+- «The Unvaccinated Child» (2017), leído completo.
+- El vídeo «Análisis de la Sanidad en España a lo largo del Siglo XX. Desmitificando la eficacia de las Vacunas». Se transcribió y sus gráficos se revisaron fotograma a fotograma. El informe del Instituto de Salud Carlos III en el que se basa (Navarro García, 2002) no se pudo descargar: su repositorio bloquea el acceso automático. Sus gráficos se leyeron en el propio vídeo.
 
 ## Archivos
 - `index.html`: la web.
 - `data.json`: datos extraídos de CIMA y del Ministerio.
-- `riesgos.json`: resumen de la investigación por ingrediente, con sus referencias y los temas de la pestaña Debates (lo genera `tools/riesgos.py`, con el contenido de debates en `tools/debates_data.py` y el de riesgo y beneficio en `tools/rb_data.py`; la financiación de cada fuente está en `tools/fund_data.py`).
-- `tools/`: programas para volver a descargar y procesar los datos (`dl.py` descarga de CIMA, `h2t.py` convierte a texto, `build_data.py` genera los datos; la lista de vacunas está en `products.py`).
+- `riesgos.json`: todo el contenido que no viene de las fichas. Lo genera `python3 tools/riesgos.py riesgos.json` a partir de estos archivos:
+  - `tools/debates_data.py` y `tools/critica_data.py`: análisis crítico y «Si no vacunas»;
+  - `tools/rb_data.py`: enfermedades;
+  - `tools/fund_data.py`: quién paga;
+  - `tools/esencial_data.py`: portada.
 
-Nota: para Comirnaty, CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA), un documento común a todas sus presentaciones; las secciones de Comirnaty XFG se separaron a mano y los programas de `tools/` no repiten ese paso.
+  El programa comprueba que cada referencia citada existe, que todas se usan y que todas tienen su ficha de financiación.
+- `tools/`: programas para volver a descargar y procesar los datos de CIMA:
+  - `dl.py` descarga de CIMA;
+  - `h2t.py` convierte a texto;
+  - `build_data.py` genera los datos;
+  - la lista de vacunas está en `products.py`.
+
+Nota: para Comirnaty, CIMA enlaza a la información de producto de la Agencia Europea de Medicamentos (EMA), un documento común a todas sus presentaciones. Las secciones de Comirnaty XFG se separaron a mano, y los programas de `tools/` no repiten ese paso.
