@@ -35,7 +35,7 @@ No se reproducen las valoraciones oficiales ni las de los fabricantes. Todo lo d
   - enlaces a la enfermedad y a «Si no vacunas».
 - **Ingredientes**: lo que dicen las fichas técnicas y, en el recuadro morado, la investigación sobre sus riesgos.
 - **Análisis crítico**: 20 temas. Cada tema comprueba las afirmaciones en su fuente original. Los temas:
-  - el vídeo «Desmitificando la eficacia de las vacunas», revisado gráfico a gráfico;
+  - el vídeo «Desmitificando la eficacia de las vacunas», revisado gráfico a gráfico y comprobado con las tablas del informe del Instituto de Salud Carlos III en que se basa. Incluye un gráfico interactivo de muertes frente a casos declarados (sarampión, difteria, polio, tétanos y tosferina) con sus datos en tabla;
   - quién responde de los daños en España y EE. UU.;
   - efectos no notificados;
   - riesgos descubiertos tarde (RotaShield, Pandemrix, Dengvaxia, lotes de Moderna, VRS);
@@ -71,13 +71,14 @@ Cada afirmación se atribuye a su fuente y se contrasta con los datos originales
 - «Desvaneciendo ilusiones» (Humphries y Bystrianyk, 2015).
 - «Profiles of the Vaccine-Injured» (Children's Health Defense, 2022), leído completo.
 - «The Unvaccinated Child» (2017), leído completo.
-- El vídeo «Análisis de la Sanidad en España a lo largo del Siglo XX. Desmitificando la eficacia de las Vacunas». Se transcribió y sus gráficos se revisaron fotograma a fotograma. El informe del Instituto de Salud Carlos III en el que se basa (Navarro García, 2002) no se pudo descargar: su repositorio bloquea el acceso automático. Sus gráficos se leyeron en el propio vídeo.
+- El vídeo «Análisis de la Sanidad en España a lo largo del Siglo XX. Desmitificando la eficacia de las Vacunas». Se transcribió y sus gráficos se revisaron fotograma a fotograma. El informe del Instituto de Salud Carlos III en el que se basa (Navarro García, 2002) se leyó completo: sus 33 tablas de mortalidad (1900-1997), sus 34 de morbilidad (casos declarados, 1940-1999) y su tabla de vacunas puestas cada año (1945-1990). Su repositorio bloquea el acceso automático, así que el texto lo aportó quien mantiene la web.
 
 ## Archivos
 - `index.html`: la web.
 - `data.json`: datos extraídos de CIMA y del Ministerio.
 - `riesgos.json`: todo el contenido que no viene de las fichas. Lo genera `python3 tools/riesgos.py riesgos.json` a partir de estos archivos:
   - `tools/debates_data.py` y `tools/critica_data.py`: análisis crítico y «Si no vacunas»;
+  - `tools/navarro_data.py`: series de muertes y casos copiadas del informe del Instituto de Salud Carlos III (gráfico del análisis del vídeo);
   - `tools/rb_data.py`: enfermedades;
   - `tools/fund_data.py`: quién paga;
   - `tools/esencial_data.py`: portada.

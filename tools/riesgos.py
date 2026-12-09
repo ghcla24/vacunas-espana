@@ -80,6 +80,7 @@ exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_d
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'rb_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fund_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'critica_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'navarro_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'esencial_data.py'), encoding='utf-8').read())
 
 def P(titulo, peso, texto, refs):
