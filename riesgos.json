@@ -1,5 +1,5 @@
 {
- "fecha": "8 de diciembre de 2026",
+ "fecha": "8 y 9 de diciembre de 2026",
  "pendientes": [
   "OMS, Comité Consultivo Mundial sobre Seguridad de las Vacunas (GACVS): sus páginas sobre aluminio y tiomersal en who.int devolvieron error 404.",
   "OMS: recomendaciones sobre sustratos celulares y límite de ADN residual (Serie de Informes Técnicos 978, anexo 3): la página devolvió error 404.",
@@ -831,6 +831,12 @@
    "t": "Ficha oficial (AEMPS)",
    "s": "Ficha técnica de Priorix"
   },
+  "ft_mmrvaxpro": {
+   "c": "Ficha técnica de M-M-RVaxPro, secciones 4.3 (contraindicaciones), 4.4 (advertencias, transmisión) y 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 9/12/2026.",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/06337011/FT_06337011.html",
+   "t": "Ficha oficial (AEMPS)",
+   "s": "Ficha técnica de M-M-RVaxPro"
+  },
   "ft_varivax": {
    "c": "Ficha técnica de Varivax, sección 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 8/12/2026.",
    "u": "https://cima.aemps.es/cima/dochtml/ft/65709/FT_65709.html",
@@ -860,11 +866,419 @@
    "u": "https://cima.aemps.es/cima/dochtml/ft/60652/FT_60652.html",
    "t": "Ficha oficial (AEMPS)",
    "s": "Ficha técnica de Engerix-B Junior"
+  },
+  "navarro2002": {
+   "c": "Navarro García R (dir.), 2002. Análisis de la sanidad en España a lo largo del siglo XX. Instituto de Salud Carlos III, Fondo de Investigaciones Sanitarias (proyecto 99/0208). Leído completo. Incluye 33 tablas de mortalidad (datos del INE, 1900-1997) y 34 de morbilidad (casos de declaración obligatoria, 1940-1999), y una tabla de las vacunas puestas cada año de 1945 a 1990.",
+   "u": "https://repositorioinstitucional.ceu.es/handle/10637/2177",
+   "t": "Informe de investigación (financiado por el ISCIII)",
+   "s": "ISCIII 2002 (Navarro)"
+  },
+  "infosar": {
+   "c": "«7 evidencias sobre el sarampión que no quieren que sepas». Infografía de 12 páginas en PDF, firmada por la cuenta @inma.fernandez.diaz, la web La voz de los padres y las cuentas @autismo_integral y @por_que_callar. Leída completa.",
+   "u": "",
+   "t": "Infografía crítica con las vacunas",
+   "s": "Infografía «7 evidencias»"
+  },
+  "sanidad_sar2026": {
+   "c": "Ministerio de Sanidad, Centro de Coordinación de Alertas y Emergencias Sanitarias. Evaluación de riesgo: aumento de casos y brotes de sarampión a nivel global. Restablecimiento de la circulación de sarampión en España. 2.ª actualización, 6 de abril de 2026. Leído completo.",
+   "u": "https://www.sanidad.gob.es/areas/alertasEmergenciasSanitarias/alertasActuales/sarampionyrubeola/docs/20260406_Sarampion_ERR_v2.pdf",
+   "t": "Organismo oficial (España)",
+   "s": "Ministerio de Sanidad 2026 (sarampión)"
+  },
+  "ine_censo2025": {
+   "c": "Instituto Nacional de Estadística. Censo Anual de Población 2025: 49.128.297 residentes en España a 1 de enero de 2025. Nota de prensa del 2 de diciembre de 2025.",
+   "u": "https://www.ine.es/dyngs/Prensa/CensoVariables2025.htm",
+   "t": "Organismo oficial (España)",
+   "s": "INE, censo 2025"
+  },
+  "aep_cronosar": {
+   "c": "Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Sarampión (vacuna triple vírica): cronología de la vacunación en España, 1965-2024. Versión 6, mayo de 2024.",
+   "u": "https://vacunasaep.org/sites/vacunasaep.org/files/sarampion-cronologia-vacunacion-espana-1965-2024-v6-may2024.pdf",
+   "t": "Sociedad científica (España)",
+   "s": "AEP, cronología del sarampión"
+  },
+  "iom2002": {
+   "c": "Institute of Medicine (EE. UU.), 2002. Immunization Safety Review: Multiple Immunizations and Immune Dysfunction. National Academies Press. doi:10.17226/10306. Su web bloquea el acceso automático: el contexto de la frase citada se ha comprobado en el resumen del informe y en resultados de búsqueda, no en el texto completo.",
+   "u": "https://doi.org/10.17226/10306",
+   "t": "Informe de un comité científico (EE. UU.)",
+   "s": "IOM 2002"
+  },
+  "kubota2015": {
+   "c": "Kubota Y, Iso H, Tamakoshi A, 2015. Association of measles and mumps with cardiovascular disease: The Japan Collaborative Cohort (JACC) study. Atherosclerosis.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26122188/",
+   "t": "Estudio de cohortes (103.836 adultos, Japón)",
+   "s": "Kubota 2015"
+  },
+  "montella2006": {
+   "c": "Montella M y otros, 2006. Do childhood diseases affect NHL and HL risk? A case-control study from northern and southern Italy. Leuk Res.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16406019/",
+   "t": "Estudio de casos y controles (Italia)",
+   "s": "Montella 2006"
+  },
+  "mina2015": {
+   "c": "Mina MJ y otros, 2015. Long-term measles-induced immunomodulation increases overall childhood infectious disease mortality. Science.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25954009/",
+   "t": "Análisis de datos de población (países ricos)",
+   "s": "Mina 2015"
+  },
+  "mina2019": {
+   "c": "Mina MJ y otros, 2019. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. Science.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31672891/",
+   "t": "Estudio de laboratorio (77 niños no vacunados y macacos)",
+   "s": "Mina 2019"
+  },
+  "greenwood2016": {
+   "c": "Greenwood KP y otros, 2016. A systematic review of human-to-human transmission of measles vaccine virus. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27083423/",
+   "t": "Revisión sistemática (773 artículos)",
+   "s": "Greenwood 2016"
+  },
+  "roy2017": {
+   "c": "Roy F y otros, 2017. Rapid identification of measles virus vaccine genotype by real-time PCR. J Clin Microbiol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27852670/",
+   "t": "Estudio de laboratorio (Canadá, EE. UU. y Alemania)",
+   "s": "Roy 2017"
+  },
+  "perfiles": {
+   "c": "Children's Health Defense, 2022. Profiles of the Vaccine-Injured: A Lifetime Price to Pay. Skyhorse Publishing. Prólogo de Robert F. Kennedy Jr. Leído completo.",
+   "u": "",
+   "t": "Libro crítico con las vacunas",
+   "s": "Profiles of the Vaccine-Injured"
+  },
+  "unvax": {
+   "c": "Thompson J, Camp E (con Boice J), 2017. The Unvaccinated Child: A Treatment Guide for Parents and Caregivers. Vital Health Publishing. Leído completo.",
+   "u": "",
+   "t": "Libro de naturopatía (tratar en casa a niños sin vacunar)",
+   "s": "The Unvaccinated Child"
+  },
+  "video": {
+   "c": "Vídeo «Análisis de la Sanidad en España a lo largo del Siglo XX. Desmitificando la eficacia de las Vacunas», canal «Rebelión en la granja», 9 min 55 s. Transcrito completo y revisado fotograma a fotograma.",
+   "u": "",
+   "t": "Vídeo crítico con las vacunas",
+   "s": "Vídeo «Desmitificando…»"
+  },
+  "najera2013": {
+   "c": "Nájera Morrondo R, 2013. La última fase. La eliminación. Rev Esp Salud Pública 87(5) (número dedicado a la polio en España). Serie anual de casos de 1931 a 2012.",
+   "u": "",
+   "t": "Artículo de historia de la salud pública (España)",
+   "s": "Nájera 2013"
+  },
+  "dominguez2024": {
+   "c": "Domínguez A y otros, 2024. Impact of the universal implementation of adolescent hepatitis B vaccination in Spain. Vaccines (Basel).",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38793738/",
+   "t": "Estudio de vigilancia (casos de hepatitis B aguda, España)",
+   "s": "Dominguez 2024"
+  },
+  "choo1989": {
+   "c": "Choo QL y otros, 1989. Isolation of a cDNA clone derived from a blood-borne non-A, non-B viral hepatitis genome. Science. (Identificación del virus de la hepatitis C.)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/2523562/",
+   "t": "Estudio de laboratorio",
+   "s": "Choo 1989"
+  },
+  "boe_ddt1991": {
+   "c": "Orden de 1 de febrero de 1991 por la que se prohíbe la comercialización y utilización de productos fitosanitarios que contienen determinados ingredientes activos (entre ellos el DDT). BOE. Una orden de 4 de diciembre de 1975 ya restringía los plaguicidas persistentes a partir de 1977.",
+   "u": "https://www.boe.es/buscar/doc.php?id=BOE-A-1991-3665",
+   "t": "Norma (España)",
+   "s": "BOE 1991 (DDT)"
+  },
+  "ley3_1986": {
+   "c": "Ley Orgánica 3/1986, de 14 de abril, de Medidas Especiales en Materia de Salud Pública. BOE.",
+   "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10498",
+   "t": "Ley (España)",
+   "s": "Ley Orgánica 3/1986"
+  },
+  "granada2010": {
+   "c": "Auto del Juzgado de lo Contencioso-Administrativo n.º 5 de Granada, de 24 de noviembre de 2010 (procedimiento 918/2010): autoriza vacunar a 35 niños durante un brote de sarampión en el Albaicín.",
+   "u": "https://www.legaltoday.com/historico/jurisprudencia/contencioso-administrativo/auto-del-juzgado-de-lo-contencioso-administrativo-n-5-de-granada-del-24-de-noviembre-de-2010-2011-01-11/",
+   "t": "Resolución judicial (España)",
+   "s": "Juzgado de Granada 2010"
+  },
+  "sts61_2026": {
+   "c": "Tribunal Supremo, Sala Tercera, Sentencia 61/2026, de 27 de enero (recurso 5434/2024). Nota de prensa del Consejo General del Poder Judicial: «la administración autonómica no es responsable de todos los efectos adversos de la vacuna Covid si no hubo mala praxis».",
+   "u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-establece-que-la-administracion-autonomica-no-es-responsable-de-todos-los-efectos-adversos-de-la-vacuna-Covid-si-no-hubo-mala-praxis",
+   "t": "Resolución judicial (España)",
+   "s": "Tribunal Supremo 2026"
+  },
+  "aranzadi_danos": {
+   "c": "Responsabilidad patrimonial y daños vacunales. Aranzadi (ISBN 978-84-1124-780-1). Descripción del libro: el único remedio para compensar estos daños, cuando la vacuna no es defectuosa, es la responsabilidad patrimonial objetiva de la Administración; propone crear un sistema público de compensación sin culpa.",
+   "u": "https://www.marcialpons.es/libros/responsabilidad-patrimonial-y-danos-vacunales/9788411247801/",
+   "t": "Libro jurídico (España)",
+   "s": "Aranzadi (daños vacunales)"
+  },
+  "min_olot2015": {
+   "c": "Ministerio de Sanidad, nota de prensa de junio de 2015 sobre el caso de difteria de Olot: la antitoxina se consiguió gracias a la cooperación del Gobierno ruso, por la escasez en Europa.",
+   "u": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=3688",
+   "t": "Organismo oficial (España)",
+   "s": "Ministerio de Sanidad 2015"
+  },
+  "renave_tos2024": {
+   "c": "Centro Nacional de Epidemiología (ISCIII). Informe del brote de tosferina 2023-2024, 23 de julio de 2024.",
+   "u": "https://cne.isciii.es/documents/d/cne/informe_tosferina_brote_2023-2024-23-julio-2024",
+   "t": "Vigilancia epidemiológica (España)",
+   "s": "RENAVE 2024 (tosferina)"
+  },
+  "ncvia1986": {
+   "c": "National Childhood Vaccine Injury Act de 1986 (EE. UU.), que creó el Programa Nacional de Compensación por Lesiones Causadas por Vacunas (VICP).",
+   "u": "https://www.hrsa.gov/vaccine-compensation",
+   "t": "Ley (EE. UU.)",
+   "s": "Ley de EE. UU. de 1986"
+  },
+  "bruesewitz2011": {
+   "c": "Tribunal Supremo de EE. UU., Bruesewitz contra Wyeth LLC, 562 U.S. 223 (2011).",
+   "u": "https://www.supremecourt.gov/opinions/10pdf/09-152.pdf",
+   "t": "Resolución judicial (EE. UU.)",
+   "s": "Bruesewitz 2011"
+  },
+  "vicp2026": {
+   "c": "HRSA (EE. UU.). National Vaccine Injury Compensation Program: Data & Statistics. Informes mensuales de enero, junio y noviembre de 2026.",
+   "u": "https://www.hrsa.gov/sites/default/files/hrsa/vicp/vicp-stats-11-01-26.pdf",
+   "t": "Organismo oficial (EE. UU.)",
+   "s": "VICP (HRSA) 2026"
+  },
+  "cicp2026": {
+   "c": "HRSA (EE. UU.). Countermeasures Injury Compensation Program (CICP): datos a 1 de marzo de 2026.",
+   "u": "https://www.hrsa.gov/cicp/cicp-data",
+   "t": "Organismo oficial (EE. UU.)",
+   "s": "CICP (HRSA) 2026"
+  },
+  "murphy2001": {
+   "c": "Murphy TV y otros, 2001. Intussusception among infants given an oral rotavirus vaccine. N Engl J Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/11207352/",
+   "t": "Estudio de casos y controles (CDC, EE. UU.)",
+   "s": "Murphy 2001"
+  },
+  "nohynek2012": {
+   "c": "Nohynek H y otros, 2012. AS03 adjuvanted AH1N1 vaccine associated with an abrupt increase in the incidence of childhood narcolepsy in Finland. PLoS One.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22470453/",
+   "t": "Estudio de cohortes (Finlandia)",
+   "s": "Nohynek 2012"
+  },
+  "persson2014": {
+   "c": "Persson I y otros, 2014. Risks of neurological and immune-related diseases, including narcolepsy, after vaccination with Pandemrix: a population- and registry-based cohort study. J Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24134219/",
+   "t": "Estudio de cohortes (5,8 millones de personas, Suecia)",
+   "s": "Persson 2014"
+  },
+  "sridhar2018": {
+   "c": "Sridhar S y otros, 2018. Effect of dengue serostatus on dengue vaccine safety and efficacy. N Engl J Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29897841/",
+   "t": "Reanálisis de tres ensayos clínicos",
+   "s": "Sridhar 2018"
+  },
+  "moderna2021": {
+   "c": "Al Jazeera, 1 de septiembre de 2021. Moderna says some COVID vaccines sent to Japan contained steel.",
+   "u": "https://www.aljazeera.com/news/2021/9/1/moderna-says-some-covid-vaccines-sent-to-japan-contained-steel",
+   "t": "Prensa",
+   "s": "Al Jazeera 2021"
+  },
+  "cidrap_vrs2024": {
+   "c": "CIDRAP (Universidad de Minnesota), diciembre de 2024. Pediatric RSV vaccine trials on hold, FDA says. Resume el documento de la FDA para su comité asesor del 12/12/2024.",
+   "u": "https://www.cidrap.umn.edu/respiratory-syncytial-virus-rsv/pediatric-rsv-vaccine-trials-hold-fda-says",
+   "t": "Prensa especializada",
+   "s": "CIDRAP 2024"
+  },
+  "fda_abrysvo2023": {
+   "c": "FDA, 21 de agosto de 2023. FDA approves first vaccine for pregnant individuals to prevent RSV in infants (Abrysvo).",
+   "u": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-vaccine-pregnant-individuals-prevent-rsv-infants",
+   "t": "Organismo oficial (EE. UU.)",
+   "s": "FDA 2023 (Abrysvo)"
+  },
+  "pfizer536": {
+   "c": "Pfizer, 2021. 5.3.6 Cumulative analysis of post-authorization adverse event reports of PF-07302048 (BNT162b2) received through 28-Feb-2021. Publicado en 2021-2022 por orden judicial en EE. UU.; se cita a través de «Profiles of the Vaccine-Injured».",
+   "u": "https://phmpt.org/wp-content/uploads/2021/11/5.3.6-postmarketing-experience.pdf",
+   "t": "Documento del fabricante",
+   "s": "Pfizer, informe 5.3.6"
+  },
+  "karlstad2022": {
+   "c": "Karlstad Ø y otros, 2022. SARS-CoV-2 vaccination and myocarditis in a Nordic cohort study of 23 million residents. JAMA Cardiol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35442390/",
+   "t": "Estudio de cohortes (23 millones de personas)",
+   "s": "Karlstad 2022"
+  },
+  "fraiman2022": {
+   "c": "Fraiman J y otros, 2022. Serious adverse events of special interest following mRNA COVID-19 vaccination in randomized trials in adults. Vaccine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36055877/",
+   "t": "Reanálisis de los ensayos clínicos de Pfizer y Moderna",
+   "s": "Fraiman 2022"
+  },
+  "gat2022": {
+   "c": "Gat I y otros, 2022. Covid-19 vaccination BNT162b2 temporarily impairs semen concentration and total motile count among semen donors. Andrology.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35713410/",
+   "t": "Estudio de seguimiento (37 donantes)",
+   "s": "Gat 2022"
+  },
+  "frenck2021": {
+   "c": "Frenck RW Jr y otros, 2021. Safety, immunogenicity, and efficacy of the BNT162b2 Covid-19 vaccine in adolescents. N Engl J Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34043894/",
+   "t": "Ensayo clínico aleatorizado (2.260 adolescentes)",
+   "s": "Frenck 2021"
+  },
+  "shimabukuro2021": {
+   "c": "Shimabukuro TT y otros, 2021. Preliminary findings of mRNA Covid-19 vaccine safety in pregnant persons. N Engl J Med. Con corrección publicada el 14/10/2021.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33882218/",
+   "t": "Datos de vigilancia (CDC)",
+   "s": "Shimabukuro 2021"
+  },
+  "zauche2021": {
+   "c": "Zauche LH y otros, 2021. Receipt of mRNA Covid-19 vaccines and risk of spontaneous abortion. N Engl J Med (carta).",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34496196/",
+   "t": "Datos de vigilancia (CDC)",
+   "s": "Zauche 2021"
+  },
+  "kostoff2022": {
+   "c": "Nota de retirada (2022) del artículo de Kostoff RN y otros, 2021, «Why are we vaccinating children against COVID-19?». Toxicol Rep.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35558643/",
+   "t": "Nota de retirada de un artículo",
+   "s": "Kostoff (retirado)"
+  },
+  "jackson2026": {
+   "c": "Bloomberg Government, noviembre de 2026. DOJ properly axed fraud suit against Pfizer partner, court says (Tribunal de Apelaciones del Quinto Circuito de EE. UU., caso n.º 24-40564, Jackson contra Ventavia Research Group).",
+   "u": "https://news.bgov.com/federal-contracting/doj-properly-axed-fraud-suit-against-pfizer-partner-court-says",
+   "t": "Prensa",
+   "s": "Quinto Circuito 2026"
+  },
+  "simonsen2005": {
+   "c": "Simonsen L y otros, 2005. Impact of influenza vaccination on seasonal mortality in the US elderly population. Arch Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/15710788/",
+   "t": "Análisis de 33 temporadas (EE. UU.)",
+   "s": "Simonsen 2005"
+  },
+  "jackson2006": {
+   "c": "Jackson LA y otros, 2006. Evidence of bias in estimates of influenza vaccine effectiveness in seniors. Int J Epidemiol.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16368725/",
+   "t": "Estudio de cohortes (72.527 mayores)",
+   "s": "Jackson 2006"
+  },
+  "anderson2020": {
+   "c": "Anderson ML, Dobkin C, Gorry D, 2020. The effect of influenza vaccination for the elderly on hospitalization and mortality: an observational study with a regression discontinuity design. Ann Intern Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32120383/",
+   "t": "Estudio observacional con diseño de discontinuidad (Inglaterra y Gales)",
+   "s": "Anderson 2020"
+  },
+  "jorgensen2018": {
+   "c": "Jørgensen L, Gøtzsche PC, Jefferson T, 2018. The Cochrane HPV vaccine review was incomplete and ignored important evidence of bias. BMJ Evid Based Med.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30054374/",
+   "t": "Artículo crítico",
+   "s": "Jørgensen 2018"
+  },
+  "jorgensen2020": {
+   "c": "Jørgensen L, Gøtzsche PC, Jefferson T, 2020. Benefits and harms of the human papillomavirus (HPV) vaccines: systematic review with meta-analyses of trial data from clinical study reports. Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32106879/",
+   "t": "Revisión sistemática con los informes completos de los ensayos",
+   "s": "Jørgensen 2020"
+  },
+  "bastian2020": {
+   "c": "Bastian H, 2020. What the systematic review of HPV vaccine clinical study reports does, and does not, reveal: commentary on Jørgensen et al. Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32106882/",
+   "t": "Comentario crítico",
+   "s": "Bastian 2020"
+  },
+  "warfel2014": {
+   "c": "Warfel JM, Zimmerman LI, Merkel TJ, 2014. Acellular pertussis vaccines protect against disease but fail to prevent infection and transmission in a nonhuman primate model. Proc Natl Acad Sci U S A.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24277828/",
+   "t": "Estudio en animales (babuinos, FDA)",
+   "s": "Warfel 2014"
+  },
+  "kharbanda2014": {
+   "c": "Kharbanda EO y otros, 2014. Evaluation of the association of maternal pertussis vaccination with obstetric events and birth outcomes. JAMA.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25387187/",
+   "t": "Estudio de cohortes (123.494 embarazos, EE. UU.)",
+   "s": "Kharbanda 2014"
+  },
+  "donegan2014": {
+   "c": "Donegan K, King B, Bryan P, 2014. Safety of pertussis vaccination in pregnant women in UK: observational study. BMJ.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25015137/",
+   "t": "Estudio observacional (20.074 embarazadas)",
+   "s": "Donegan 2014"
+  },
+  "amirthalingam2014": {
+   "c": "Amirthalingam G y otros, 2014. Effectiveness of maternal pertussis vaccination in England: an observational study. Lancet.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25037990/",
+   "t": "Estudio observacional (Inglaterra)",
+   "s": "Amirthalingam 2014"
+  },
+  "wendorf2017": {
+   "c": "Wendorf KA y otros, 2017. Subacute sclerosing panencephalitis: the devastating measles complication that might be more common than previously estimated. Clin Infect Dis.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/28387784/",
+   "t": "Serie de casos (California)",
+   "s": "Wendorf 2017"
+  },
+  "schonberger2013": {
+   "c": "Schönberger K y otros, 2013. Epidemiology of subacute sclerosing panencephalitis (SSPE) in Germany from 2003 to 2009: a risk estimation. PLoS One.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23874807/",
+   "t": "Estudio epidemiológico (Alemania)",
+   "s": "Schönberger 2013"
+  },
+  "huiming2005": {
+   "c": "Huiming Y, Chaomin W, Meng M, 2005. Vitamin A for treating measles in children. Cochrane Database Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16235283/",
+   "t": "Revisión sistemática Cochrane",
+   "s": "Huiming 2005"
+  },
+  "mathie2015": {
+   "c": "Mathie RT, Frye J, Fisher P, 2015. Homeopathic Oscillococcinum for preventing and treating influenza and influenza-like illness. Cochrane Database Syst Rev.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25629583/",
+   "t": "Revisión sistemática Cochrane",
+   "s": "Mathie 2015"
+  },
+  "nccih_berb": {
+   "c": "NCCIH (Institutos Nacionales de Salud de EE. UU.). Goldenseal y Berberine: no deben darse a bebés; la berberina puede causar o agravar la ictericia del recién nacido y provocar kernícterus.",
+   "u": "https://www.nccih.nih.gov/health/goldenseal",
+   "t": "Organismo oficial (EE. UU.)",
+   "s": "NCCIH (berberina)"
+  },
+  "nccih_plata": {
+   "c": "NCCIH (Institutos Nacionales de Salud de EE. UU.). Colloidal silver: sin pruebas de beneficio; puede causar argiria (coloración gris azulada de la piel, normalmente permanente).",
+   "u": "https://www.nccih.nih.gov/health/colloidal-silver",
+   "t": "Organismo oficial (EE. UU.)",
+   "s": "NCCIH (plata coloidal)"
+  },
+  "who_dif": {
+   "c": "Organización Mundial de la Salud. Difteria. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/diphtheria",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (difteria)"
+  },
+  "who_tet": {
+   "c": "Organización Mundial de la Salud. Tétanos. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/tetanus",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (tétanos)"
+  },
+  "who_polio": {
+   "c": "Organización Mundial de la Salud. Poliomielitis. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/poliomyelitis",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (polio)"
+  },
+  "who_menin": {
+   "c": "Organización Mundial de la Salud. Meningitis. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/meningitis",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (meningitis)"
+  },
+  "who_diarrea": {
+   "c": "Organización Mundial de la Salud. Enfermedades diarreicas. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/diarrhoeal-disease",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (diarreas)"
+  },
+  "who_fa": {
+   "c": "Organización Mundial de la Salud. Fiebre amarilla. Nota descriptiva (consultada el 9/12/2026).",
+   "u": "https://www.who.int/es/news-room/fact-sheets/detail/yellow-fever",
+   "t": "Organismo internacional (OMS)",
+   "s": "OMS (fiebre amarilla)"
+  },
+  "medhist_viruela": {
+   "c": "«A tissue of the most flagrant anomalies»: smallpox vaccination and the centralization of sanitary administration in nineteenth-century London. Medical History (Cambridge University Press). Calcula, con los informes del Registrar-General, que la viruela causó el 4,2 % de todas las muertes de Inglaterra y Gales en 1871-1872.",
+   "u": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C7D40EB6DAADE0E3B66FAC394DB39974/S0025727300062694a.pdf/a-tissue-of-the-most-flagrant-anomalies-smallpox-vaccination-and-the-centralization-of-sanitary-administration-in-nineteenth-century-london.pdf",
+   "t": "Artículo de historia de la medicina",
+   "s": "Medical History (viruela)"
   }
  },
  "ing": {
   "aluminio": {
-   "resumen": "Es el adyuvante más usado y el más estudiado. Los efectos comprobados son locales: más enrojecimiento, endurecimiento y dolor en el sitio de la inyección y, en una pequeña parte de los niños, bultos que pican durante años junto con alergia de contacto al aluminio, que suelen desaparecer con el tiempo. Un estudio de 1,2 millones de niños no encontró más enfermedades autoinmunes, alergias, asma ni autismo. Un estudio de EE. UU. vio una asociación pequeña con el asma que sus propios autores piden confirmar. En animales se ha visto que parte del aluminio permanece y se desplaza por el cuerpo, y los autores de esa revisión piden más estudios para fijar el nivel seguro exacto.",
+   "resumen": "Es el adyuvante más usado. Los efectos comprobados son locales: más enrojecimiento, endurecimiento y dolor en el sitio de la inyección y, en una pequeña parte de los niños, bultos que pican durante años junto con alergia de contacto al aluminio, que suelen desaparecer con el tiempo. En animales se ha visto que parte del aluminio inyectado permanece y se desplaza por el cuerpo, y los autores de esa revisión piden más estudios para fijar el nivel seguro. Un estudio de EE. UU. vio una asociación pequeña con el asma que sus propios autores piden confirmar. El estudio más grande, con 1,2 millones de niños en Dinamarca, no encontró más enfermedades autoinmunes, alergias, asma ni autismo, pero ha recibido críticas serias por su diseño (ver «El gran estudio danés del aluminio» en Análisis crítico).",
    "puntos": [
     {
      "h": "Reacciones en el sitio de la inyección",
@@ -890,7 +1304,7 @@
     {
      "h": "Enfermedades autoinmunes, alergias, asma, autismo y TDAH",
      "p": "solida",
-     "t": "Un estudio con 1.224.176 niños daneses calculó cuánto aluminio había recibido cada uno con las vacunas en sus dos primeros años y siguió 50 enfermedades crónicas. No encontró aumento en ninguna. Por cada miligramo más de aluminio, el riesgo relativo fue de 0,98 para enfermedades autoinmunes, 0,99 para alergias y asma, y 0,93 para trastornos del neurodesarrollo (autismo y TDAH). Límites que reconocen los autores: no revisaron historias clínicas y no pueden descartar efectos pequeños en enfermedades raras. El estudio ha recibido muchas críticas: un suplemento publicado por error, resultados que salen casi todos «protectores» y la falta de comparación con los niños sin aluminio. Las explicamos, con las respuestas de los autores y de la revista, en la pestaña Debates.",
+     "t": "Un estudio con 1.224.176 niños daneses calculó cuánto aluminio había recibido cada uno con las vacunas en sus dos primeros años y siguió 50 enfermedades crónicas. No encontró aumento en ninguna. Por cada miligramo más de aluminio, el riesgo relativo fue de 0,98 para enfermedades autoinmunes, 0,99 para alergias y asma, y 0,93 para trastornos del neurodesarrollo (autismo y TDAH). Límites que reconocen los autores: no revisaron historias clínicas y no pueden descartar efectos pequeños en enfermedades raras. El estudio ha recibido muchas críticas: un suplemento publicado por error, resultados que salen casi todos «protectores» y la falta de comparación con los niños sin aluminio. Las explicamos, con las respuestas de los autores y de la revista, en la pestaña Análisis crítico.",
      "r": [
       "andersson2025",
       "annals2025"
@@ -942,7 +1356,7 @@
     {
      "h": "Lo que plantea un libro crítico: el efecto acumulado",
      "p": "teorica",
-     "t": "«Tortugas hasta el final» (capítulo 6) señala que el ensayo de una vacuna nueva no puede detectar los efectos a largo plazo de la acumulación gradual de aluminio en un bebé, y que esos efectos «aún no se conocen bien». La revisión de estudios en animales citada arriba también pide más investigación para fijar el nivel seguro. El estudio danés de 1,2 millones de niños sí midió el aluminio acumulado hasta los 2 años y no vio más enfermedades crónicas, aunque no puede descartar efectos pequeños en enfermedades raras. Más en la pestaña Debates.",
+     "t": "«Tortugas hasta el final» (capítulo 6) señala que el ensayo de una vacuna nueva no puede detectar los efectos a largo plazo de la acumulación gradual de aluminio en un bebé, y que esos efectos «aún no se conocen bien». La revisión de estudios en animales citada arriba también pide más investigación para fijar el nivel seguro. El estudio danés de 1,2 millones de niños sí midió el aluminio acumulado hasta los 2 años y no vio más enfermedades crónicas, aunque no puede descartar efectos pequeños en enfermedades raras. Más en la pestaña Análisis crítico.",
      "r": [
       "tortugas",
       "masson2022",
@@ -1353,6 +1767,1122 @@
  },
  "debates": [
   {
+   "id": "video",
+   "h": "El vídeo «Desmitificando la eficacia de las vacunas»: España en el siglo XX",
+   "q": "¿Bajó la mortalidad de cada enfermedad antes de su vacuna? Gráfico a gráfico, con los datos del propio estudio.",
+   "libroLab": "Lo que dice el vídeo",
+   "libro": [
+    {
+     "t": "El vídeo sostiene que «el mayor fraude de la historia de la medicina es el mito de las enfermedades infecciosas y de su erradicación a través de las vacunas». Su método: buscar el año en que empezó cada vacuna en España y mirar si después bajó la mortalidad de esa enfermedad en los gráficos del estudio «Análisis de la sanidad en España a lo largo del siglo XX», financiado por el Instituto de Salud Carlos III.",
+     "r": [
+      "video",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Concluye que la difteria, la tosferina, el sarampión y el tétanos ya casi no mataban cuando llegó su vacuna; que tras la vacuna de la disentería (1937) hubo un repunte de casos; que la mortalidad por hepatitis vírica se multiplicó por 8 tras la vacuna de la hepatitis B; que la polio sí bajó tras la vacuna de 1963, aunque «muchos médicos» lo atribuyen a que se dejó de usar el pesticida DDT; y que tras hacer obligatoria la vacuna de la viruela en Inglaterra «la mortalidad no hizo sino dispararse durante seis décadas». Recuerda que en España ninguna vacuna es obligatoria.",
+     "r": [
+      "video"
+     ]
+    }
+   ],
+   "compLab": "Comprobado gráfico a gráfico",
+   "comp": [
+    {
+     "t": "Mortalidad: lo principal que dice el vídeo es cierto, y el informe lo confirma con cifras. En 1900 murieron en España 12.010 personas de sarampión, 8.489 de difteria y 4.750 de tosferina; en 1950, antes de la vacunación masiva, 862, 587 y 491: un 92 % menos. Y esas tres enfermedades eran una parte pequeña del total: en 1900 causaron el 4,7 % de las 536.716 muertes, mientras que las diarreas causaron 75.080 y la tuberculosis 36.566, sin vacuna eficaz. El propio informe atribuye los avances anteriores a 1946 en la mortalidad infantil por diarreas a «la mejora de las condiciones de vida higiénico-sociales», y la primera caída de la difteria al suero antidiftérico.",
+     "r": [
+      "video",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Muertes no es lo mismo que casos. El vídeo solo enseña gráficos de mortalidad, pero el informe también tiene tablas de casos declarados, y ahí se ve lo que el vídeo no cuenta. Sarampión: de 1944 a 1983 se declararon entre 60.000 y 304.000 casos al año, sin tendencia a bajar, mientras las muertes caían de 536 a 16. Es decir, lo que bajó fue la proporción de enfermos que morían: de casi 1 de cada 130 en 1945 a 1 de cada 4.500 en 1980, «todo ello sin tratamiento etiológico», como dice el informe. Los casos solo cayeron cuando se generalizó la vacuna: 304.350 en 1983, 21.650 en 1990 y 244 en 1999. En el gráfico de abajo están las dos medidas, año a año.",
+     "r": [
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Difteria: el informe dice que la vacuna fue obligatoria desde 1943, pero hasta 1964 se pusieron entre 124.000 y 530.000 dosis al año, y en 1965 más de 1,5 millones. Las muertes ya habían bajado de 8.489 (1900) a 81 (1964), así que el vídeo tiene razón en que la vacuna no explica esa caída. Los casos, en cambio, eran 1.700 en 1964 y 248 en 1966, tras la campaña de 1965: un 85 % menos en dos años. El último caso se declaró en 1986.",
+     "r": [
+      "video",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Tosferina: las muertes cayeron de 4.750 en 1900 a 79 en 1964, antes de la vacuna, como dice el vídeo. De los casos, el informe no tiene datos entre 1945 y 1981, porque en esos años no era de declaración obligatoria: con estas tablas no se puede ver qué pasó con los contagios al llegar la vacuna. Lo que sí muestran es algo que el vídeo tampoco dice: en 1982-1986, con la vacuna en uso desde 1965, aún se declaraban entre 36.000 y 60.000 casos al año. Bajaron a 315 en 1998. La protección de esta vacuna dura poco, como se explica en el tema de la tosferina.",
+     "r": [
+      "video",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Polio: el vídeo reconoce que cayó tras la vacuna. Las tablas lo precisan: entre 1958 y 1962 se pusieron algunas dosis de vacuna inyectable (entre 200.000 y 900.000 al año, cifras aproximadas) y los casos siguieron entre 1.632 y 2.132 al año; en 1963, con la campaña de vacuna oral (4,2 millones de dosis), los casos pasaron de 1.954 a 195 en 1964 y 62 en 1965. La explicación del DDT no encaja con las fechas: en España se restringió para uso agrícola a partir de 1977 y no se prohibió en productos fitosanitarios hasta 1991, mucho después de la caída de la polio. El informe también recoge un riesgo de esa vacuna oral: el único caso de 1999 fue un caso «asociado a vacuna». Por eso, desde 2004, en España solo se usa la vacuna inactivada, que no lleva virus vivo.",
+     "r": [
+      "navarro2002",
+      "najera2013",
+      "boe_ddt1991",
+      "aep33"
+     ]
+    },
+    {
+     "t": "Disentería: el informe no recoge ninguna vacunación contra la disentería: su tabla de vacunas de 1945 a 1990 no la incluye, y atribuye la caída de la mortalidad a los antibióticos de los años cincuenta. El «repunte» de casos que ve el vídeo tiene dos explicaciones en las propias tablas. De 1940 a 1943 solo se contaban los casos de las capitales de provincia (11 en 1943), y en 1944 se empezó a contar en toda España (852). Y el máximo, 10.482 casos en 1982, coincide con el cambio del sistema de declaración, que el gráfico marca como «Modificación EDO». Son cambios en la forma de contar, no efectos de una vacuna.",
+     "r": [
+      "video",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Fiebre amarilla: la transmiten mosquitos de zonas tropicales; según la OMS, 27 países de África y 13 de América Latina tienen alto riesgo de brotes. En España su vacuna es para viajeros. El informe aclara que el último brote en España fue en 1898 y que las muertes del siglo XX ocurrieron en el extranjero. Es cierto que la vacuna no influyó en su desaparición en España, pero nadie ha dicho lo contrario.",
+     "r": [
+      "video",
+      "navarro2002",
+      "who_fa"
+     ]
+    },
+    {
+     "t": "Hepatitis vírica: el dato del vídeo es correcto. La mortalidad fue de unas 100 muertes al año desde 1951 hasta 1989 y llegó a 720 en 1997 (94 en 1987: casi 8 veces más). Pero la categoría incluye todas las hepatitis víricas, y el propio informe atribuye la subida, «posiblemente», al uso de drogas inyectables, en los mismos años en que el sida golpeaba a ese grupo (el 63 % de los casos de sida en España). El virus de la hepatitis C se identificó en 1989, y la hepatitis crónica tarda décadas en matar. La vacuna de la hepatitis B se puso a adolescentes desde 1991 en Cataluña y hacia 1996 en el resto de España, y a los bebés desde 2002: los vacunados no eran quienes morían. Además, la caída a cero al final del gráfico no es real: el informe no tiene datos de 1998 ni de 1999, y esas casillas vacías salen en el gráfico como cero. Lo que mide el efecto de la vacuna son las infecciones agudas por hepatitis B: en las comunidades que empezaron antes a vacunar a adolescentes hay hoy menos casos.",
+     "r": [
+      "navarro2002",
+      "choo1989",
+      "aep29",
+      "dominguez2024"
+     ]
+    },
+    {
+     "t": "Tétanos: aquí el vídeo se equivoca con los datos del propio informe. Las muertes por tétanos bajaron a principios de siglo (882 en 1901, 485 en 1910), que el informe atribuye al suero antitetánico, y luego se estancaron: entre 350 y 600 al año durante 50 años, de 1910 a 1960. Solo volvieron a bajar cuando empezó la vacunación sistemática de niños y reclutas en los años sesenta: 292 en 1965, 108 en 1975, 36 en 1985 y 14 en 1997. Pueden haber influido otras cosas, como el menor trabajo en el campo y los cuidados intensivos, pero la vacuna no llegó cuando el tétanos ya estaba controlado. Como no se contagia entre personas, solo protege a quien se la pone: entre 1983 y 2023 se notificaron en España 1.222 casos y 439 muertes, y tres de cada cuatro casos no estaban vacunados o tenían la vacunación incompleta.",
+     "r": [
+      "video",
+      "navarro2002",
+      "aep38"
+     ]
+    },
+    {
+     "t": "Viruela: el gráfico de Inglaterra y Gales que muestra el vídeo no es de muertes por viruela. Su pie dice «Total de muertes por viruela y otros efectos de la vacunación en Inglaterra y Gales entre 1859 y 1922», y su leyenda, «Muertes por la viruela de las vacas y otros efectos de la vacunación»: son muertes atribuidas a la propia vacuna, entre unas 5 y 65 al año según su escala. La viruela mataba muchas más: en la epidemia de 1871-1872 causó el 4,2 % de todas las muertes de Inglaterra y Gales, decenas de miles de personas. La ley que hizo obligatoria la vacuna es de 1853, no de 1855. En España, el informe que usa el vídeo muestra lo contrario de lo que el vídeo sugiere: la vacuna se hizo obligatoria en 1903 y se reforzó desde 1923, y las muertes pasaron de 6.497 en 1900 a 849 en 1925 y a 2 en 1929. Volvieron a subir con la guerra (977 en 1940) y el último brote, importado, fue en 1961.",
+     "r": [
+      "video",
+      "medhist_viruela",
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Calendario: el vídeo dice que la vacuna de la hepatitis B se pone «a los cero meses, a los dos, a los cuatro y a los once». Según el calendario de 2026, a la mayoría de los bebés se les pone a los 2, 4 y 11 meses; la dosis al nacer es solo para hijos de madres con el virus o sin análisis. También dice que hoy se ponen «siete dosis» de tosferina: el calendario incluye 4 en la infancia (2, 4 y 11 meses y 6 años) y una a la madre en cada embarazo. Las de los 14 y los 65 años son de tétanos y difteria, sin tosferina.",
+     "r": [
+      "video",
+      "calendario"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "Lo que sí muestra el gráfico de la viruela es real: la vacuna de entonces, con virus vivo, causaba muertes, decenas al año en Inglaterra y Gales. Esos daños alimentaron los movimientos del siglo XIX contra la vacunación obligatoria, que cuenta «Desvaneciendo ilusiones».",
+     "r": [
+      "video",
+      "desv"
+     ]
+    },
+    {
+     "t": "El informe no es neutral: dice que incluye la tabla de vacunaciones «para poner en evidencia la eficacia de las mismas». Pero no lo atribuye todo a las vacunas. Explica cada caída con su causa (suero antidiftérico, cloromicetina para la fiebre tifoidea, penicilina para la sífilis y la sepsis puerperal, DDT para el tifus, estreptomicina para la tuberculosis, condiciones de vida para las diarreas) y es crítico con dos vacunas: «la eficacia de la vacuna BCG sigue en discusión», y la de la gripe «no parece haber influido demasiado en la morbilidad, aunque sí en la mortalidad».",
+     "r": [
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "El informe tiene errores de copia, que conviene conocer antes de usar sus gráficos. Los casos de polio de 1949 a 1952 son idénticos a los de disentería de esos años, y los de tracoma de 1954 a 1961 coinciden casi exactamente con los de infección meningocócica. Algunas tasas no cuadran con las cifras absolutas: la de viruela de 1900 (3,5 por 100.000) debería ser unas diez veces mayor con 6.497 muertes. Aquí se usan las cifras absolutas.",
+     "r": [
+      "navarro2002"
+     ]
+    },
+    {
+     "t": "Hoy en España ninguna vacuna es obligatoria, como dice el vídeo; según el informe, en el pasado sí lo fueron la de la viruela (desde 1903) y la de la difteria (desde 1943). Además, la Ley Orgánica 3/1986 permite a las autoridades sanitarias tomar medidas cuando hay un riesgo para la salud pública, y en 2010 un juzgado de Granada autorizó vacunar a 35 niños durante un brote de sarampión en el Albaicín (36 casos confirmados), cuyos padres se habían negado o no habían presentado la cartilla.",
+     "r": [
+      "navarro2002",
+      "ley3_1986",
+      "granada2010"
+     ]
+    }
+   ],
+   "balance": "Con el informe completo, el vídeo acierta en lo principal: la mortalidad por sarampión, difteria y tosferina cayó más de un 90 % antes de sus vacunas, por la mejora de la vida, el agua, la alimentación, los sueros y los antibióticos, y las vacunas no explican el gran descenso de la mortalidad del siglo XX en España. Pero el mismo informe desmiente buena parte de su conclusión. Los casos de sarampión, difteria y polio no bajaron hasta que se vacunó de forma masiva, y entonces cayeron en pocos años. Las muertes por tétanos llevaban 50 años estancadas y bajaron con la vacuna. El «repunte» de la disentería es un cambio en la forma de contar y no hubo vacunación contra ella. La subida de la hepatitis la atribuye el propio informe a las drogas inyectables, y la caída final del gráfico son años sin datos. En España, la vacuna obligatoria de la viruela no disparó las muertes: las hizo casi desaparecer en 1929. Y llamar «mito» a las enfermedades infecciosas lo contradicen las propias tablas, con decenas de miles de muertos al año a principios de siglo. Hay dos datos que sí apoyan una lectura crítica: la tosferina siguió causando decenas de miles de casos al año casi 20 años después de empezar a vacunar, y el último caso de polio de 1999 lo causó la propia vacuna oral.",
+   "pend": [
+    "Casos de tosferina en España entre 1945 y 1981: no era de declaración obligatoria y el informe no tiene datos. Faltan también los casos de polio de 1949-1952, que el informe copia por error de la tabla de disentería."
+   ],
+   "series": {
+    "titulo": "Muertes y casos declarados en España, año a año",
+    "intro": "Las mismas tablas del informe del ISCIII que usa el vídeo, pero con las dos medidas: las muertes (lo que enseña el vídeo) y los casos declarados (lo que no enseña). La escala vertical es logarítmica: cada línea de la cuadrícula multiplica por 10, así que una caída de 1.000 a 100 ocupa lo mismo que una de 100 a 10. Las líneas verticales marcan el inicio de cada vacuna según el informe.",
+    "panels": [
+     {
+      "id": "sarampion",
+      "h": "Sarampión",
+      "nota": "Las muertes cayeron de 18.463 en 1901 a 32 en 1980, antes de la vacuna. Los casos siguieron entre 60.000 y 304.000 al año de 1944 a 1983, y bajaron a 244 en 1999.",
+      "marcas": [
+       {
+        "y": 1978,
+        "l": "vacuna 1978"
+       }
+      ],
+      "m": [
+       1900,
+       [
+        12010,
+        18463,
+        10746,
+        9989,
+        9770,
+        13763,
+        8699,
+        6834,
+        7178,
+        7738,
+        6877,
+        7522,
+        5341,
+        6081,
+        6024,
+        5817,
+        5660,
+        5082,
+        5597,
+        2880,
+        6121,
+        5449,
+        6513,
+        3954,
+        4432,
+        4826,
+        4463,
+        3075,
+        4722,
+        3689,
+        5252,
+        3826,
+        3947,
+        3004,
+        3327,
+        2339,
+        1936,
+        4386,
+        2596,
+        1539,
+        2068,
+        688,
+        1612,
+        1499,
+        536,
+        962,
+        591,
+        762,
+        891,
+        384,
+        862,
+        750,
+        744,
+        313,
+        309,
+        376,
+        333,
+        376,
+        241,
+        390,
+        312,
+        626,
+        330,
+        435,
+        265,
+        302,
+        188,
+        156,
+        113,
+        134,
+        95,
+        66,
+        110,
+        66,
+        57,
+        41,
+        41,
+        49,
+        41,
+        28,
+        32,
+        81,
+        17,
+        16,
+        3,
+        2,
+        5,
+        19,
+        2,
+        3,
+        3,
+        5,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0
+       ]
+      ],
+      "c": [
+       1944,
+       [
+        60355,
+        124350,
+        104215,
+        107385,
+        156152,
+        62619,
+        121454,
+        195264,
+        127444,
+        84654,
+        154796,
+        123644,
+        119718,
+        194891,
+        93641,
+        151918,
+        109257,
+        209625,
+        130244,
+        192050,
+        138387,
+        190621,
+        145158,
+        153717,
+        116209,
+        143789,
+        145788,
+        120735,
+        181625,
+        131301,
+        147793,
+        129638,
+        133060,
+        129337,
+        129787,
+        93608,
+        145322,
+        145825,
+        157473,
+        304350,
+        38914,
+        80663,
+        220096,
+        35146,
+        22701,
+        32908,
+        21650,
+        24410,
+        24460,
+        11985,
+        6845,
+        8845,
+        4932,
+        1838,
+        446,
+        244
+       ]
+      ]
+     },
+     {
+      "id": "difteria",
+      "h": "Difteria",
+      "nota": "Las muertes bajaron un 85 % entre 1900 y 1930, sin vacuna. Los casos pasaron de 1.700 en 1964 a 248 en 1966, tras la campaña masiva de 1965.",
+      "marcas": [
+       {
+        "y": 1945,
+        "l": "1945"
+       },
+       {
+        "y": 1965,
+        "l": "campaña 1965"
+       }
+      ],
+      "m": [
+       1900,
+       [
+        8489,
+        6299,
+        5247,
+        4721,
+        3823,
+        3524,
+        3390,
+        3634,
+        3926,
+        4256,
+        4239,
+        3799,
+        5465,
+        4956,
+        4756,
+        4231,
+        4097,
+        4044,
+        3844,
+        2650,
+        2732,
+        3052,
+        2937,
+        2260,
+        2009,
+        1407,
+        1576,
+        1363,
+        1377,
+        1225,
+        1288,
+        1203,
+        1123,
+        1181,
+        1250,
+        1238,
+        1103,
+        1773,
+        2930,
+        4058,
+        3169,
+        1563,
+        956,
+        816,
+        669,
+        642,
+        472,
+        533,
+        460,
+        550,
+        587,
+        333,
+        297,
+        305,
+        352,
+        363,
+        224,
+        199,
+        149,
+        141,
+        139,
+        190,
+        156,
+        110,
+        81,
+        56,
+        24,
+        18,
+        14,
+        7,
+        5,
+        6,
+        6,
+        3,
+        4,
+        1,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "c": [
+       1944,
+       [
+        4955,
+        5738,
+        3989,
+        4505,
+        4044,
+        4845,
+        4741,
+        2912,
+        3361,
+        3653,
+        3322,
+        3692,
+        2212,
+        2381,
+        1972,
+        2141,
+        1941,
+        2294,
+        1948,
+        1643,
+        1700,
+        890,
+        248,
+        145,
+        102,
+        57,
+        74,
+        46,
+        33,
+        19,
+        22,
+        23,
+        10,
+        4,
+        8,
+        17,
+        7,
+        8,
+        6,
+        1,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "polio",
+      "h": "Poliomielitis",
+      "nota": "Muertes y casos subieron hasta 1959. Con las primeras dosis de vacuna inyectable (desde 1958) los casos siguieron por encima de 1.600 al año; tras la campaña con vacuna oral (1963) cayeron un 90 % en un año.",
+      "marcas": [
+       {
+        "y": 1958,
+        "l": "1958"
+       },
+       {
+        "y": 1963,
+        "l": "oral 1963"
+       }
+      ],
+      "m": [
+       1931,
+       [
+        161,
+        175,
+        165,
+        131,
+        102,
+        132,
+        164,
+        160,
+        148,
+        156,
+        120,
+        143,
+        151,
+        113,
+        95,
+        90,
+        104,
+        77,
+        104,
+        127,
+        118,
+        165,
+        121,
+        117,
+        117,
+        158,
+        151,
+        325,
+        328,
+        208,
+        218,
+        192,
+        210,
+        43,
+        34,
+        37,
+        34,
+        33,
+        43,
+        21,
+        41,
+        25,
+        19,
+        22,
+        15,
+        7,
+        8,
+        14,
+        4,
+        5,
+        8,
+        10,
+        7,
+        3,
+        6,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0
+       ]
+      ],
+      "c": [
+       1931,
+       [
+        484,
+        496,
+        292,
+        198,
+        290,
+        null,
+        null,
+        null,
+        null,
+        373,
+        233,
+        738,
+        593,
+        555,
+        478,
+        288,
+        441,
+        293,
+        null,
+        null,
+        null,
+        null,
+        936,
+        872,
+        1086,
+        1246,
+        928,
+        2091,
+        2132,
+        1632,
+        1786,
+        1850,
+        1954,
+        195,
+        62,
+        237,
+        336,
+        162,
+        387,
+        179,
+        258,
+        158,
+        155,
+        187,
+        231,
+        41,
+        37,
+        82,
+        16,
+        16,
+        17,
+        17,
+        25,
+        1,
+        3,
+        2,
+        9,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "id": "tetanos",
+      "h": "Tétanos",
+      "nota": "Las muertes se mantuvieron entre 350 y 600 al año de 1910 a 1960, y bajaron a 14 en 1997 tras la vacunación. No hay casos declarados antes de 1982.",
+      "marcas": [
+       {
+        "y": 1965,
+        "l": "vacuna 1965"
+       }
+      ],
+      "m": [
+       1901,
+       [
+        882,
+        828,
+        783,
+        711,
+        899,
+        762,
+        782,
+        735,
+        594,
+        485,
+        476,
+        536,
+        536,
+        534,
+        551,
+        486,
+        490,
+        583,
+        527,
+        564,
+        581,
+        544,
+        553,
+        543,
+        497,
+        468,
+        460,
+        487,
+        426,
+        433,
+        441,
+        430,
+        485,
+        425,
+        364,
+        402,
+        469,
+        564,
+        447,
+        479,
+        451,
+        458,
+        486,
+        478,
+        488,
+        473,
+        507,
+        529,
+        495,
+        478,
+        410,
+        446,
+        392,
+        410,
+        411,
+        363,
+        381,
+        356,
+        361,
+        419,
+        327,
+        241,
+        372,
+        322,
+        292,
+        254,
+        281,
+        163,
+        193,
+        171,
+        147,
+        124,
+        125,
+        109,
+        108,
+        90,
+        76,
+        93,
+        91,
+        76,
+        65,
+        59,
+        52,
+        37,
+        36,
+        27,
+        31,
+        32,
+        16,
+        23,
+        17,
+        16,
+        17,
+        15,
+        11,
+        15,
+        14
+       ]
+      ],
+      "c": [
+       1982,
+       [
+        46,
+        91,
+        88,
+        74,
+        69,
+        65,
+        49,
+        56,
+        54,
+        40,
+        51,
+        48,
+        36,
+        39,
+        43,
+        45
+       ]
+      ]
+     },
+     {
+      "id": "tosferina",
+      "h": "Tosferina",
+      "nota": "Las muertes cayeron un 98 % antes de la vacuna (de 4.750 en 1900 a 79 en 1964). De los casos no hay datos entre 1945 y 1981: en 1982-1986, con la vacuna en uso desde 1965, aún se declaraban 36.000-60.000 al año.",
+      "marcas": [
+       {
+        "y": 1965,
+        "l": "vacuna 1965"
+       }
+      ],
+      "m": [
+       1900,
+       [
+        4750,
+        3889,
+        5236,
+        4551,
+        4359,
+        4386,
+        4434,
+        3397,
+        4843,
+        3539,
+        2491,
+        2649,
+        2490,
+        2932,
+        2106,
+        2253,
+        2623,
+        2367,
+        2456,
+        1782,
+        3554,
+        1578,
+        1238,
+        2019,
+        2177,
+        1782,
+        1268,
+        939,
+        1726,
+        1146,
+        1114,
+        1053,
+        1593,
+        1504,
+        1031,
+        1038,
+        1493,
+        1100,
+        1056,
+        1194,
+        897,
+        646,
+        939,
+        1080,
+        551,
+        567,
+        873,
+        922,
+        626,
+        380,
+        491,
+        551,
+        601,
+        452,
+        385,
+        401,
+        241,
+        158,
+        157,
+        231,
+        133,
+        136,
+        131,
+        122,
+        79,
+        33,
+        26,
+        24,
+        14,
+        21,
+        9,
+        9,
+        7,
+        5,
+        4,
+        3,
+        3,
+        5,
+        5,
+        6,
+        1,
+        2,
+        4,
+        3,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      "c": [
+       1944,
+       [
+        40328,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        49736,
+        36164,
+        35964,
+        60564,
+        55846,
+        26958,
+        14506,
+        33217,
+        10075,
+        8364,
+        11518,
+        6229,
+        5020,
+        3741,
+        3535,
+        1095,
+        315,
+        410
+       ]
+      ]
+     }
+    ],
+    "notas": "Los años con cero muertes o cero casos no se pueden dibujar en escala logarítmica: ahí la línea se corta (puedes ver los ceros en la tabla). Los casos empiezan en 1944, cuando la declaración pasó a ser nacional: de 1940 a 1943 el informe solo recoge las capitales de provincia. Faltan los casos de polio de 1936-1939 (guerra) y de 1949-1952: en el informe son idénticos a los de disentería de esos años, un error de copia. En 1982 cambió el sistema de declaración de enfermedades, lo que puede hacer subir los casos declarados ese año.",
+    "refs": [
+     "navarro2002"
+    ]
+   }
+  },
+  {
+   "id": "responsabilidad",
+   "h": "Si una vacuna te daña, ¿quién responde?",
+   "q": "¿Hay en España un fondo para indemnizar daños por vacunas? ¿Responden los fabricantes?",
+   "libro": [
+    {
+     "t": "«Profiles of the Vaccine-Injured» explica que en EE. UU. una ley de 1986 protege a los fabricantes: quien sufre un daño por una vacuna infantil no puede demandar al fabricante sin pasar antes por un programa público de compensación, y en 2011 el Tribunal Supremo de EE. UU. cerró la vía de demandarlos por defectos de diseño. Las vacunas de la COVID-19 tienen otra ley y un programa aún más restrictivo. El libro sostiene que, sin riesgo de pagar daños, los fabricantes tienen menos motivos para hacer vacunas más seguras.",
+     "r": [
+      "perfiles",
+      "ncvia1986",
+      "bruesewitz2011"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "EE. UU., vacunas infantiles: a principios de 2026 se habían presentado al programa más de 29.400 reclamaciones desde 1988 y unas 12.600 se consideraron indemnizables. Hasta noviembre de 2026 ha pagado 5.652 millones de dólares. El propio programa advierte que cobrar no siempre significa que se haya probado que la vacuna causó el daño: muchos casos se cierran con un acuerdo.",
+     "r": [
+      "vicp2026"
+     ]
+    },
+    {
+     "t": "EE. UU., COVID-19: el programa de contramedidas había recibido 14.129 reclamaciones por estas vacunas hasta el 1 de marzo de 2026, y solo había indemnizado 44.",
+     "r": [
+      "cicp2026"
+     ]
+    },
+    {
+     "t": "España: no hay un fondo específico para indemnizar daños por vacunas. Cuando la vacuna no es defectuosa, la única vía es reclamar a la Administración por responsabilidad patrimonial. Así lo describe un libro jurídico sobre el tema, que propone crear un sistema público de compensación sin culpa como el de otros países.",
+     "r": [
+      "aranzadi_danos"
+     ]
+    },
+    {
+     "t": "En enero de 2026, el Tribunal Supremo anuló la indemnización de 40.000 euros que un juzgado de Cáceres y el Tribunal Superior de Justicia de Extremadura habían concedido a una mujer que sufrió una trombosis tras la vacuna de Janssen contra la COVID-19. Para el Supremo, si no hubo mala praxis, la Administración no tiene que responder de todos los efectos adversos de una vacunación voluntaria.",
+     "r": [
+      "sts61_2026"
+     ]
+    }
+   ],
+   "balance": "Es cierto lo que plantea el libro sobre EE. UU.: los fabricantes de vacunas infantiles no responden directamente de los daños, y el programa de la COVID-19 casi no indemniza. En España la persona afectada está peor en un aspecto: no hay programa específico, y tras la sentencia del Supremo de 2026 es muy difícil cobrar si no se demuestra mala praxis. Quien sufre un daño grave por una vacuna recomendada, que no es obligatoria, puede quedarse sin compensación. No hemos encontrado datos que permitan comprobar si la falta de responsabilidad hace que las vacunas sean menos seguras.",
+   "practico": "Si sospechas una reacción, pide que se notifique al Sistema Español de Farmacovigilancia o notifícala tú en notificaram.es. Guarda los informes médicos y anota la marca y el lote de la vacuna (están en la cartilla). Sin esa documentación es casi imposible reclamar."
+  },
+  {
+   "id": "notificacion",
+   "h": "Efectos adversos que no se notifican",
+   "q": "¿Cuántos efectos adversos llegan a los sistemas de farmacovigilancia?",
+   "libro": [
+    {
+     "t": "«Tortugas hasta el final» (capítulo 3) sostiene que los sistemas de notificación voluntaria, como el VAERS de EE. UU., recogen solo una pequeña parte de los efectos adversos y que por eso no sirven para saber con qué frecuencia ocurren. Cita un proyecto de Harvard Pilgrim financiado por el Gobierno de EE. UU. que intentó automatizar la notificación.",
+     "r": [
+      "tortugas"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "El informe final de ese proyecto (Lazarus y otros, 2011) dice que, en 376.452 personas que recibieron 1,4 millones de dosis, el sistema automático identificó 35.570 posibles reacciones (2,6 % de las vacunaciones). Son posibles reacciones detectadas en la historia clínica, no casos confirmados. El informe afirma que «se notifican menos del 1 % de los efectos adversos de las vacunas» y que la evaluación prevista no pudo hacerse porque los contactos necesarios en los CDC ya no estaban disponibles y no respondieron.",
+     "r": [
+      "lazarus2011"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "Una revisión sistemática de 37 estudios sobre medicamentos en general (no solo vacunas) calculó que, de mediana, no se notifica el 94 % de las reacciones adversas. En atención primaria, en cinco estudios, la infranotificación fue del 95 % para todas las reacciones y del 80 % para las graves.",
+     "r": [
+      "hazell2006"
+     ]
+    },
+    {
+     "t": "Los responsables del VAERS (FDA y CDC) reconocen sus límites: calidad variable de los informes, notificación sesgada, infranotificación e imposibilidad de saber si la vacuna causó el problema en cada caso. Su función es detectar señales de alarma y generar hipótesis, no calcular frecuencias.",
+     "r": [
+      "varricchio2004"
+     ]
+    },
+    {
+     "t": "El informe del Instituto de Medicina de EE. UU. de 2013 dice, según la cita del libro, que los sistemas de vigilancia «funcionan muy bien para detectar efectos adversos que aparecen a corto plazo».",
+     "r": [
+      "iom2013",
+      "tortugasrefs"
+     ]
+    }
+   ],
+   "balance": "Las dos partes coinciden en que la notificación voluntaria recoge una fracción pequeña de los efectos adversos y en que no sirve para calcular su frecuencia. Por eso las frecuencias de las fichas técnicas proceden de ensayos clínicos y de estudios activos. El informe de Lazarus da la cifra de «menos del 1 %» como dato de contexto; no es un resultado medido en su propio proyecto.",
+   "practico": "En España puedes comunicar tú mismo cualquier efecto adverso, aparezca o no en el prospecto. Según los prospectos, puedes hacerlo con tu médico, farmacéutico o enfermero, o directamente en el Sistema Español de Farmacovigilancia: www.notificaRAM.es.",
+   "pend": []
+  },
+  {
+   "id": "retiradas",
+   "h": "Riesgos graves que se descubrieron después de autorizar la vacuna",
+   "q": "¿Ha habido vacunas retiradas o con efectos graves que los ensayos no detectaron?",
+   "libroLab": "Lo que plantean los críticos",
+   "libro": [
+    {
+     "t": "«Profiles of the Vaccine-Injured» reúne casos en los que, según el libro, los riesgos se reconocieron tarde, como la narcolepsia tras la vacuna de la gripe pandémica Pandemrix o la miocarditis con las vacunas de ARNm. Sostiene que los ensayos previos a la autorización son demasiado pequeños o cortos para detectar efectos raros.",
+     "r": [
+      "perfiles"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "RotaShield (rotavirus, EE. UU.): se retiró en 1999. Un estudio de los CDC calculó 1 invaginación intestinal causada por la vacuna por cada 4.670 a 9.474 bebés vacunados; entre 3 y 14 días después de la primera dosis, el riesgo se multiplicaba por más de 20. Las vacunas actuales del rotavirus también pueden causarla, con menos frecuencia: según la ficha técnica de Rotarix, hasta en 6 de cada 100.000 bebés.",
+     "r": [
+      "murphy2001",
+      "ft_rotarix"
+     ]
+    },
+    {
+     "t": "Pandemrix (gripe pandémica de 2009, con adyuvante AS03): en Finlandia, la narcolepsia infantil fue 12,7 veces más frecuente en los vacunados; 1 caso causado por la vacuna por cada 16.000 vacunados de 4 a 19 años. En Suecia, con 5,8 millones de personas, el riesgo se triplicó en menores de 20 años (4 casos más por cada 100.000 personas y año). La narcolepsia es una enfermedad crónica.",
+     "r": [
+      "nohynek2012",
+      "persson2014"
+     ]
+    },
+    {
+     "t": "Dengvaxia (dengue, Sanofi): en los niños que nunca habían pasado el dengue, la vacuna aumentó las hospitalizaciones por dengue (3,06 % frente a 1,87 % en 5 años). Se descubrió en un reanálisis de los ensayos hecho después de comercializarla, con autores del propio fabricante.",
+     "r": [
+      "sridhar2018"
+     ]
+    },
+    {
+     "t": "Lotes de Moderna contaminados (2021): Japón suspendió 1,63 millones de dosis al encontrar partículas de acero inoxidable en 39 viales. El origen estaba en la línea de producción de ROVI, en España. Moderna y Takeda concluyeron que no suponía un riesgo para la salud.",
+     "r": [
+      "moderna2021"
+     ]
+    },
+    {
+     "t": "Virus respiratorio sincitial (VRS): en 2024 se detuvo un ensayo de Moderna con bebés de 5 a 8 meses: 5 infecciones graves por VRS en los vacunados frente a 1 en el grupo placebo. La FDA paralizó la inclusión de bebés en todos los ensayos de vacunas del VRS y recordó una vacuna de los años sesenta que hizo enfermar más gravemente a los niños vacunados.",
+     "r": [
+      "cidrap_vrs2024"
+     ]
+    },
+    {
+     "t": "En los ensayos de Abrysvo (Pfizer), la vacuna del VRS para embarazadas, hubo más partos prematuros en las vacunadas (5,7 %) que con placebo (4,7 %). La FDA solo la autorizó entre las semanas 32 y 36 y exigió estudios para aclararlo. El calendario común de 2026 protege a los bebés con un anticuerpo, no con esta vacuna.",
+     "r": [
+      "fda_abrysvo2023",
+      "calendario"
+     ]
+    }
+   ],
+   "balance": "Es cierto: varias vacunas han tenido riesgos graves que solo se vieron después de autorizarlas y de vacunar a mucha gente, y en algún caso los afectados fueron niños sanos. Un efecto que aparece en 1 de cada 16.000 vacunados no se puede ver en un ensayo de unos miles de personas. Estos casos no prueban que otras vacunas tengan riesgos ocultos, pero sí que hay que buscarlos activamente tras la autorización y no darlos por descartados porque el ensayo no los vio."
+  },
+  {
    "id": "placebo",
    "h": "Con qué se comparan las vacunas en los ensayos",
    "q": "¿Se prueban las vacunas frente a un placebo inerte, como el suero salino?",
@@ -1427,51 +2957,6 @@
     "Revisiones clínicas de la FDA sobre Rotarix y RotaTeq citadas por el libro (alojadas en Google Drive; no se han abierto).",
     "Texto completo de Werzberger 1992 (NEJM, no está en abierto)."
    ]
-  },
-  {
-   "id": "notificacion",
-   "h": "Efectos adversos que no se notifican",
-   "q": "¿Cuántos efectos adversos llegan a los sistemas de farmacovigilancia?",
-   "libro": [
-    {
-     "t": "«Tortugas hasta el final» (capítulo 3) sostiene que los sistemas de notificación voluntaria, como el VAERS de EE. UU., recogen solo una pequeña parte de los efectos adversos y que por eso no sirven para saber con qué frecuencia ocurren. Cita un proyecto de Harvard Pilgrim financiado por el Gobierno de EE. UU. que intentó automatizar la notificación.",
-     "r": [
-      "tortugas"
-     ]
-    }
-   ],
-   "comp": [
-    {
-     "t": "El informe final de ese proyecto (Lazarus y otros, 2011) dice que, en 376.452 personas que recibieron 1,4 millones de dosis, el sistema automático identificó 35.570 posibles reacciones (2,6 % de las vacunaciones). Son posibles reacciones detectadas en la historia clínica, no casos confirmados. El informe afirma que «se notifican menos del 1 % de los efectos adversos de las vacunas» y que la evaluación prevista no pudo hacerse porque los contactos necesarios en los CDC ya no estaban disponibles y no respondieron.",
-     "r": [
-      "lazarus2011"
-     ]
-    }
-   ],
-   "otros": [
-    {
-     "t": "Una revisión sistemática de 37 estudios sobre medicamentos en general (no solo vacunas) calculó que, de mediana, no se notifica el 94 % de las reacciones adversas. En atención primaria, en cinco estudios, la infranotificación fue del 95 % para todas las reacciones y del 80 % para las graves.",
-     "r": [
-      "hazell2006"
-     ]
-    },
-    {
-     "t": "Los responsables del VAERS (FDA y CDC) reconocen sus límites: calidad variable de los informes, notificación sesgada, infranotificación e imposibilidad de saber si la vacuna causó el problema en cada caso. Su función es detectar señales de alarma y generar hipótesis, no calcular frecuencias.",
-     "r": [
-      "varricchio2004"
-     ]
-    },
-    {
-     "t": "El informe del Instituto de Medicina de EE. UU. de 2013 dice, según la cita del libro, que los sistemas de vigilancia «funcionan muy bien para detectar efectos adversos que aparecen a corto plazo».",
-     "r": [
-      "iom2013",
-      "tortugasrefs"
-     ]
-    }
-   ],
-   "balance": "Las dos partes coinciden en que la notificación voluntaria recoge una fracción pequeña de los efectos adversos y en que no sirve para calcular su frecuencia. Por eso las frecuencias de las fichas técnicas proceden de ensayos clínicos y de estudios activos. El informe de Lazarus da la cifra de «menos del 1 %» como dato de contexto; no es un resultado medido en su propio proyecto.",
-   "practico": "En España puedes comunicar tú mismo cualquier efecto adverso, aparezca o no en el prospecto. Según los prospectos, puedes hacerlo con tu médico, farmacéutico o enfermero, o directamente en el Sistema Español de Farmacovigilancia: www.notificaRAM.es.",
-   "pend": []
   },
   {
    "id": "causalidad",
@@ -1553,6 +3038,137 @@
    "pend": [
     "Informe del IOM de 2013: no se pudo abrir (bloqueo de la web de las National Academies). Las citas proceden del documento de referencias del libro."
    ]
+  },
+  {
+   "id": "perfiles",
+   "h": "Los lesionados por vacunas: «Profiles of the Vaccine-Injured»",
+   "q": "¿Son raros los daños graves por vacunas? Lo que plantea el libro y lo que se puede comprobar.",
+   "libro": [
+    {
+     "t": "El libro (Children's Health Defense, 2022, con prólogo de Robert F. Kennedy Jr.) cuenta nueve historias: niños con autismo o regresión tras vacunas infantiles; una bebé con apneas tras la vacuna de la hepatitis B al nacer; una adolescente del ensayo de Pfizer que quedó en silla de ruedas; un chico de 16 años que murió 5 días después de su primera dosis de Pfizer, y adultos con problemas neurológicos tras vacunas de viaje o de la COVID-19.",
+     "r": [
+      "perfiles"
+     ]
+    },
+    {
+     "t": "Sostiene que los daños son frecuentes y no se cuentan: cita un proyecto financiado por el Gobierno de EE. UU. según el cual se notifica menos del 1 % de los efectos adversos. Incluye una tabla con unos 45 estudios que comparan a vacunados con no vacunados o encuentran efectos adversos.",
+     "r": [
+      "perfiles"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "La cifra del «menos del 1 %» es real: procede del informe final del proyecto ESP:VAERS (2011), que con un sistema automático detectó posibles reacciones en el 2,6 % de las vacunaciones, la mayoría leves. Lo explicamos en el tema «Efectos adversos que no se notifican».",
+     "r": [
+      "lazarus2011"
+     ]
+    },
+    {
+     "t": "De los estudios de la tabla, varios son sólidos y sus hallazgos se han confirmado: la narcolepsia con Pandemrix, la invaginación intestinal con las vacunas del rotavirus o un pequeño aumento de la corioamnionitis (infección de las membranas que rodean al feto) con la vacuna de la tosferina en el embarazo: 6,1 % frente a 5,5 %, sin más partos prematuros. Otros son encuestas a familias que decidieron no vacunar o análisis de historias clínicas con fallos de método, como el de Hooker y Miller (2020), que explicamos en el tema de Florida.",
+     "r": [
+      "nohynek2012",
+      "murphy2001",
+      "kharbanda2014",
+      "hooker2020"
+     ]
+    },
+    {
+     "t": "La adolescente del ensayo (Maddie de Garay): el artículo del ensayo de Pfizer con 2.260 chicos de 12 a 15 años dice que no hubo «efectos adversos graves relacionados con la vacuna». Quienes deciden si un efecto está «relacionado» son los investigadores del propio ensayo, pagado por el fabricante. Es una crítica razonable, aunque no demuestra la causa de su enfermedad.",
+     "r": [
+      "frenck2021"
+     ]
+    },
+    {
+     "t": "La miocarditis tras las vacunas de ARNm, que el libro atribuye al chico de 16 años, está confirmada en varones jóvenes (ver el tema de la COVID-19). No hemos podido comprobar la autopsia de su caso.",
+     "r": [
+      "karlstad2022"
+     ]
+    },
+    {
+     "t": "Los casos de autismo no se pueden comprobar uno a uno. Los grandes estudios de la triple vírica y del tiomersal no encuentran más autismo en los vacunados: lo explicamos en la pestaña Ingredientes (tiomersal) y en el tema del calendario.",
+     "r": [
+      "hviid2019",
+      "taylor2014"
+     ]
+    }
+   ],
+   "balance": "Las historias del libro son testimonios: muestran el sufrimiento real de esas familias y que existen reacciones graves, pero no permiten saber si la vacuna fue la causa en cada caso ni con qué frecuencia ocurre. El libro acierta en que la notificación voluntaria recoge una parte pequeña de los efectos adversos, en que varios riesgos graves se confirmaron después de autorizar las vacunas y en que la relación causal la juzga a menudo quien tiene interés. Pero mezcla, sin distinguirlos, estudios sólidos con encuestas sesgadas, y no presenta los estudios grandes que no encuentran los efectos que atribuye a las vacunas, como el autismo."
+  },
+  {
+   "id": "covid",
+   "h": "Las vacunas de la COVID-19: lo que se supo después",
+   "q": "Miocarditis, documentos de Pfizer, menstruación, esperma y embarazo: qué está confirmado y qué no.",
+   "libro": [
+    {
+     "t": "«Profiles of the Vaccine-Injured» dedica buena parte del libro a estas vacunas. Cita un documento de Pfizer publicado por orden judicial con 42.086 notificaciones de efectos adversos y 1.223 muertes en los tres primeros meses de uso; la miocarditis en jóvenes; cambios en la menstruación; una bajada del esperma; un «82 %» de abortos en vacunadas; un artículo científico que pedía no vacunar a los niños, y la denuncia de Brook Jackson, que trabajó en un centro del ensayo de Pfizer (Ventavia) y denunció irregularidades.",
+     "r": [
+      "perfiles",
+      "pfizer536"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "El documento de Pfizer (informe 5.3.6, hasta el 28 de febrero de 2021) es real, pero no es de un ensayo clínico: recoge notificaciones espontáneas tras la autorización, sin comprobar si la vacuna fue la causa, y el número de dosis distribuidas aparece tachado. Sin ese dato no se puede calcular cuántas muertes hubo por dosis.",
+     "r": [
+      "pfizer536"
+     ]
+    },
+    {
+     "t": "Miocarditis y pericarditis: confirmadas. En 23 millones de personas de los países nórdicos, en varones de 16 a 24 años hubo 5,6 casos de más por cada 100.000 tras la segunda dosis de Pfizer y 18,4 tras la de Moderna (1 de cada 5.400). La ficha técnica de Comirnaty la recoge como efecto «muy raro» (hasta 1 de cada 10.000), una frecuencia media que esconde que en chicos jóvenes es mayor.",
+     "r": [
+      "karlstad2022",
+      "fichas"
+     ]
+    },
+    {
+     "t": "Un reanálisis de los ensayos de Pfizer y Moderna hecho por investigadores independientes encontró 12,5 efectos adversos graves «de especial interés» de más por cada 10.000 vacunados que con placebo. Por separado, el resultado de cada ensayo tiene un margen de error amplio. Los autores piden comparar riesgo y beneficio por grupos de edad y publicar los datos de cada participante.",
+     "r": [
+      "fraiman2022"
+     ]
+    },
+    {
+     "t": "Menstruación: la ficha técnica de Comirnaty incluye la «hemorragia menstrual abundante» como efecto de frecuencia no conocida, y dice que la mayoría de los casos no parecen graves.",
+     "r": [
+      "fichas"
+     ]
+    },
+    {
+     "t": "Esperma: en 37 donantes de semen, la concentración bajó un 15 % y los espermatozoides móviles un 22 % a los 75-125 días de la vacuna; después se recuperaron.",
+     "r": [
+      "gat2022"
+     ]
+    },
+    {
+     "t": "El «82 % de abortos» sale de una tabla del NEJM de 2021 que mezclaba embarazos vacunados al principio y al final. La tabla era confusa y la revista publicó una corrección, pero el 82 % es un cálculo erróneo: solo cuenta embarazos que ya habían terminado antes de la semana 20, que casi por definición son pérdidas. Una carta posterior del mismo registro, con embarazos seguidos hasta la semana 20, no encontró más abortos de lo esperado.",
+     "r": [
+      "shimabukuro2021",
+      "zauche2021"
+     ]
+    },
+    {
+     "t": "El artículo que pedía no vacunar a los niños (Kostoff y otros, 2021) fue retirado por la revista en 2022: según la nota de retirada, una revisión externa concluyó que interpretaba mal los datos de los CDC y mostraba sesgos.",
+     "r": [
+      "kostoff2022"
+     ]
+    },
+    {
+     "t": "La denuncia de Brook Jackson se archivó: el Gobierno de EE. UU. pidió retirarla y en noviembre de 2026 el Tribunal de Apelaciones del Quinto Circuito confirmó que podía hacerlo. No llegó a celebrarse un juicio sobre si sus acusaciones eran ciertas.",
+     "r": [
+      "jackson2026"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "En el ensayo con adolescentes de 12 a 15 años hubo 16 casos de COVID-19 en el grupo placebo y ninguno en el vacunado; los efectos leves fueron muy frecuentes (dolor en el brazo en el 79-86 %, cansancio en el 60-66 %).",
+     "r": [
+      "frenck2021"
+     ]
+    }
+   ],
+   "balance": "Varias críticas a estas vacunas se han confirmado: la miocarditis en varones jóvenes, más con Moderna; la hemorragia menstrual abundante, y una bajada temporal del esperma. La frecuencia media de la ficha técnica no refleja el riesgo en los grupos más afectados. Otras afirmaciones del libro no se sostienen: el documento de Pfizer no permite calcular tasas, el «82 %» es un error de cálculo y el artículo de Kostoff fue retirado. El equilibrio entre riesgo y beneficio depende mucho de la edad y del sexo, como piden analizar los autores del reanálisis de los ensayos."
   },
   {
    "id": "henryford",
@@ -1974,6 +3590,323 @@
    "pend": []
   },
   {
+   "id": "gripemayores",
+   "h": "¿Reduce la vacuna de la gripe las muertes en los mayores?",
+   "q": "Los estudios que dicen que reduce a la mitad las muertes y los que no encuentran efecto.",
+   "libroLab": "Lo que plantean los críticos",
+   "libro": [
+    {
+     "t": "«Profiles of the Vaccine-Injured» sostiene que no está demostrado que la vacuna de la gripe reduzca las muertes de los mayores, y cita estudios que no encuentran ese efecto.",
+     "r": [
+      "perfiles"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "En EE. UU., la vacunación de los mayores de 65 años pasó del 15-20 % antes de 1980 al 65 % en 2001, pero las muertes atribuibles a la gripe en ese grupo no bajaron. Los autores, de los Institutos Nacionales de Salud de EE. UU., concluyen que los estudios observacionales, que calculaban hasta un 50 % menos de muertes en invierno, «sobreestiman sustancialmente» el beneficio.",
+     "r": [
+      "simonsen2005"
+     ]
+    },
+    {
+     "t": "Un estudio de 72.527 mayores encontró que los vacunados morían un 61 % menos que los no vacunados antes de que empezara la temporada de gripe, cuando la vacuna no puede tener efecto. Es el «sesgo del vacunado sano»: se vacunan más quienes están mejor de salud. Ese sesgo bastaba para explicar todo el beneficio aparente durante la temporada.",
+     "r": [
+      "jackson2006"
+     ]
+    },
+    {
+     "t": "Un estudio de Inglaterra y Gales aprovechó que la vacuna se ofrece a partir de los 65 años: a esa edad la vacunación sube de golpe, pero las hospitalizaciones y las muertes no bajaron. Con 170 millones de episodios de atención y 7,6 millones de muertes, los autores dicen que sus resultados son lo bastante precisos para descartar los de muchos estudios anteriores.",
+     "r": [
+      "anderson2020"
+     ]
+    }
+   ],
+   "balance": "Los datos dan buena parte de razón a los críticos: los estudios que atribuyen a la vacuna de la gripe una gran reducción de las muertes de los mayores están inflados por el sesgo del vacunado sano, y los diseños que lo evitan no encuentran menos muertes. No significa que la vacuna no proteja de contagiarse en una temporada concreta, pero sí que su efecto sobre la mortalidad de los mayores es, como mucho, pequeño y no está demostrado. El calendario español la recomienda cada temporada a partir de los 60 años."
+  },
+  {
+   "id": "vph",
+   "h": "La vacuna del VPH: cómo se hicieron los ensayos",
+   "q": "¿Se recogieron bien los daños? Lo que encontraron investigadores del Centro Cochrane Nórdico.",
+   "libroLab": "Lo que plantean los críticos",
+   "libro": [
+    {
+     "t": "Tres investigadores del Centro Cochrane Nórdico (Jørgensen, Gøtzsche y Jefferson) criticaron en 2018 la revisión Cochrane de la vacuna del VPH: dijeron que estaba incompleta y que no tuvo en cuenta pruebas importantes de sesgo. Después hicieron su propia revisión con los informes completos de los ensayos que los fabricantes entregan a la Agencia Europea del Medicamento, mucho más detallados que los artículos publicados.",
+     "r": [
+      "jorgensen2018",
+      "jorgensen2020"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "Su revisión (24 informes, 95.670 participantes) encontró: todos los estudios con alto riesgo de sesgo; los efectos graves recogidos de forma incompleta en el 72 % de los participantes, y casi todos los del grupo de comparación (99 %) recibieron otra vacuna o un producto activo, no un placebo inerte. A los 4 años, la vacuna redujo las lesiones precancerosas por VPH (367 frente a 490) y los tratamientos por ellas. En un análisis exploratorio, aumentó los trastornos graves del sistema nervioso (72 frente a 46: 1 caso más por cada 1.325 vacunados) y los efectos adversos generales.",
+     "r": [
+      "jorgensen2020"
+     ]
+    },
+    {
+     "t": "Una revisora independiente, en la misma revista, señala que los resultados neurológicos son la parte más débil: son análisis exploratorios, decididos después, y ningún efecto grave concreto aumentó de forma clara por sí solo.",
+     "r": [
+      "bastian2020"
+     ]
+    },
+    {
+     "t": "La revisión Cochrane de 2018, basada en los artículos publicados, no encontró más efectos graves con la vacuna.",
+     "r": [
+      "arbyn2018"
+     ]
+    }
+   ],
+   "balance": "La crítica principal está bien fundada: los ensayos de la vacuna del VPH casi no usaron placebo inerte y recogieron de forma incompleta los efectos graves, así que no permiten descartar efectos raros. El aumento de trastornos neurológicos es una señal exploratoria, no una prueba. Los mismos datos muestran que la vacuna reduce las lesiones precancerosas. En España se pone 1 dosis a los 12 años; el cribado del cáncer de cuello de útero sigue siendo necesario."
+  },
+  {
+   "id": "tosferina",
+   "h": "Tosferina: la protección de la vacuna dura poco",
+   "q": "¿Cuánto dura la protección de la vacuna de la tosferina?",
+   "libro": [
+    {
+     "t": "«Desvaneciendo ilusiones» (capítulo 13, «La tos ferina») sostiene que la inmunidad de la vacuna no es permanente, que hay brotes en niños bien vacunados (como el de Cincinnati en 1993) y que los anticuerpos de la vacuna acelular bajan muy rápido.",
+     "r": [
+      "desv"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "En el brote de Cincinnati de 1993, el 74 % de los niños de 19 meses a 12 años con tosferina había recibido 4 o 5 dosis de la vacuna de entonces (de células enteras).",
+     "r": [
+      "christie1994"
+     ]
+    },
+    {
+     "t": "En California, tras la quinta dosis de la vacuna acelular, la probabilidad de tosferina aumentó un 42 % de media por cada año transcurrido. Un metaanálisis calculó un aumento del 33 % por año y estimó que, 8,5 años después de la última dosis, solo un 10 % de los niños seguiría protegido (suponiendo una eficacia inicial del 85 %).",
+     "r": [
+      "klein2012",
+      "mcgirr2015"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "La respuesta oficial a ese problema es dar dosis de recuerdo y vacunar en el embarazo para proteger al bebé en sus primeros meses, cuando la tosferina es más grave. Una revisión sistemática encontró que la vacuna en el embarazo evita del 69 al 91 % de los casos en los bebés, del 91 al 94 % de los ingresos y el 95 % de las muertes por tosferina. Vio más fiebre y más diagnósticos de corioamnionitis (infección de las membranas) en las vacunadas, pero no más partos prematuros ni ingresos en cuidados intensivos neonatales. La calidad de la evidencia iba de moderada a muy baja.",
+     "r": [
+      "vygen2020"
+     ]
+    },
+    {
+     "t": "En España se recomienda 1 dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28.",
+     "r": [
+      "calendario"
+     ]
+    },
+    {
+     "t": "En babuinos, la vacuna acelular (la que se usa hoy) protegió de los síntomas graves pero no de la infección: los animales vacunados llevaban la bacteria tanto tiempo como los no vacunados y la contagiaban. Es un estudio de la FDA en animales.",
+     "r": [
+      "warfel2014"
+     ]
+    },
+    {
+     "t": "«The Unvaccinated Child» dice que no hay investigación sobre los efectos en el feto de vacunar de tosferina en el embarazo. Sí la hay: en 20.074 embarazadas del Reino Unido no hubo más muertes fetales ni otros problemas, y en 123.494 embarazos de EE. UU. no hubo más partos prematuros, aunque sí algo más de corioamnionitis (6,1 % frente a 5,5 %). En Inglaterra, la vacuna en el embarazo evitó el 91 % de los casos en bebés de menos de 3 meses.",
+     "r": [
+      "unvax",
+      "donegan2014",
+      "kharbanda2014",
+      "amirthalingam2014"
+     ]
+    },
+    {
+     "t": "En el brote de 2023-2024 en España hubo 13 muertes: 6 bebés de menos de 4 meses y 7 adultos de más de 70 años.",
+     "r": [
+      "renave_tos2024"
+     ]
+    }
+   ],
+   "balance": "Que la protección de la vacuna acelular de la tosferina se pierde en pocos años lo reconocen también los estudios médicos. La discrepancia está en qué hacer: el libro lo ve como prueba de que la vacuna es inútil; las autoridades responden con recuerdos y con la vacunación en el embarazo.",
+   "pend": []
+  },
+  {
+   "id": "sarampion",
+   "h": "Sarampión: la protección de los bebés de madres vacunadas",
+   "q": "¿Pasan las madres vacunadas menos defensas a sus bebés?",
+   "libro": [
+    {
+     "t": "«Desvaneciendo ilusiones» (capítulo 14, «El sarampión») sostiene que las madres vacunadas tienen menos anticuerpos contra el sarampión que las que pasaron la enfermedad, que sus bebés quedan desprotegidos antes y que la lactancia materna protege. Cita un estudio de EE. UU. con más sarampión en bebés de madres nacidas después de 1963 (33 % frente a 12 %).",
+     "r": [
+      "desv"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "El estudio de EE. UU. existe y da esas cifras: entre 128 bebés expuestos al sarampión, enfermó el 33 % de los hijos de madres nacidas después de 1963, año de la vacuna, y el 12 % de los de madres mayores. Los autores concluyen que conviene vacunar a los bebés de alto riesgo a los 12 meses y que reducir la circulación del virus reduce la exposición de los bebés.",
+     "r": [
+      "papania1999"
+     ]
+    },
+    {
+     "t": "Un estudio belga confirma que las madres vacunadas tienen menos anticuerpos y que sus bebés los pierden antes: hacia el mes de vida, frente a unos 3,8 meses en hijos de madres que pasaron la enfermedad. Pero a los 6 meses los habían perdido más del 99 % y el 95 % de los bebés, respectivamente: casi todos quedan sin protección materna muy pronto. Los autores lo usan como argumento para no retrasar la primera dosis.",
+     "r": [
+      "leuridan2010"
+     ]
+    },
+    {
+     "t": "El estudio británico sobre lactancia que cita el libro encontró menos sarampión en los niños que tomaron el pecho más de 3 meses (OR 0,69). En ese mismo estudio, la vacuna protegía mucho más (OR 0,14), y los dos efectos eran independientes.",
+     "r": [
+      "silfverdal2009"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "En España la primera dosis de triple vírica se pone a los 12 meses.",
+     "r": [
+      "calendario"
+     ]
+    }
+   ],
+   "balance": "El dato de fondo del libro está confirmado: los bebés de madres vacunadas reciben menos anticuerpos y los pierden antes. Los estudios que lo muestran concluyen que hay que proteger a los bebés vacunando a tiempo y reduciendo la circulación del virus. La lactancia protege algo; la vacuna, bastante más.",
+   "pend": []
+  },
+  {
+   "id": "infosarampion",
+   "h": "Infografía «7 evidencias sobre el sarampión que no quieren que sepas»",
+   "q": "¿Se sostienen sus siete puntos? Los comprobamos uno a uno, con los datos de España.",
+   "libroLab": "Lo que dice la infografía",
+   "libro": [
+    {
+     "t": "1. La mortalidad por sarampión había bajado más de un 99 % antes de la vacuna, que en España empezó en 1978. Lo muestra con un gráfico de España, hecho con datos del estudio del Instituto de Salud Carlos III, y con gráficos de otros diez países y ciudades.",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "2. Los estudios que dicen que las vacunas han salvado millones de vidas usan modelos y datos manipulados. Cita al Instituto de Medicina de EE. UU.: «El nº de infecciones prevenidas por la inmunización es en realidad bastante pequeño comparado con otras intervenciones higiénicas como el agua potable, alimentación, condiciones de vida».",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "3. La primera vacuna del sarampión se autorizó en España en 1965 y se retiró en 1969 por reacciones adversas graves, entre ellas encefalitis. La de 1975 entró en el calendario en 1978, pero se aceptó poco: ese año la cobertura no pasó del 4 %.",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "4. La vacuna se fabrica con células de fetos abortados (WI-38 y MRC-5) «y otros tóxicos». Enumera los ingredientes de ProQuad (sarampión, rubeola, paperas y varicela).",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "5. Cita a la doctora Theresa Deisher: el ADN fetal de las vacunas podría integrarse en el ADN del niño («mutagénesis insercional») o causar enfermedades autoinmunes. Muestra dos gráficos que relacionan el autismo con la triple vírica y la varicela, y remite a los testimonios de padres de los documentales «Vaxxed».",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "6. Pasar el sarampión protege de otras enfermedades: cita un estudio japonés (menos muertes cardiovasculares) y uno italiano (menos linfomas).",
+     "r": [
+      "infosar"
+     ]
+    },
+    {
+     "t": "7. Se han exagerado sus peligros: en 1977, el año antes de la vacuna, murieron de sarampión 49 personas en España, frente a 1.004 por accidentes de tráfico, 2.994 por atragantamiento o 113.662 por tumores en 2021.",
+     "r": [
+      "infosar"
+     ]
+    }
+   ],
+   "comp": [
+    {
+     "t": "1. Las muertes, cierto. Según el estudio del Instituto de Salud Carlos III, en 1901 murieron de sarampión 18.463 personas y en 1977, 49: un 99,7 % menos, antes de la vacuna. Pero la infografía solo enseña las muertes. Los casos declarados no bajaron: entre 93.000 y 182.000 al año en los años setenta, y 220.096 todavía en 1986. Bajaron cuando subió la vacunación, que llegó al 80 % en 1985 y pasó del 90 % en 1993: 21.650 casos en 1990 y 244 en 1999. El gráfico del tema del vídeo muestra las dos líneas.",
+     "r": [
+      "navarro2002",
+      "aep_cronosar"
+     ]
+    },
+    {
+     "t": "Los gráficos de otros países no los hemos comprobado uno a uno. Un estudio clásico de EE. UU. muestra lo mismo para las muertes: bajaron mucho antes de la vacuna. Pero tampoco esos gráficos enseñan los casos.",
+     "r": [
+      "mckinlay1977"
+     ]
+    },
+    {
+     "t": "2. La frase existe: está en un informe de 2002 del Instituto de Medicina sobre la aplicación de varias vacunas y las defensas. Pero el contexto es otro. El comité discutía la «hipótesis de la higiene», es decir, si al evitar infecciones las vacunas podían aumentar las alergias o las enfermedades autoinmunes. Dice que las vacunas evitan pocas infecciones comparadas con todas las que evitan el agua potable o la alimentación; no habla de cuántos casos o muertes de sarampión evita la vacuna. El mismo informe concluye que las pruebas favorecen rechazar que varias vacunas aumenten el riesgo de infecciones o de diabetes tipo 1. Sobre los «datos manipulados», la infografía no dice qué estudio ni qué dato: remite a un libro.",
+     "r": [
+      "iom2002"
+     ]
+    },
+    {
+     "t": "3. En lo esencial, cierto. Según el Comité Asesor de Vacunas de la AEP, en 1965 se autorizó una vacuna de la cepa Beckenham 31; en 1968 se usó en una campaña en 11 provincias con niños de 9 a 24 meses, y en 1969 se suspendió «por su reactogenicidad», es decir, por las reacciones que causaba. La que entró en el calendario en 1978, a los 9 meses, era otra, de la cepa Schwarz.",
+     "r": [
+      "aep_cronosar"
+     ]
+    },
+    {
+     "t": "4. Que se fabrican con esas células, cierto. Según las fichas oficiales, el virus de la rubeola de M-M-RVaxPro y ProQuad se produce en células WI-38; el de la varicela de ProQuad y el de la rubeola de Priorix, en células MRC-5. Son líneas celulares de dos fetos abortados en los años sesenta. La lista de ingredientes coincide con la ficha de ProQuad. Pero que sean «tóxicos» no está demostrado: son sales, azúcares, gelatina, un antibiótico en trazas y líquidos de cultivo. Los riesgos conocidos son las alergias, sobre todo a la gelatina y a la neomicina.",
+     "r": [
+      "fichas",
+      "kelso1993"
+     ]
+    },
+    {
+     "t": "5. El estudio de Deisher existe (2015). Midió en un vial de la vacuna de la rubeola de MSD unos 142 nanogramos de ADN de cadena sencilla y 35 de doble cadena, en fragmentos de unos 215 pares de bases, y vio que unas células de laboratorio lo absorbían. No demostró que ese ADN se integre en el de ningún niño vacunado: la mutagénesis insercional y la autoinmunidad son hipótesis. Sus gráficos del autismo son ecológicos: comparan medias de países por año de nacimiento, no niños concretos. Un estudio que siguió uno a uno a 657.461 niños daneses no encontró más autismo en los vacunados con triple vírica. Los testimonios de «Vaxxed» son relatos de casos: no permiten saber si el autismo habría aparecido igual sin la vacuna.",
+     "r": [
+      "deisher2015",
+      "hviid2019"
+     ]
+    },
+    {
+     "t": "6. Los dos estudios existen y dicen eso. En Japón, entre 103.836 adultos de 40 a 79 años, quienes recordaban haber pasado el sarampión y las paperas murieron menos de enfermedades cardiovasculares: entre un 17 y un 20 % menos. En Italia, los enfermos de linfoma habían pasado el sarampión con menos frecuencia que los demás. Los dos son observacionales y se basan en lo que cada persona recordaba de su infancia. Los autores italianos dicen que el efecto puede deberse a «alguna otra exposición temprana».",
+     "r": [
+      "kubota2015",
+      "montella2006"
+     ]
+    },
+    {
+     "t": "Lo que no cuenta la infografía: el sarampión también debilita las defensas. En 77 niños no vacunados, la infección borró entre el 11 y el 73 % de los anticuerpos que tenían contra otras infecciones; no pasó en bebés vacunados con la triple vírica. Y en los países ricos, las muertes por otras infecciones subían y bajaban con los casos de sarampión de los dos o tres años anteriores.",
+     "r": [
+      "mina2019",
+      "mina2015"
+     ]
+    },
+    {
+     "t": "7. La cifra de 1977 es correcta: 49 muertes. Pero ese año se declararon 129.337 casos, así que murió 1 de cada 2.600 casos declarados. Comparar ese total con las muertes de cáncer o de tráfico de 2021 mezcla cosas distintas. Para decidir importan el riesgo de quien se contagia y lo probable que es contagiarse, no el total de muertes del país.",
+     "r": [
+      "navarro2002"
+     ]
+    }
+   ],
+   "otros": [
+    {
+     "t": "La propia vacuna puede causar una enfermedad parecida, aunque leve. Según su ficha oficial, la erupción (a veces de tipo sarampión) es frecuente: hasta 1 de cada 10 vacunados. En personas con las defensas muy bajas vacunadas por error, el virus de la vacuna ha causado encefalitis, neumonitis y muertes; por eso está contraindicada en ellas.",
+     "r": [
+      "ft_mmrvaxpro"
+     ]
+    },
+    {
+     "t": "Ese virus de la vacuna no se contagia: una revisión de 773 artículos no encontró ningún caso confirmado de transmisión de un vacunado a otra persona. En los brotes, algunos casos sospechosos resultan ser reacciones a una vacuna reciente, y los laboratorios tienen pruebas para distinguirlos.",
+     "r": [
+      "greenwood2016",
+      "roy2017"
+     ]
+    },
+    {
+     "t": "Hoy el riesgo de contagio en España es bajo: 401 casos confirmados en 2025 en un país de 49,1 millones de habitantes, 1 de cada 120.000. El Ministerio lo atribuye a la alta vacunación y avisa de que, para una persona no inmune en contacto con un caso, el riesgo es alto. De los casos de 2025, el 59 % no estaba vacunado, el 8 % tenía una dosis y el 11,5 % dos; del 21 % no constaba.",
+     "r": [
+      "sanidad_sar2026",
+      "ine_censo2025"
+     ]
+    }
+   ],
+   "balance": "La infografía acierta en tres cosas: las muertes por sarampión habían caído más de un 99 % antes de la vacuna; la primera vacuna se retiró en 1969 por sus reacciones; y varias vacunas se fabrican con líneas celulares de dos fetos abortados. También es cierto que la vacuna puede dar una erupción parecida al sarampión y que es peligrosa para quien tiene las defensas muy bajas. Lo demás no lo demuestra. Enseña las muertes pero no los casos, que siguieron por encima de los 100.000 al año casi todos los años hasta 1986. La cita del Instituto de Medicina está sacada de su contexto. El gráfico del autismo es una correlación entre países que el seguimiento de 657.461 niños no confirma. Y los estudios de «protección» son observacionales, mientras que otros muestran que el sarampión borra parte de las defensas.",
+   "pend": [
+    "No hemos podido leer el artículo de 1999 de la Revista Española de Salud Pública que cita la infografía, porque su web bloquea el acceso automático. Quedan sin comprobar los casos de encefalitis de la vacuna de 1965 y la cobertura del 4 % en 1978.",
+    "Tampoco hemos leído el libro «Entender duele», al que remite el punto 2, ni comprobado las cifras de causas de muerte de 2021 del punto 7."
+   ]
+  },
+  {
    "id": "epidemiologia",
    "h": "Críticas a cinco estudios de seguridad",
    "q": "¿Están sesgados los grandes estudios que no encuentran riesgos?",
@@ -2112,125 +4045,51 @@
    "otros": [],
    "balance": "Las contaminaciones existieron y están reconocidas. Con lo publicado hasta ahora, no se ha demostrado que causaran enfermedad en personas, y ambos fabricantes del rotavirus las eliminaron.",
    "pend": []
-  },
-  {
-   "id": "sarampion",
-   "h": "Sarampión: la protección de los bebés de madres vacunadas",
-   "q": "¿Pasan las madres vacunadas menos defensas a sus bebés?",
-   "libro": [
-    {
-     "t": "«Desvaneciendo ilusiones» (capítulo 14, «El sarampión») sostiene que las madres vacunadas tienen menos anticuerpos contra el sarampión que las que pasaron la enfermedad, que sus bebés quedan desprotegidos antes y que la lactancia materna protege. Cita un estudio de EE. UU. con más sarampión en bebés de madres nacidas después de 1963 (33 % frente a 12 %).",
-     "r": [
-      "desv"
-     ]
-    }
-   ],
-   "comp": [
-    {
-     "t": "El estudio de EE. UU. existe y da esas cifras: entre 128 bebés expuestos al sarampión, enfermó el 33 % de los hijos de madres nacidas después de 1963, año de la vacuna, y el 12 % de los de madres mayores. Los autores concluyen que conviene vacunar a los bebés de alto riesgo a los 12 meses y que reducir la circulación del virus reduce la exposición de los bebés.",
-     "r": [
-      "papania1999"
-     ]
-    },
-    {
-     "t": "Un estudio belga confirma que las madres vacunadas tienen menos anticuerpos y que sus bebés los pierden antes: hacia el mes de vida, frente a unos 3,8 meses en hijos de madres que pasaron la enfermedad. Pero a los 6 meses los habían perdido más del 99 % y el 95 % de los bebés, respectivamente: casi todos quedan sin protección materna muy pronto. Los autores lo usan como argumento para no retrasar la primera dosis.",
-     "r": [
-      "leuridan2010"
-     ]
-    },
-    {
-     "t": "El estudio británico sobre lactancia que cita el libro encontró menos sarampión en los niños que tomaron el pecho más de 3 meses (OR 0,69). En ese mismo estudio, la vacuna protegía mucho más (OR 0,14), y los dos efectos eran independientes.",
-     "r": [
-      "silfverdal2009"
-     ]
-    }
-   ],
-   "otros": [
-    {
-     "t": "En España la primera dosis de triple vírica se pone a los 12 meses.",
-     "r": [
-      "calendario"
-     ]
-    }
-   ],
-   "balance": "El dato de fondo del libro está confirmado: los bebés de madres vacunadas reciben menos anticuerpos y los pierden antes. Los estudios que lo muestran concluyen que hay que proteger a los bebés vacunando a tiempo y reduciendo la circulación del virus. La lactancia protege algo; la vacuna, bastante más.",
-   "pend": []
-  },
-  {
-   "id": "tosferina",
-   "h": "Tosferina: la protección de la vacuna dura poco",
-   "q": "¿Cuánto dura la protección de la vacuna de la tosferina?",
-   "libro": [
-    {
-     "t": "«Desvaneciendo ilusiones» (capítulo 13, «La tos ferina») sostiene que la inmunidad de la vacuna no es permanente, que hay brotes en niños bien vacunados (como el de Cincinnati en 1993) y que los anticuerpos de la vacuna acelular bajan muy rápido.",
-     "r": [
-      "desv"
-     ]
-    }
-   ],
-   "comp": [
-    {
-     "t": "En el brote de Cincinnati de 1993, el 74 % de los niños de 19 meses a 12 años con tosferina había recibido 4 o 5 dosis de la vacuna de entonces (de células enteras).",
-     "r": [
-      "christie1994"
-     ]
-    },
-    {
-     "t": "En California, tras la quinta dosis de la vacuna acelular, la probabilidad de tosferina aumentó un 42 % de media por cada año transcurrido. Un metaanálisis calculó un aumento del 33 % por año y estimó que, 8,5 años después de la última dosis, solo un 10 % de los niños seguiría protegido (suponiendo una eficacia inicial del 85 %).",
-     "r": [
-      "klein2012",
-      "mcgirr2015"
-     ]
-    }
-   ],
-   "otros": [
-    {
-     "t": "La respuesta oficial a ese problema es dar dosis de recuerdo y vacunar en el embarazo para proteger al bebé en sus primeros meses, cuando la tosferina es más grave. Una revisión sistemática encontró que la vacuna en el embarazo evita del 69 al 91 % de los casos en los bebés, del 91 al 94 % de los ingresos y el 95 % de las muertes por tosferina. Vio más fiebre y más diagnósticos de corioamnionitis (infección de las membranas) en las vacunadas, pero no más partos prematuros ni ingresos en cuidados intensivos neonatales. La calidad de la evidencia iba de moderada a muy baja.",
-     "r": [
-      "vygen2020"
-     ]
-    },
-    {
-     "t": "En España se recomienda 1 dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28.",
-     "r": [
-      "calendario"
-     ]
-    }
-   ],
-   "balance": "Que la protección de la vacuna acelular de la tosferina se pierde en pocos años lo reconocen también los estudios médicos. La discrepancia está en qué hacer: el libro lo ve como prueba de que la vacuna es inútil; las autoridades responden con recuerdos y con la vacunación en el embarazo.",
-   "pend": []
   }
  ],
- "librosNota": "Esta pestaña resume lo que plantean dos libros críticos con las vacunas, «Tortugas hasta el final: ciencia y mitos sobre las vacunas» (autores anónimos, 2022) y «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), un estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025 un estudio de 2026 con datos de Medicaid de Florida (Mitteldorf y Hooker) y el gran estudio danés de 2025 sobre el aluminio con todas las críticas publicadas. Son fuentes con una posición propia, no fuentes oficiales. Salvo el estudio de Florida, el estudio danés y su reanálisis, publicados en revistas que dicen someter los artículos a revisión por otros científicos, no han pasado esa revisión. Por eso, para cada tema se indica qué dice el libro o quien presenta el estudio, qué hemos encontrado al buscar sus fuentes originales y qué dicen otras fuentes. Lo que no se ha podido abrir figura como pendiente.",
+ "librosNota": "Esta pestaña parte de las críticas y las comprueba una a una en sus fuentes originales: «Tortugas hasta el final» (autores anónimos, 2022), «Desvaneciendo ilusiones» (Suzanne Humphries y Roman Bystrianyk, 2015), «Profiles of the Vaccine-Injured» (Children's Health Defense, 2022), el vídeo «Desmitificando la eficacia de las vacunas» sobre la España del siglo XX, el estudio sin publicar de Henry Ford Health que el abogado Aaron Siri presentó en el Senado de EE. UU. en 2025, el estudio de 2026 con datos de Medicaid de Florida (Mitteldorf y Hooker) y el gran estudio danés de 2025 sobre el aluminio. Para cada tema se indica qué dice la fuente crítica, qué hemos encontrado al buscar sus datos originales y qué dicen otras fuentes. No partimos de la valoración oficial: contrastamos con datos primarios (ensayos, registros, estadísticas de mortalidad, sentencias), y decimos con la misma claridad cuándo la crítica se confirma y cuándo los datos no la respaldan. Lo que no se ha podido abrir figura como pendiente.",
  "noIncluido": "No se han incluido otros capítulos de los libros: la inmunidad de grupo y la polio («Tortugas», capítulos 9 y 10), ni los capítulos históricos de «Desvaneciendo ilusiones» sobre la viruela, la legislación, las vitaminas y la nutrición. Tratan de historia o de vacunas que no están en esta web, o necesitarían comprobar muchas fuentes que no hemos podido revisar todavía.",
  "esencial": {
-  "intro": "Las vacunas son medicamentos. Como todos, tienen beneficios y riesgos, y no todo sobre ellas está estudiado. Aquí tienes en 10 preguntas lo que dicen los datos, con la fuente de cada cosa para que la compruebes. No se trata de creer a esta web ni a nadie: se trata de mirar los datos y decidir con información.",
+  "intro": "Las vacunas son medicamentos y se juzgan como cualquier otro: por los datos, no por la confianza en quien las fabrica o las recomienda. De las fuentes oficiales españolas tomamos solo el calendario, los ingredientes y los efectos secundarios de las fichas técnicas. El resto es análisis crítico: lo que no se ha estudiado, los riesgos que se descubrieron tarde, quién paga los estudios y quién responde de los daños. Cada afirmación lleva su fuente para que la compruebes, y también decimos cuándo los datos no dan la razón a los críticos.",
   "items": [
    {
-    "q": "¿Tienen efectos secundarios?",
-    "t": "Sí, todas. Las fichas técnicas oficiales los enumeran con su frecuencia. Ejemplos: con Bexsero (meningococo B), convulsiones en entre 1 de cada 100 y 1 de cada 1.000 vacunados; con la triple vírica, una convulsión por fiebre de cada 1.150 a 1.700 dosis y una bajada de plaquetas de cada 40.000; con Rotarix, invaginación intestinal en hasta 6 de cada 100.000 bebés.",
+    "q": "¿Quién responde si una vacuna causa un daño?",
+    "t": "En España, casi nadie. No hay un fondo para compensar daños por vacunas, y en enero de 2026 el Tribunal Supremo anuló una indemnización de 40.000 euros a una mujer que sufrió una trombosis tras la vacuna de Janssen: si no hubo mala praxis, la Administración no responde. En EE. UU., una ley de 1986 protege de las demandas a los fabricantes de vacunas infantiles, y el programa de la COVID-19 ha indemnizado 44 de 14.129 reclamaciones.",
     "r": [
-     "ft_bexsero",
-     "dipietrantonj2021",
-     "ft_rotarix"
+     "sts61_2026",
+     "aranzadi_danos",
+     "ncvia1986",
+     "cicp2026"
     ],
-    "h": "#vacunas",
-    "l": "Efectos de cada vacuna, según su ficha técnica"
+    "h": "#debate-responsabilidad",
+    "l": "Si una vacuna te daña, ¿quién responde?"
    },
    {
     "q": "¿Se conocen todos los efectos adversos?",
-    "t": "No. En 2011, el Instituto de Medicina de EE. UU. revisó 158 parejas de vacuna y posible efecto adverso: en la gran mayoría las pruebas no bastaban para decir si la vacuna lo causa o no. Además, la notificación voluntaria recoge una parte pequeña de las reacciones: en medicamentos en general, de mediana no se notifica el 94 %.",
+    "t": "No. La notificación es voluntaria y recoge una parte pequeña de las reacciones: en medicamentos en general, de mediana no se notifica el 94 %. Y en 2011 el Instituto de Medicina de EE. UU. revisó 158 parejas de vacuna y posible efecto adverso: en la gran mayoría no había pruebas suficientes para decir si la vacuna lo causa o no.",
     "r": [
+     "hazell2006",
      "iom2011",
-     "tortugasrefs",
-     "hazell2006"
+     "tortugasrefs"
     ],
-    "h": "#debate-causalidad",
-    "l": "Lo que aún no se sabe"
+    "h": "#debate-notificacion",
+    "l": "Efectos adversos que no se notifican"
+   },
+   {
+    "q": "¿Se han descubierto riesgos graves después de autorizar una vacuna?",
+    "t": "Sí, varias veces. RotaShield (rotavirus) se retiró en 1999 por causar invaginación intestinal. Pandemrix (gripe de 2009) causó narcolepsia en 1 de cada 16.000 vacunados de 4 a 19 años en Finlandia. Dengvaxia aumentó las hospitalizaciones por dengue en los niños que no lo habían pasado. Las vacunas de ARNm de la COVID-19 causan miocarditis, sobre todo en varones jóvenes. Un efecto de 1 entre 16.000 no se puede ver en un ensayo de unos miles de personas.",
+    "r": [
+     "murphy2001",
+     "nohynek2012",
+     "sridhar2018",
+     "karlstad2022"
+    ],
+    "h": "#debate-retiradas",
+    "l": "Riesgos descubiertos después"
    },
    {
     "q": "¿Con qué se comparan en los ensayos?",
-    "t": "No siempre con un placebo de verdad. Varias vacunas se probaron frente a otra vacuna, y muchas fichas no dicen qué llevaba el placebo. Eso mide la diferencia entre dos productos, no frente a no vacunarse. Un panel de la OMS explica que dejar a niños sin una vacuna que ya existe plantea problemas éticos.",
+    "t": "No siempre con un placebo de verdad. Varias vacunas se probaron frente a otra vacuna, y muchas fichas no dicen qué llevaba el placebo. Eso mide la diferencia entre dos productos, no el riesgo frente a no vacunarse. Un panel de la OMS lo justifica porque dejar a niños sin una vacuna que ya existe plantea problemas éticos.",
     "r": [
      "fichas",
      "rid2014"
@@ -2251,6 +4110,28 @@
     "l": "Calendario y niños no vacunados"
    },
    {
+    "q": "¿Acabaron las vacunas con las muertes por infecciones?",
+    "t": "No fueron la causa principal de que bajaran las muertes. En España, el sarampión, la difteria y la tosferina mataron a 25.249 personas en 1900 y a 1.940 en 1950, un 92 % menos, antes de vacunar de forma masiva: por la mejora de la alimentación, el agua, la vivienda, los sueros y los antibióticos. Pero el mismo estudio muestra que los contagios no bajaron hasta que llegaron las vacunas: se declararon más de 100.000 casos de sarampión casi todos los años hasta 1986, y 244 en 1999; los de polio cayeron un 90 % en un año tras la campaña de 1963. El tétanos es una excepción a la primera regla: sus muertes llevaban 50 años estancadas y bajaron con la vacuna. Muertes y contagios son dos cosas distintas, y conviene no mezclarlas.",
+    "r": [
+     "navarro2002",
+     "mckinlay1977"
+    ],
+    "h": "#debate-video",
+    "l": "Los datos de España en el siglo XX"
+   },
+   {
+    "q": "¿Funcionan tan bien como se dice?",
+    "t": "No todas. La protección de la vacuna actual de la tosferina baja deprisa: un metaanálisis calcula que, 8 años y medio después de la última dosis, solo un 10 % de los niños seguiría protegido. Los estudios que atribuían a la vacuna de la gripe una gran reducción de las muertes de los mayores están inflados por el «sesgo del vacunado sano», y los que lo corrigen no encuentran menos muertes. Otras sí funcionan bien: la triple vírica protege del sarampión en un 96 % con dos dosis.",
+    "r": [
+     "mcgirr2015",
+     "jackson2006",
+     "anderson2020",
+     "dipietrantonj2021"
+    ],
+    "h": "#debate-gripemayores",
+    "l": "La vacuna de la gripe en los mayores"
+   },
+   {
     "q": "¿Son seguros todos los ingredientes?",
     "t": "Hay preguntas abiertas. Un niño en España recibe con el calendario de 2026 entre unos 3,8 y 5,3 mg de aluminio hasta los 2 años. En animales, el aluminio de los adyuvantes se queda en el cuerpo y se desplaza a otros órganos. Un estudio de EE. UU. vio algo más de asma por cada miligramo; el estudio más grande, en Dinamarca, no vio más enfermedades, pero tiene críticas serias.",
     "r": [
@@ -2264,58 +4145,56 @@
     "l": "El aluminio y el gran estudio danés"
    },
    {
-    "q": "¿Protegen para siempre?",
-    "t": "No todas. La protección de la vacuna actual de la tosferina baja con los años: un metaanálisis calcula que, 8 años y medio después de la última dosis, solo un 10 % de los niños seguiría protegido (si al principio protegía al 85 %). Otras duran más: la triple vírica protege del sarampión en un 95 % con una dosis y en un 96 % con dos.",
-    "r": [
-     "mcgirr2015",
-     "dipietrantonj2021"
-    ],
-    "h": "#debate-tosferina",
-    "l": "La tosferina"
-   },
-   {
     "q": "¿Quién paga los estudios?",
-    "t": "Depende del estudio: algunos los pagan los fabricantes, otros agencias públicas y otros organizaciones que cuestionan las vacunas. De muchos ni siquiera consta quién los paga. Todos pueden tener intereses; por eso, en esta web, cada fuente lleva una etiqueta que dice quién la firma y quién la paga.",
-    "r": [],
+    "t": "Los ensayos con los que se autoriza una vacuna los paga y los diseña su fabricante: el de la vacuna de Pfizer de la COVID-19 en adolescentes o el reanálisis de Dengvaxia los firman, en parte, empleados de la empresa. Otros estudios los pagan agencias públicas que a la vez recomiendan las vacunas, y otros, grupos que las cuestionan. De muchos ni siquiera consta. Por eso cada fuente de esta web lleva una etiqueta con quién la firma y quién la paga.",
+    "r": [
+     "frenck2021",
+     "sridhar2018"
+    ],
     "h": "#financiacion",
     "l": "Quién paga cada estudio"
    },
    {
-    "q": "¿Y qué pasa si no te vacunas y te contagias?",
-    "t": "Las enfermedades también tienen riesgos, y hay que ponerlos al lado. Del sarampión muere 1 de cada 3.000 personas que lo pasan y 1 de cada 1.000 sufre una encefalitis. La meningitis por Hib mata a entre el 5 y el 10 %. En 2025 la OMS dejó de considerar a España libre de sarampión.",
+    "q": "¿Y si decido no vacunar?",
+    "t": "En España ninguna vacuna es obligatoria. Para decidir, pon tres cosas lado a lado: lo probable que es contagiarte hoy, lo que pasa si te contagias y lo que puede causar la vacuna. Con el sarampión: en 2025 hubo 401 casos en toda España, 1 de cada 120.000 habitantes, aunque quien no es inmune y está cerca de un caso se contagia con mucha facilidad. En 1977, antes de vacunar, murió 1 de cada 2.600 casos declarados. La vacuna, según su ficha oficial, da una erupción (a veces parecida al sarampión) a hasta 1 de cada 10 vacunados, y su virus puede causar una infección grave en personas con las defensas muy bajas; por eso no se les pone. Si no vacunas, aprende las señales de alarma y qué tratamientos funcionan: algunos remedios de libros son peligrosos.",
     "r": [
-     "aep37",
-     "aep27"
+     "ley3_1986",
+     "sanidad_sar2026",
+     "ine_censo2025",
+     "navarro2002",
+     "ft_mmrvaxpro",
+     "unvax"
     ],
-    "h": "#riesgo-beneficio",
-    "l": "Riesgo de la enfermedad y de la vacuna, una por una"
+    "h": "#sin-vacunar",
+    "l": "Si no vacunas: señales de alarma y tratamientos"
    },
    {
     "q": "¿Tienen razón las voces críticas?",
-    "t": "A veces sí, en parte. Hemos comprobado cada afirmación en su fuente original. Algunas se confirman: la protección de la tosferina dura poco, y las madres vacunadas pasan menos anticuerpos del sarampión a sus bebés. Otras no las respaldan los estudios: por ejemplo, la triple vírica no aumentó el autismo en un estudio con 657.461 niños.",
+    "t": "En bastantes cosas, sí: la falta de responsabilidad por los daños, los efectos que no se notifican, los riesgos descubiertos tarde, la poca duración de la vacuna de la tosferina o el efecto inflado de la vacuna de la gripe en los mayores. En otras, no: la triple vírica no aumentó el autismo en un estudio con 657.461 niños, y el vídeo sobre España que analizamos lee mal varios gráficos. Lo comprobamos crítica por crítica, en la fuente original.",
     "r": [
      "klein2012",
-     "desv",
-     "leuridan2010",
-     "hviid2019"
+     "jackson2006",
+     "hviid2019",
+     "video"
     ],
     "h": "#debates",
-    "l": "Debates: crítica por crítica"
+    "l": "Análisis crítico, tema por tema"
    },
    {
     "q": "¿Qué puedo hacer yo?",
-    "t": "Pide el prospecto de cada vacuna y léelo antes de ponerla. Pregunta qué efectos son esperables y cuáles son motivo para volver al médico. Cuenta si tu hijo tuvo reacciones o tiene alergias. Y si hay una reacción, pide que se notifique. Decidir informado es un derecho.",
+    "t": "Lee el prospecto antes de vacunar y pide que anoten la marca y el lote. Pregunta qué efectos son esperables y cuáles son motivo para volver. Si hay una reacción, puedes notificarla tú mismo a la AEMPS en notificaram.es, sin depender del médico, y guarda copia de todo. Decidir informado, y eso incluye esperar o decir que no, es un derecho.",
     "r": [],
     "h": "#vacunas",
-    "l": "Fichas y prospectos de cada vacuna"
+    "l": "Ingredientes y efectos de cada vacuna"
    }
   ],
   "leer": [
-   "¿Quién lo firma y quién lo paga? Fabricantes, agencias públicas y grupos críticos: todos pueden tener intereses.",
+   "¿Quién lo firma y quién lo paga? Fabricantes, agencias públicas que recomiendan las vacunas y grupos críticos: todos pueden tener intereses.",
    "¿Con qué se compara? Con un placebo, con otra vacuna o con niños sin vacunar: cada cosa mide algo distinto.",
-   "Que dos cosas vayan juntas no prueba que una cause la otra. Por ejemplo, los niños que van más al médico reciben más diagnósticos.",
+   "¿Mide muertes o contagios? Que bajen las muertes no dice nada de los contagios, y al revés.",
+   "Una cifra media puede esconder un riesgo mucho mayor en un grupo, como la miocarditis en varones jóvenes.",
+   "Que dos cosas vayan juntas no prueba que una cause la otra. Por ejemplo, los niños que van más al médico reciben más diagnósticos, y quienes se vacunan de la gripe suelen estar más sanos.",
    "¿Cuántos casos hay? Un porcentaje llamativo con pocos casos puede ser casualidad. Mira el intervalo: si incluye el 1, la diferencia no es clara.",
-   "¿Está publicado y revisado por otros científicos? ¿Lo han repetido otros, con otros datos?",
    "Desconfía de quien no te enseña sus fuentes, también de esta web."
   ]
  },
@@ -2346,7 +4225,7 @@
    {
     "k": "ag",
     "n": "Agencia o instituto sanitario público",
-    "d": "La firman trabajadores de agencias o institutos sanitarios públicos (CDC, FDA, institutos nacionales)."
+    "d": "La firman trabajadores de agencias o institutos sanitarios públicos (CDC, FDA, institutos nacionales). A menudo son las mismas instituciones que aprueban o recomiendan las vacunas que estudian."
    },
    {
     "k": "ind",
@@ -2366,7 +4245,12 @@
    {
     "k": "of",
     "n": "Documento oficial",
-    "d": "Fichas técnicas, calendario, organismos (OMS, FDA, Ministerio) y sociedades científicas. No son estudios."
+    "d": "Fichas técnicas, calendario, leyes, sentencias y documentos de organismos (OMS, FDA, Ministerio). No son estudios."
+   },
+   {
+    "k": "soc",
+    "n": "Sociedad médica",
+    "d": "Asociaciones de médicos, como el Comité Asesor de Vacunas de la Asociación Española de Pediatría. Sus manuales recogen datos clínicos útiles, pero recomiendan las vacunas y a menudo piden ampliar el calendario oficial: no son una fuente neutral."
    },
    {
     "k": "otro",
@@ -2963,6 +4847,12 @@
     "paga": "Cada ficha corresponde a un titular (laboratorio): ver cada vacuna.",
     "coi": "No aplica."
    },
+   "ft_mmrvaxpro": {
+    "cat": "of",
+    "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
+    "paga": "Titular de la autorización (según CIMA): Merck Sharp & Dohme B.V..",
+    "coi": "No aplica."
+   },
    "ft_hexyon": {
     "cat": "of",
     "quien": "Ficha técnica publicada por la AEMPS en CIMA.",
@@ -3036,103 +4926,103 @@
     "coi": "No aplica."
    },
    "aep1": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep3": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep21": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep27": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep29": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep30": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep31": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep32": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep33": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep35": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep36": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep37": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep38": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep39": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep41": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep42": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
    },
    "aep43": {
-    "cat": "of",
+    "cat": "soc",
     "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
     "paga": "No consta en el capítulo.",
     "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
@@ -3226,26 +5116,831 @@
     "quien": "Independent Medical Alliance, editora de la revista.",
     "paga": "No consta en la página.",
     "coi": "No consta."
+   },
+   "perfiles": {
+    "cat": "crit",
+    "quien": "Children's Health Defense, organización presidida durante años por Robert F. Kennedy Jr., que litiga contra las vacunas.",
+    "paga": "La propia organización y la editorial.",
+    "coi": "La organización participa en demandas contra fabricantes y agencias."
+   },
+   "unvax": {
+    "cat": "crit",
+    "quien": "Dos naturópatas (Judith Thompson y Eli Camp) con una tercera (Judith Boice).",
+    "paga": "La editorial (Vital Health Publishing).",
+    "coi": "Las autoras se dedican al tratamiento naturopático y homeopático."
+   },
+   "video": {
+    "cat": "crit",
+    "quien": "Canal «Rebelión en la granja». El vídeo no dice quién lo hace.",
+    "paga": "No consta.",
+    "coi": "No consta."
+   },
+   "navarro2002": {
+    "cat": "ag",
+    "quien": "Equipo dirigido por R. Navarro García, médico de Sanidad Nacional.",
+    "paga": "Fondo de Investigaciones Sanitarias del Instituto de Salud Carlos III (proyecto 99/0208).",
+    "coi": "No consta."
+   },
+   "najera2013": {
+    "cat": "nd",
+    "quien": "Rafael Nájera Morrondo, en un número de la Revista Española de Salud Pública (Ministerio de Sanidad) dedicado a la polio.",
+    "paga": "No consta.",
+    "coi": "No consta."
+   },
+   "dominguez2024": {
+    "cat": "ag",
+    "quien": "Universidad de Barcelona, CIBERESP e Instituto de Salud Carlos III.",
+    "paga": "Programa PREVICET del CIBERESP (Instituto de Salud Carlos III).",
+    "coi": "Los autores declaran no tener conflictos de interés."
+   },
+   "infosar": {
+    "cat": "crit",
+    "quien": "La cuenta @inma.fernandez.diaz (junto a los libros «El libro negro de las vacunas» y «Vacunas y autismo»), la web La voz de los padres y las cuentas @autismo_integral y @por_que_callar (junto al libro «Entender duele»).",
+    "paga": "No consta.",
+    "coi": "Promociona varios libros críticos con las vacunas."
+   },
+   "sanidad_sar2026": {
+    "cat": "of",
+    "quien": "Ministerio de Sanidad (Centro de Coordinación de Alertas y Emergencias Sanitarias), con datos del Centro Nacional de Epidemiología (ISCIII).",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "ine_censo2025": {
+    "cat": "of",
+    "quien": "Instituto Nacional de Estadística.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "aep_cronosar": {
+    "cat": "soc",
+    "quien": "Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.",
+    "paga": "No consta en el documento.",
+    "coi": "Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir."
+   },
+   "iom2002": {
+    "cat": "of",
+    "quien": "Instituto de Medicina de EE. UU. (National Academies).",
+    "paga": "No se pudo abrir el informe completo (pendiente).",
+    "coi": "Pendiente."
+   },
+   "kubota2015": {
+    "cat": "nd",
+    "quien": "Universidades de Osaka y Hokkaido (Japón).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "montella2006": {
+    "cat": "nd",
+    "quien": "Istituto Nazionale Tumori Fondazione G. Pascale (Nápoles) y otros centros de Italia.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "mina2015": {
+    "cat": "nd",
+    "quien": "Universidad de Princeton (EE. UU.), Institutos Nacionales de Salud de EE. UU. y Erasmus MC (Países Bajos).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "mina2019": {
+    "cat": "mix",
+    "quien": "Harvard Medical School y Brigham and Women's Hospital (EE. UU.), Erasmus MC (Países Bajos) y otros centros.",
+    "paga": "No consta en PubMed.",
+    "coi": "Dos autores son empleados de Genentech; el autor principal ha sido miembro de un comité asesor de Sanofi sobre tratamientos del VRS, y otra autora, del comité asesor de vacunas de GlaxoSmithKline."
+   },
+   "greenwood2016": {
+    "cat": "nd",
+    "quien": "Universidad de Queensland y Queensland Health (Australia).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "roy2017": {
+    "cat": "ag",
+    "quien": "Agencia de Salud Pública de Canadá, CDC (EE. UU.) e Instituto Robert Koch (Alemania).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "choo1989": {
+    "cat": "nd",
+    "quien": "Chiron Corporation (empresa biotecnológica de EE. UU.) y un investigador de los CDC.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "boe_ddt1991": {
+    "cat": "of",
+    "quien": "Gobierno de España (BOE).",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "ley3_1986": {
+    "cat": "of",
+    "quien": "Cortes Generales (BOE).",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "granada2010": {
+    "cat": "of",
+    "quien": "Juzgado de lo Contencioso-Administrativo n.º 5 de Granada.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "sts61_2026": {
+    "cat": "of",
+    "quien": "Tribunal Supremo y Consejo General del Poder Judicial.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "min_olot2015": {
+    "cat": "of",
+    "quien": "Ministerio de Sanidad.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "renave_tos2024": {
+    "cat": "of",
+    "quien": "Centro Nacional de Epidemiología (ISCIII).",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "ncvia1986": {
+    "cat": "of",
+    "quien": "Congreso de EE. UU.; la página es de la HRSA, que gestiona el programa.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "bruesewitz2011": {
+    "cat": "of",
+    "quien": "Tribunal Supremo de EE. UU.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "vicp2026": {
+    "cat": "of",
+    "quien": "HRSA, agencia del Departamento de Salud de EE. UU. que gestiona el programa.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "cicp2026": {
+    "cat": "of",
+    "quien": "HRSA, agencia del Departamento de Salud de EE. UU. que gestiona el programa.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "fda_abrysvo2023": {
+    "cat": "of",
+    "quien": "FDA (EE. UU.).",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "nccih_berb": {
+    "cat": "of",
+    "quien": "NCCIH, de los Institutos Nacionales de Salud de EE. UU.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "nccih_plata": {
+    "cat": "of",
+    "quien": "NCCIH, de los Institutos Nacionales de Salud de EE. UU.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_dif": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_tet": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_polio": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_menin": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_diarrea": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "who_fa": {
+    "cat": "of",
+    "quien": "OMS.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "aranzadi_danos": {
+    "cat": "otro",
+    "quien": "Editorial Aranzadi; la descripción no da el autor.",
+    "paga": "No aplica.",
+    "coi": "No consta."
+   },
+   "moderna2021": {
+    "cat": "otro",
+    "quien": "Al Jazeera, con información de Moderna, Takeda y el Gobierno de Japón.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "cidrap_vrs2024": {
+    "cat": "otro",
+    "quien": "CIDRAP, centro de la Universidad de Minnesota.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "jackson2026": {
+    "cat": "otro",
+    "quien": "Bloomberg Government.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "medhist_viruela": {
+    "cat": "ind",
+    "quien": "Artículo de historia de la medicina en Medical History.",
+    "paga": "No consta.",
+    "coi": "No consta."
+   },
+   "murphy2001": {
+    "cat": "ag",
+    "quien": "Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC).",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "nohynek2012": {
+    "cat": "ag",
+    "quien": "Instituto Nacional de Salud y Bienestar de Finlandia (THL) y hospitales finlandeses.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "persson2014": {
+    "cat": "ag",
+    "quien": "Agencia de Medicamentos de Suecia y Instituto Karolinska.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "sridhar2018": {
+    "cat": "fab",
+    "quien": "Sanofi Pasteur, fabricante de la vacuna, con investigadores del Fred Hutchinson Cancer Research Center.",
+    "paga": "Sanofi Pasteur, según el propio artículo.",
+    "coi": "La mayoría de los autores son empleados del fabricante."
+   },
+   "pfizer536": {
+    "cat": "fab",
+    "quien": "Pfizer, fabricante de la vacuna.",
+    "paga": "Pfizer.",
+    "coi": "Es un documento del fabricante."
+   },
+   "karlstad2022": {
+    "cat": "ag",
+    "quien": "Institutos de salud pública de Noruega, Finlandia, Dinamarca y Suecia.",
+    "paga": "No consta en PubMed.",
+    "coi": "Algunos autores declaran relaciones; se detallan en el artículo."
+   },
+   "fraiman2022": {
+    "cat": "ind",
+    "quien": "Médicos e investigadores de un hospital de Luisiana, el Servicio Navarro de Salud, la Universidad de Bond, UCLA, Stanford y la Universidad de Maryland.",
+    "paga": "No consta en PubMed.",
+    "coi": "Declaran no tener conflictos de interés. Algunos autores son conocidos por sus críticas a cómo se aprobaron estas vacunas."
+   },
+   "gat2022": {
+    "cat": "ind",
+    "quien": "Bancos de semen y hospitales de Israel.",
+    "paga": "No consta en PubMed.",
+    "coi": "Declaran no tener conflictos de interés."
+   },
+   "frenck2021": {
+    "cat": "fab",
+    "quien": "Investigadores de hospitales de EE. UU. y empleados de Pfizer y BioNTech.",
+    "paga": "Pfizer y BioNTech, fabricantes de la vacuna.",
+    "coi": "Varios autores son empleados del fabricante."
+   },
+   "shimabukuro2021": {
+    "cat": "ag",
+    "quien": "Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC) y FDA.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "zauche2021": {
+    "cat": "ag",
+    "quien": "Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC) e Institutos Nacionales de Salud.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "kostoff2022": {
+    "cat": "crit",
+    "quien": "Autores del artículo retirado (un consultor independiente y profesores de Rumanía, Italia, Grecia y Rusia); la retirada la pidió el editor fundador de la revista.",
+    "paga": "No aplica.",
+    "coi": "No aplica."
+   },
+   "simonsen2005": {
+    "cat": "ag",
+    "quien": "Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "paga": "PubMed la marca como financiada por el gobierno de EE. UU. (fuera del Servicio de Salud Pública).",
+    "coi": "No consta en PubMed."
+   },
+   "jackson2006": {
+    "cat": "ind",
+    "quien": "Group Health Cooperative (Seattle) y Universidad de Washington.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "anderson2020": {
+    "cat": "ind",
+    "quien": "Universidades de California (Berkeley y Santa Cruz) y Clemson.",
+    "paga": "Instituto Nacional sobre el Envejecimiento de los NIH (EE. UU.).",
+    "coi": "No consta en PubMed."
+   },
+   "jorgensen2018": {
+    "cat": "ind",
+    "quien": "Centro Cochrane Nórdico (Copenhague) y Universidad de Oxford.",
+    "paga": "No consta.",
+    "coi": "Jefferson declara haber trabajado como perito en litigios sobre posibles daños por vacunas y como consultor de Roche, GSK y otras empresas."
+   },
+   "jorgensen2020": {
+    "cat": "ind",
+    "quien": "Centro Cochrane Nórdico (Copenhague) e Instituto para la Libertad Científica.",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "Gøtzsche y Jefferson firmaron una queja ante el Defensor del Pueblo Europeo sobre cómo la EMA evaluó los daños de estas vacunas."
+   },
+   "bastian2020": {
+    "cat": "ind",
+    "quien": "Universidad de Bond (Australia).",
+    "paga": "No consta.",
+    "coi": "Trabajó en el instituto alemán IQWiG revisando datos de estas vacunas y ha colaborado y discrepado con dos de los autores."
+   },
+   "warfel2014": {
+    "cat": "ag",
+    "quien": "FDA (EE. UU.).",
+    "paga": "Institutos Nacionales de Salud de EE. UU. (NIH).",
+    "coi": "Declaran no tener conflictos de interés."
+   },
+   "kharbanda2014": {
+    "cat": "mix",
+    "quien": "HealthPartners, Kaiser Permanente, Yale y los CDC (red Vaccine Safety Datalink).",
+    "paga": "CDC (EE. UU.).",
+    "coi": "Klein declara becas de GSK, Sanofi Pasteur, Pfizer, Merck y otros fabricantes; Cheetham, de Merck; Naleway, de GSK."
+   },
+   "donegan2014": {
+    "cat": "ag",
+    "quien": "Agencia del Medicamento del Reino Unido (MHRA).",
+    "paga": "No consta.",
+    "coi": "Declaran no tener conflictos; trabajan en la MHRA."
+   },
+   "amirthalingam2014": {
+    "cat": "ag",
+    "quien": "Public Health England y la MHRA.",
+    "paga": "Public Health England.",
+    "coi": "No consta en PubMed."
+   },
+   "wendorf2017": {
+    "cat": "ag",
+    "quien": "Departamento de Salud Pública de California.",
+    "paga": "No consta en PubMed.",
+    "coi": "No consta en PubMed."
+   },
+   "schonberger2013": {
+    "cat": "ag",
+    "quien": "Autoridad de Salud y Seguridad Alimentaria de Baviera (Alemania).",
+    "paga": "PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.",
+    "coi": "No consta en PubMed."
+   },
+   "huiming2005": {
+    "cat": "ind",
+    "quien": "Hospital universitario de Sichuan (China).",
+    "paga": "No consta en PubMed.",
+    "coi": "Ninguno conocido."
+   },
+   "mathie2015": {
+    "cat": "mix",
+    "quien": "Asociación Homeopática Británica y otros investigadores en homeopatía.",
+    "paga": "No consta en PubMed.",
+    "coi": "Los tres autores investigan en homeopatía; formaron parte de un comité con dos empleados de Boiron, fabricante del Oscillococcinum."
    }
   }
+ },
+ "sinvac": {
+  "intro": [
+   {
+    "t": "En España ninguna vacuna es obligatoria: vacunar, retrasar o no vacunar es una decisión de cada familia. En un brote, la Ley Orgánica 3/1986 permite a las autoridades tomar medidas excepcionales, como hizo un juzgado de Granada en 2010 con un brote de sarampión.",
+    "r": [
+     "ley3_1986",
+     "granada2010"
+    ]
+   },
+   {
+    "t": "Si decides no vacunar o retrasar alguna vacuna, conviene saber reconocer cuándo una de estas enfermedades se complica y qué tratamientos funcionan. Lo resumimos enfermedad por enfermedad, con la OMS y el manual de la AEP como fuentes. También analizamos «The Unvaccinated Child» (2017), una guía de dos naturópatas para tratar en casa a niños sin vacunar: qué consejos tienen apoyo y cuáles pueden ser peligrosos.",
+    "r": [
+     "unvax"
+    ]
+   }
+  ],
+  "libro": [
+   {
+    "t": "El libro propone tratar en casa con plantas, aceites esenciales, homeopatía y suplementos, y sostiene que la mayoría de estas enfermedades «no amenazan la vida» si la salud de base es buena. Acierta en algunos puntos: aconseja no tratar en casa la meningitis, recomienda vitamina A en el sarampión y rehidratar en las diarreas. Pero en la difteria y el tétanos omite o deja en segundo plano los tratamientos que salvan vidas.",
+    "r": [
+     "unvax"
+    ]
+   },
+   {
+    "t": "Vitamina A: el libro propone una «descarga» que sube de 5.000 UI cada 3 horas el primer día a 18.000 UI cada 3 horas el cuarto (hasta 144.000 UI al día) y baja en los 4 días siguientes. La OMS recomienda dos dosis, una al diagnóstico y otra al día siguiente, y fueron dos dosis en días seguidos (200.000 UI) las que redujeron las muertes en menores de 2 años en los ensayos. No hemos encontrado estudios de la pauta del libro, y la vitamina A en exceso es tóxica.",
+    "r": [
+     "unvax",
+     "who_sar",
+     "huiming2005"
+    ]
+   },
+   {
+    "t": "Plata coloidal (en gárgaras y gotas): no hay pruebas de que sirva y puede teñir la piel de gris azulado, normalmente para siempre (argiria).",
+    "r": [
+     "unvax",
+     "nccih_plata"
+    ]
+   },
+   {
+    "t": "Plantas con berberina, como el sello de oro (goldenseal), que el libro usa como antibacterianas: no se deben dar a bebés, porque pueden agravar la ictericia del recién nacido y causar daño cerebral (kernícterus).",
+    "r": [
+     "unvax",
+     "nccih_berb"
+    ]
+   },
+   {
+    "t": "Homeopatía: el libro propone remedios homeopáticos incluso como «prevención» (por ejemplo, Diphtherinum o Variolinum). Para el más estudiado, el Oscillococcinum contra la gripe, una revisión Cochrane hecha por investigadores de homeopatía concluye que no hay pruebas suficientes de que sirva.",
+    "r": [
+     "unvax",
+     "mathie2015"
+    ]
+   }
+  ],
+  "items": [
+   {
+    "id": "difteria",
+    "h": "Difteria",
+    "alarma": [
+     {
+      "t": "Dolor de garganta con una membrana grisácea pegada en la garganta o la nariz, cuello hinchado, dificultad para respirar o tragar. Puede afectar al corazón y a los nervios. Sin el tratamiento adecuado mata a cerca del 30 % de los no vacunados, más a los niños pequeños.",
+      "r": [
+       "who_dif"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Antitoxina diftérica lo antes posible, junto con antibióticos, en el hospital y con aislamiento. Los contactos reciben antibióticos. La antitoxina es escasa en Europa: en 2015, para el niño de Olot que murió, hubo que conseguirla de Rusia.",
+      "r": [
+       "who_dif",
+       "aep21",
+       "min_olot2015"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro presenta como tratamiento convencional solo los antibióticos y no menciona la antitoxina. Propone ajo, plantas con berberina, lomatium, aceites esenciales, gárgaras de plata coloidal, yodo y homeopatía. Ninguno neutraliza la toxina, que es lo que mata. Es el capítulo más peligroso del libro.",
+      "r": [
+       "unvax",
+       "who_dif"
+      ]
+     }
+    ],
+    "rb": "difteria"
+   },
+   {
+    "id": "tetanos",
+    "h": "Tétanos",
+    "alarma": [
+     {
+      "t": "Tras una herida, de 3 a 21 días después: dificultad para abrir la boca, espasmos musculares dolorosos (espalda, abdomen), dificultad para tragar, convulsiones. Es una urgencia médica.",
+      "r": [
+       "who_tet"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Hospital, inmunoglobulina antitetánica inmediata, limpieza a fondo de la herida, fármacos para los espasmos, antibióticos y vacunación. Pasar el tétanos no da inmunidad: se puede volver a coger. Ante una herida de riesgo, según el estado de vacunación, se pone también gammaglobulina antitetánica para prevenirlo.",
+      "r": [
+       "who_tet",
+       "aep38"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro reconoce el tratamiento convencional, pero propone cuidados en casa: agua oxigenada en la herida, plantas con berberina, magnesio y cataplasmas de llantén. Incluso con cuidados intensivos muere una parte importante de los enfermos. No es una enfermedad para tratar en casa.",
+      "r": [
+       "unvax",
+       "aep38"
+      ]
+     }
+    ],
+    "rb": "tetanos"
+   },
+   {
+    "id": "tosferina",
+    "h": "Tosferina",
+    "alarma": [
+     {
+      "t": "Accesos de tos que acaban en un «gallo» o en vómitos y duran semanas. En bebés pequeños puede empezar con pausas en la respiración (apneas) o coloración azulada, incluso sin tos: es una urgencia. Casi todas las hospitalizaciones y muertes son de menores de 3 meses.",
+      "r": [
+       "aep39"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Antibiótico pronto, que acorta el contagio, y hospital en los bebés pequeños. La vacunación de la madre en el embarazo es lo que más protege a los recién nacidos.",
+      "r": [
+       "aep39",
+       "amirthalingam2014"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro sostiene que, una vez establecida la tos, los antibióticos no están indicados. El manual de la AEP pide un diagnóstico precoz para dar «rápidamente» el antibiótico y evitar contagios. Lo que sí es cierto es lo que el libro dice sobre la vacuna: su protección dura poco (ver el tema de la tosferina en Análisis crítico).",
+      "r": [
+       "unvax",
+       "aep39"
+      ]
+     }
+    ],
+    "rb": "tosferina"
+   },
+   {
+    "id": "sarampion",
+    "h": "Sarampión",
+    "alarma": [
+     {
+      "t": "Fiebre, tos, mocos y ojos rojos; a los 3-5 días, manchas que empiezan en la cara. Las complicaciones son más frecuentes en menores de 5 años: neumonía, otitis, diarrea con deshidratación, encefalitis. Años después puede aparecer una encefalitis mortal (PEES): 1 de cada 1.367 niños que lo pasaron antes de los 5 años en California, y entre 1 de cada 1.700 y 1 de cada 3.300 en Alemania.",
+      "r": [
+       "who_sar",
+       "wendorf2017",
+       "schonberger2013"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "No hay tratamiento específico: líquidos, alimentación y vigilar las complicaciones. A los menores de 5 años, dos dosis de vitamina A (una al diagnóstico y otra al día siguiente), que reducen las muertes en los más pequeños.",
+      "r": [
+       "who_sar",
+       "huiming2005"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro acierta al recomendar vitamina A, aunque con una pauta distinta y mucho más larga (ver arriba). Afirma que, tratado pronto con remedios naturales, el sarampión puede no llegar a dar manchas: no hemos encontrado ninguna prueba. Da para la PEES una frecuencia de 5-10 por millón, muy inferior a la de los estudios recientes.",
+      "r": [
+       "unvax",
+       "wendorf2017"
+      ]
+     }
+    ],
+    "rb": "sarampion"
+   },
+   {
+    "id": "poliomielitis",
+    "h": "Polio",
+    "alarma": [
+     {
+      "t": "Fiebre, cansancio, dolor de cabeza, vómitos, rigidez de cuello y dolor en las piernas; 1 de cada 200 infecciones produce una parálisis irreversible.",
+      "r": [
+       "who_polio"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "No tiene cura; solo se puede prevenir.",
+      "r": [
+       "who_polio"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro menciona un hecho real: la vacuna oral puede causar casos de polio derivados de la vacuna, que hoy son la mayoría de los casos en el mundo. En España, desde 2004, solo se usa la vacuna inactivada, que no lleva virus vivo. Que tratar pronto con remedios naturales reduzca la parálisis no tiene base.",
+      "r": [
+       "unvax",
+       "aep33",
+       "who_polio"
+      ]
+     }
+    ],
+    "rb": "poliomielitis"
+   },
+   {
+    "id": "meningitis",
+    "h": "Meningitis y sepsis (Hib, neumococo, meningococo)",
+    "alarma": [
+     {
+      "t": "Fiebre, rigidez de nuca, vómitos, confusión, molestia con la luz. En menores de 1 año: decaimiento y dificultad para despertarse, irritabilidad, llanto débil, no querer comer, fontanela abultada. Unas manchas en la piel que no palidecen al presionarlas pueden indicar sepsis meningocócica: es una urgencia.",
+      "r": [
+       "who_menin"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Antibióticos en el hospital lo antes posible, sin esperar a los resultados. Puede dejar secuelas como sordera o problemas de aprendizaje. Los contactos de un caso de meningococo reciben antibióticos.",
+      "r": [
+       "who_menin"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro aconseja no tratar la meningitis en casa y acudir al médico: es su consejo más prudente. Aun así propone plantas y plata coloidal como complemento, sin pruebas de beneficio.",
+      "r": [
+       "unvax",
+       "nccih_plata"
+      ]
+     }
+    ],
+    "rb": "enfMeningococicaInvasiva"
+   },
+   {
+    "id": "hepatitisB",
+    "h": "Hepatitis B",
+    "alarma": [
+     {
+      "t": "En los bebés casi nunca da síntomas, pero cuanto más pequeño es quien se contagia, más fácil es que la infección se haga crónica: ocurre en el 90 % de los contagios en el parto.",
+      "r": [
+       "aep29"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Si la madre tiene el virus, la vacuna y la inmunoglobulina en las primeras 24 horas de vida evitan la mayoría de los contagios. Por eso conviene que toda embarazada se haga el análisis, aunque no piense vacunar a su bebé.",
+      "r": [
+       "aep29",
+       "calendario"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro dice que la hepatitis B «no es una enfermedad común de la primera infancia». Es cierto si la madre no tiene el virus, pero no menciona el riesgo de cronificación del bebé que se contagia al nacer.",
+      "r": [
+       "unvax",
+       "aep29"
+      ]
+     }
+    ],
+    "rb": "hepatitisB"
+   },
+   {
+    "id": "rotavirus",
+    "h": "Rotavirus y otras diarreas",
+    "alarma": [
+     {
+      "t": "Lo peligroso es la deshidratación. Signos graves: el niño está muy decaído o no se le puede despertar, tiene los ojos hundidos, no puede beber, o al pellizcar la piel tarda 2 segundos o más en volver. Hay que consultar también si hay sangre en las heces.",
+      "r": [
+       "who_diarrea"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Suero de rehidratación oral (agua limpia, sal y azúcar en la proporción adecuada) y suplementos de zinc durante 10 a 14 días.",
+      "r": [
+       "who_diarrea"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro recomienda una bebida casera de rehidratación, en línea con lo que hace la OMS. Su descripción de la enfermedad es contradictoria: dice que se infecta 1 de cada 20.000 niños y también que casi todos la pasan antes de los 5 años.",
+      "r": [
+       "unvax",
+       "who_diarrea"
+      ]
+     }
+    ],
+    "rb": "rotavirus"
+   },
+   {
+    "id": "varicela",
+    "h": "Varicela",
+    "alarma": [
+     {
+      "t": "Suele ser leve, pero se complica en un 10 % de los casos, sobre todo con infecciones de la piel; en España causaba antes de la vacuna unas 1.000-1.500 hospitalizaciones al año.",
+      "r": [
+       "aep41"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "Para la fiebre, paracetamol: el manual de la AEP desaconseja el ibuprofeno durante la varicela por el riesgo de infecciones graves de la piel, y la aspirina está contraindicada por el síndrome de Reye.",
+      "r": [
+       "aep41"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro propone plantas, lisina, aceites esenciales y homeopatía (incluido Variolinum como «profiláctico»). No hemos encontrado pruebas de que eviten complicaciones.",
+      "r": [
+       "unvax"
+      ]
+     }
+    ],
+    "rb": "varicela"
+   },
+   {
+    "id": "rubeola",
+    "h": "Rubeola",
+    "alarma": [
+     {
+      "t": "En los niños suele ser leve. El peligro es para el feto: en una embarazada, sobre todo en las primeras semanas, puede causar aborto, muerte fetal o el síndrome de rubeola congénita (cataratas, sordera, malformaciones del corazón).",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "No hay tratamiento específico. Si una embarazada no inmune ha estado en contacto con un caso, debe consultar enseguida.",
+      "r": [
+       "aep36"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro no menciona el síndrome de rubeola congénita, que es la razón principal de esta vacuna: no vacunar a un niño puede exponer a embarazadas de su entorno.",
+      "r": [
+       "unvax",
+       "aep36"
+      ]
+     }
+    ],
+    "rb": "rubeola"
+   },
+   {
+    "id": "parotiditis",
+    "h": "Paperas",
+    "alarma": [
+     {
+      "t": "Hinchazón de las glándulas de debajo de las orejas. La complicación más frecuente fuera de ellas es la meningitis aséptica (5 %). En varones después de la pubertad, más del 25 % tiene inflamación del testículo; la esterilidad por esa causa es excepcional.",
+      "r": [
+       "aep32"
+      ]
+     }
+    ],
+    "pruebas": [
+     {
+      "t": "No hay tratamiento específico: reposo, analgésicos y vigilar las complicaciones.",
+      "r": [
+       "aep32"
+      ]
+     }
+    ],
+    "libro": [
+     {
+      "t": "El libro la describe como «raramente grave» y propone frotar las glándulas con yodo, sin pruebas de beneficio.",
+      "r": [
+       "unvax"
+      ]
+     }
+    ],
+    "rb": "parotiditis"
+   }
+  ]
  },
  "rb": {
   "intro": [
    {
-    "t": "En cada enfermedad verás lo que puede pasar si te contagias, cómo está en España, qué consigue la vacuna, sus riesgos graves conocidos, qué dicen las voces críticas y la valoración oficial. Cada cifra lleva su fuente y su fecha. Esta web no da un veredicto.",
+    "t": "En cada enfermedad verás lo que puede pasar si te contagias, cómo está en España, qué consigue la vacuna, sus riesgos graves conocidos, las críticas y lo que dicen los datos sobre ellas, y en qué edades la pone el calendario. Cada cifra lleva su fuente y su fecha. Esta web no da un veredicto.",
     "r": []
    },
    {
-    "t": "Según el Comité Asesor de Vacunas de la AEP, la aprobación de cualquier vacuna está condicionada a que las agencias reguladoras (como la EMA o la FDA) comprueben los estudios y hagan «una evaluación final del cociente beneficio/riesgo». Esa evaluación es la valoración oficial de la que hablamos en cada ficha.",
+    "t": "Según el Comité Asesor de Vacunas de la AEP, una vacuna se autoriza cuando las agencias reguladoras (como la EMA o la FDA) revisan los estudios y hacen «una evaluación final del cociente beneficio/riesgo». Esos estudios los presenta el propio fabricante que pide la autorización. Aquí no reproducimos esa valoración oficial: ponemos los datos de un lado y de otro para que los compares tú.",
     "r": [
      "aep3"
     ]
+   },
+   {
+    "t": "Para quien decida no vacunar, la pestaña «Si no vacunas» explica las señales de alarma de cada enfermedad y qué tratamientos funcionan.",
+    "r": []
    }
   ],
   "caveat": "Cómo leer el gráfico: el riesgo de la enfermedad es lo que puede pasar si te contagias; el de la vacuna es por dosis o por persona vacunada. No se pueden comparar directamente: falta la probabilidad de contagiarte, que depende de cuánto circule la enfermedad, de tu edad y de tu situación. La escala va de «1 de cada 1» (todos) a «1 de cada 10 millones»; cada marca es diez veces más rara que la anterior.",
   "general": [
    {
-    "t": "Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.",
+    "t": "Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Análisis crítico. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.",
     "r": [],
     "deb": [
      "placebo",
@@ -3380,7 +6075,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -3491,7 +6186,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -3546,7 +6241,7 @@
       ]
      },
      {
-      "t": "La protección de la vacuna acelular baja con los años: un metaanálisis calculó que la probabilidad de tosferina aumenta un 33 % por cada año desde la última dosis (ver Debates).",
+      "t": "La protección de la vacuna acelular baja con los años: un metaanálisis calculó que la probabilidad de tosferina aumenta un 33 % por cada año desde la última dosis (ver Análisis crítico).",
       "r": [
        "mcgirr2015"
       ]
@@ -3632,7 +6327,7 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -3751,7 +6446,7 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -3866,7 +6561,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -4012,7 +6707,7 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 del Ministerio de Sanidad incluye la hexavalente a los 2, 4 y 11 meses.",
       "r": [
@@ -4086,7 +6781,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la vacuna conjugada frente al neumococo a los 2, 4 y 11 meses.",
       "r": [
@@ -4197,19 +6892,21 @@
        "simultaneas"
       ],
       "ing": []
+     },
+     {
+      "t": "Su inclusión no se decidió por coste-efectividad: la Comisión de Salud Pública concluyó en 2022, en su análisis para España, que vacunar frente al meningococo B no era coste-efectivo al precio de la vacuna, y la recomendó por la gravedad de la enfermedad, la demanda social y la equidad.",
+      "r": [
+       "aep30"
+      ],
+      "deb": [],
+      "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye el meningococo B a los 2, 4 y 12 meses, el C a los 4 y 12 meses y el ACWY a los 12 años.",
       "r": [
        "calendario"
-      ]
-     },
-     {
-      "t": "La Comisión de Salud Pública concluyó en 2022, en su análisis específico para España, que la vacunación frente al meningococo B no resultaba coste-efectiva al precio de la vacuna, pero recomendó incluirla por la gravedad y las secuelas de la enfermedad, la demanda social y la equidad.",
-      "r": [
-       "aep30"
       ]
      }
     ],
@@ -4298,17 +6995,11 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la vacuna del rotavirus, por boca, a partir de las 6 semanas de vida.",
       "r": [
        "calendario"
-      ]
-     },
-     {
-      "t": "Sobre el riesgo de invaginación, el manual de la AEP concluye que, si existiera, sería como mucho de un caso por 100.000 vacunados, «siendo el beneficio/riesgo claramente favorable para la vacunación».",
-      "r": [
-       "aep3"
       ]
      }
     ],
@@ -4331,13 +7022,38 @@
       "r": [
        "who_sar"
       ]
+     },
+     {
+      "t": "Datos de España: en 1977, el año antes de que la vacuna entrara en el calendario, se declararon 129.337 casos y murieron 49 personas, 1 de cada 2.600 casos declarados. Como no se declaraban todos los casos, la proporción real era algo menor.",
+      "r": [
+       "navarro2002"
+      ]
+     },
+     {
+      "t": "El sarampión borra parte de las defensas: en 77 niños no vacunados, la infección eliminó entre el 11 y el 73 % de los anticuerpos que tenían contra otras infecciones. No ocurrió en bebés vacunados con la triple vírica.",
+      "r": [
+       "mina2019"
+      ]
      }
     ],
     "esp": [
      {
-      "t": "En septiembre de 2025 la OMS dejó de considerar a España libre de transmisión endémica del sarampión, por el repunte de casos de 2024, la bajada de coberturas y el aumento de casos importados. En 2024 hubo más de 200 casos, la mayoría importados.",
+      "t": "Casos confirmados en España: 14 en 2023, 229 en 2024 y 401 en 2025, es decir, 1 de cada 120.000 habitantes en 2025; y 86 hasta el 8 de marzo de 2026. De los casos de 2025, el 52 % tenía 30 años o más; el 59 % no estaba vacunado, el 8 % tenía una dosis y el 11,5 % dos, y del 21 % no constaba.",
       "r": [
-       "aep37"
+       "sanidad_sar2026",
+       "ine_censo2025"
+      ]
+     },
+     {
+      "t": "El Ministerio de Sanidad considera bajo el riesgo de contagio para la población en general, gracias a la alta vacunación. Pero avisa de que es alto para una persona no inmune que está en contacto con un caso.",
+      "r": [
+       "sanidad_sar2026"
+      ]
+     },
+     {
+      "t": "En enero de 2026, el comité europeo de la OMS que verifica la eliminación concluyó, con los datos de 2024, que la transmisión del sarampión se había restablecido en España. El país tenía el certificado de eliminación desde 2016.",
+      "r": [
+       "sanidad_sar2026"
       ]
      },
      {
@@ -4391,6 +7107,19 @@
       "r": [
        "aep36"
       ]
+     },
+     {
+      "t": "La propia vacuna puede causar una enfermedad parecida, aunque leve. Según su ficha oficial, la erupción (a veces de tipo sarampión) es frecuente: hasta 1 de cada 10 vacunados. En personas con las defensas muy bajas vacunadas por error, el virus de la vacuna ha causado encefalitis, neumonitis y muertes; por eso está contraindicada en ellas.",
+      "r": [
+       "ft_mmrvaxpro"
+      ]
+     },
+     {
+      "t": "El virus de la vacuna del sarampión no se contagia a otras personas: una revisión de 773 artículos no encontró ningún caso confirmado. En los brotes, algunos casos sospechosos resultan ser reacciones a una vacuna reciente, y los laboratorios tienen pruebas para distinguirlos.",
+      "r": [
+       "greenwood2016",
+       "roy2017"
+      ]
      }
     ],
     "cmp": [
@@ -4410,6 +7139,15 @@
       "t": "Muerte si enferma",
       "r": [
        "aep37"
+      ]
+     },
+     {
+      "l": "enf",
+      "a": 2600,
+      "b": 2600,
+      "t": "Muerte por caso declarado en España en 1977",
+      "r": [
+       "navarro2002"
       ]
      },
      {
@@ -4447,9 +7185,28 @@
       "r": [
        "ft_priorix"
       ]
+     },
+     {
+      "l": "vac",
+      "a": 10,
+      "b": 100,
+      "t": "Erupción, a veces de tipo sarampión (por vacunado)",
+      "r": [
+       "ft_mmrvaxpro"
+      ]
      }
     ],
     "crit": [
+     {
+      "t": "La infografía «7 evidencias sobre el sarampión que no quieren que sepas» acierta en que las muertes habían caído más de un 99 % antes de la vacuna y en que la primera vacuna se retiró en 1969 por sus reacciones. Lo demás no lo demuestra. La comprobamos punto por punto.",
+      "r": [
+       "infosar"
+      ],
+      "deb": [
+       "infosarampion"
+      ],
+      "ing": []
+     },
      {
       "t": "«Desvaneciendo ilusiones» sostiene que las madres vacunadas pasan menos anticuerpos a sus bebés. Está confirmado; los estudios concluyen que hay que proteger a los bebés vacunando a tiempo.",
       "r": [
@@ -4462,7 +7219,7 @@
       "ing": []
      },
      {
-      "t": "«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Debates.",
+      "t": "«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Análisis crítico.",
       "r": [
        "tortugas"
       ],
@@ -4485,23 +7242,16 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
       "r": [
        "calendario"
       ]
-     },
-     {
-      "t": "Los autores de la revisión Cochrane concluyen que la evidencia sobre seguridad y efectividad apoya su uso en vacunación masiva, y que hacen falta más datos sobre si la protección disminuye con el tiempo.",
-      "r": [
-       "dipietrantonj2021"
-      ]
      }
     ],
     "pend": [
-     "Casos de sarampión en España en 2025 y 2026: el manual no da la cifra; el Centro Nacional de Epidemiología no se ha consultado.",
-     "El manual de la AEP dice en otro párrafo que España mantiene el estatus de eliminación en 2026, lo que contradice el párrafo citado. Damos la fecha y la fuente de la pérdida del estatus."
+     "Muertes por sarampión en España en 2024 y 2025: el informe del Ministerio no las da."
     ]
    },
    {
@@ -4634,7 +7384,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
       "r": [
@@ -4783,7 +7533,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.",
       "r": [
@@ -4883,7 +7633,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye la varicela a los 15 meses y a los 3-4 años, y a los 12 años en quien no la pasó ni se vacunó.",
       "r": [
@@ -4965,7 +7715,7 @@
       ]
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye una dosis a los 12 años, para chicos y chicas, y rescate hasta los 18 años.",
       "r": [
@@ -5061,7 +7811,7 @@
       "ing": []
      }
     ],
-    "of": [
+    "cal": [
      {
       "t": "El calendario común 2026 incluye una dosis del anticuerpo a los nacidos entre el 1 de abril y el 31 de marzo del año siguiente, en menores de 6 meses, antes y durante la temporada de VRS.",
       "r": [

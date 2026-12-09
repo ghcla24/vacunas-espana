@@ -79,6 +79,8 @@ import os as _os
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'debates_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'rb_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fund_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'critica_data.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'navarro_data.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'esencial_data.py'), encoding='utf-8').read())
 
 def P(titulo, peso, texto, refs):
@@ -89,7 +91,7 @@ def P(titulo, peso, texto, refs):
 ING = {}
 
 ING['aluminio'] = {
- 'resumen': 'Es el adyuvante más usado y el más estudiado. Los efectos comprobados son locales: más enrojecimiento, endurecimiento y dolor en el sitio de la inyección y, en una pequeña parte de los niños, bultos que pican durante años junto con alergia de contacto al aluminio, que suelen desaparecer con el tiempo. Un estudio de 1,2 millones de niños no encontró más enfermedades autoinmunes, alergias, asma ni autismo. Un estudio de EE. UU. vio una asociación pequeña con el asma que sus propios autores piden confirmar. En animales se ha visto que parte del aluminio permanece y se desplaza por el cuerpo, y los autores de esa revisión piden más estudios para fijar el nivel seguro exacto.',
+ 'resumen': 'Es el adyuvante más usado. Los efectos comprobados son locales: más enrojecimiento, endurecimiento y dolor en el sitio de la inyección y, en una pequeña parte de los niños, bultos que pican durante años junto con alergia de contacto al aluminio, que suelen desaparecer con el tiempo. En animales se ha visto que parte del aluminio inyectado permanece y se desplaza por el cuerpo, y los autores de esa revisión piden más estudios para fijar el nivel seguro. Un estudio de EE. UU. vio una asociación pequeña con el asma que sus propios autores piden confirmar. El estudio más grande, con 1,2 millones de niños en Dinamarca, no encontró más enfermedades autoinmunes, alergias, asma ni autismo, pero ha recibido críticas serias por su diseño (ver «El gran estudio danés del aluminio» en Análisis crítico).',
  'puntos': [
   P('Reacciones en el sitio de la inyección', M,
     'Una revisión sistemática encontró que, en niños de hasta 18 meses, las vacunas con hidróxido de aluminio causaban más enrojecimiento y endurecimiento que las mismas vacunas sin aluminio (OR 1,87), aunque menos reacciones de todo tipo en conjunto (OR 0,21). En niños de 10 a 16 años se asociaron a dolor local que duraba hasta 14 días (OR 2,05). Los autores no encontraron pruebas de que las sales de aluminio causen efectos graves o duraderos, pero señalan que faltan estudios de buena calidad. La FDA dice que estas vacunas «solo raramente» se han asociado a reacciones locales graves.',
@@ -98,7 +100,7 @@ ING['aluminio'] = {
     'En ensayos de una vacuna de la tosferina de un solo fabricante hechos en Gotemburgo (Suecia) en los años noventa, 645 de unos 76.000 niños vacunados (0,8 %) tuvieron bultos persistentes que picaban mucho en el sitio de la inyección; el 77 % de ellos tenía alergia de contacto al aluminio, frente al 8 % de sus hermanos sin síntomas. Los autores no saben por qué la frecuencia fue tan alta con esas vacunas. En el seguimiento durante más de 20 años de 745 niños afectados, el 86 % se recuperó, tras una mediana de 6,6 años, y solo el 3 % de los que recibieron después una dosis de recuerdo tuvo picor e hinchazón leves y pasajeros. La alergia de contacto también tiende a desaparecer: de 20 personas con prueba positiva en una segunda revisión, 15 la tenían negativa en la tercera, unos 20 años después de la primera. Un editorial lo calificó de «problema no despreciable».',
     ['bergfors2003', 'lidholm2022', 'lidholm2023', 'trollfors2020', 'chung2014']),
   P('Enfermedades autoinmunes, alergias, asma, autismo y TDAH', S,
-    'Un estudio con 1.224.176 niños daneses calculó cuánto aluminio había recibido cada uno con las vacunas en sus dos primeros años y siguió 50 enfermedades crónicas. No encontró aumento en ninguna. Por cada miligramo más de aluminio, el riesgo relativo fue de 0,98 para enfermedades autoinmunes, 0,99 para alergias y asma, y 0,93 para trastornos del neurodesarrollo (autismo y TDAH). Límites que reconocen los autores: no revisaron historias clínicas y no pueden descartar efectos pequeños en enfermedades raras. El estudio ha recibido muchas críticas: un suplemento publicado por error, resultados que salen casi todos «protectores» y la falta de comparación con los niños sin aluminio. Las explicamos, con las respuestas de los autores y de la revista, en la pestaña Debates.',
+    'Un estudio con 1.224.176 niños daneses calculó cuánto aluminio había recibido cada uno con las vacunas en sus dos primeros años y siguió 50 enfermedades crónicas. No encontró aumento en ninguna. Por cada miligramo más de aluminio, el riesgo relativo fue de 0,98 para enfermedades autoinmunes, 0,99 para alergias y asma, y 0,93 para trastornos del neurodesarrollo (autismo y TDAH). Límites que reconocen los autores: no revisaron historias clínicas y no pueden descartar efectos pequeños en enfermedades raras. El estudio ha recibido muchas críticas: un suplemento publicado por error, resultados que salen casi todos «protectores» y la falta de comparación con los niños sin aluminio. Las explicamos, con las respuestas de los autores y de la revista, en la pestaña Análisis crítico.',
     ['andersson2025', 'annals2025']),
   P('Asma: una señal sin confirmar', L,
     'Un estudio con 326.991 niños de EE. UU. (que recibieron de media unos 4 mg de aluminio con las vacunas antes de los 2 años) encontró que, por cada miligramo más, el asma persistente era algo más frecuente: un 26 % más en niños con eccema y un 19 % más sin eccema. Los autores destacan que el efecto es pequeño, que puede deberse a otros factores no controlados y que hace falta más investigación. El estudio danés de 1,2 millones de niños, posterior, incluyó el asma y no encontró aumento (0,96 por miligramo).',
@@ -116,7 +118,7 @@ ING['aluminio'] = {
     'Una revisión narrativa de 2021 sostiene que el aluminio de las vacunas es una causa del autismo. Se basa en estudios con ratones, en mediciones de aluminio en el cerebro de personas con autismo y en la observación de que los niños que reciben vacunas con aluminio tienen más autismo. No aporta datos nuevos. El estudio danés de 1,2 millones de niños, posterior, no encontró más autismo con más aluminio.',
     ['boretti2021', 'andersson2025']),
   P('Lo que plantea un libro crítico: el efecto acumulado', T,
-    '«Tortugas hasta el final» (capítulo 6) señala que el ensayo de una vacuna nueva no puede detectar los efectos a largo plazo de la acumulación gradual de aluminio en un bebé, y que esos efectos «aún no se conocen bien». La revisión de estudios en animales citada arriba también pide más investigación para fijar el nivel seguro. El estudio danés de 1,2 millones de niños sí midió el aluminio acumulado hasta los 2 años y no vio más enfermedades crónicas, aunque no puede descartar efectos pequeños en enfermedades raras. Más en la pestaña Debates.',
+    '«Tortugas hasta el final» (capítulo 6) señala que el ensayo de una vacuna nueva no puede detectar los efectos a largo plazo de la acumulación gradual de aluminio en un bebé, y que esos efectos «aún no se conocen bien». La revisión de estudios en animales citada arriba también pide más investigación para fijar el nivel seguro. El estudio danés de 1,2 millones de niños sí midió el aluminio acumulado hasta los 2 años y no vio más enfermedades crónicas, aunque no puede descartar efectos pequeños en enfermedades raras. Más en la pestaña Análisis crítico.',
     ['tortugas', 'masson2022', 'andersson2025']),
  ],
  'cantidad': 'Cada vacuna indica su cantidad en la ficha técnica (por ejemplo, Cervarix: 0,5 mg de aluminio por dosis). En el estudio de EE. UU. sobre el asma, los niños habían recibido de media unos 4 mg en total con todas las vacunas de sus dos primeros años. La FDA indica que la fuente más habitual de aluminio es la comida y el agua.',
@@ -319,7 +321,7 @@ ING['formaldehido'] = {
 }
 
 out = {
- 'fecha': '8 de diciembre de 2026',
+ 'fecha': '8 y 9 de diciembre de 2026',
  'pendientes': [
   'OMS, Comité Consultivo Mundial sobre Seguridad de las Vacunas (GACVS): sus páginas sobre aluminio y tiomersal en who.int devolvieron error 404.',
   'OMS: recomendaciones sobre sustratos celulares y límite de ADN residual (Serie de Informes Técnicos 978, anexo 3): la página devolvió error 404.',
@@ -335,6 +337,7 @@ out = {
  'noIncluido': NO_INCLUIDO,
  'esencial': {'intro': ESEN_INTRO, 'items': ESEN, 'leer': ESEN_LEER},
  'fund': {'intro': FUND_INTRO, 'pend': FUND_PEND, 'cats': [{'k': k, 'n': n, 'd': d} for k, n, d in FUND_CATS], 'items': FUND},
+ 'sinvac': {'intro': SINV_INTRO, 'libro': SINV_LIBRO, 'items': SINV},
  'rb': {'intro': RB_INTRO, 'caveat': RB_CAVEAT, 'general': RB_GENERAL, 'cierre': RB_CIERRE, 'items': RB, 'pend': RB_PEND},
 }
 # Comprobación: todas las referencias usadas existen y todas las definidas se usan
@@ -349,8 +352,16 @@ for d in DEB:
             used.update(it['r'])
 for it in RB_INTRO + RB_GENERAL:
     used.update(it['r'])
+for it in SINV_INTRO + SINV_LIBRO:
+    used.update(it['r'])
+for c in SINV:
+    for sec in ('alarma', 'pruebas', 'libro'):
+        for it in c[sec]:
+            used.update(it['r'])
+for it in ESEN:
+    used.update(it['r'])
 for c in RB:
-    for sec in ('enf', 'esp', 'logra', 'riesgo', 'balance', 'crit', 'of', 'cmp'):
+    for sec in ('enf', 'esp', 'logra', 'riesgo', 'balance', 'crit', 'cal', 'cmp'):
         for it in c.get(sec, []):
             used.update(it['r'])
 unused = set(R) - used
@@ -360,6 +371,7 @@ assert all(f['cat'] in [c[0] for c in FUND_CATS] for f in FUND.values())
 SHORT={'lamerato2020':'Lamerato y otros (borrador)','henryford2025':'Henry Ford Health 2025','sciencefeedback2025':'Science Feedback 2025','michiganpublic2025':'Michigan Public 2025','tortugas':'Tortugas hasta el final','desv':'Desvaneciendo ilusiones','tortugasrefs':'Referencias de «Tortugas»','fichas':'Fichas técnicas (CIMA)','calendario':'Calendario 2026','iom2011':'IOM 2011','iom2013':'IOM 2013','mmwr1999':'CDC 1999','vanpanhuis2013':'van Panhuis 2013','ruizpalacios2006':'Ruiz-Palacios 2006','vygen2020':'Vygen-Bonnet 2020','mcgirr2015':'McGirr 2015','mckeever2004':'McKeever 2004','mckinlay1977':'McKinlay 1977','destefano2013':'DeStefano 2013','grimaldi2014':'Grimaldi-Bensouda 2014','fda':'FDA','aep1':'AEP, manual cap. 1','aep3':'AEP, manual cap. 3','min_tio':'Ministerio de Sanidad','dosreis2026':'Dos Reis 2026','sipahi2025':'Sipahi Cimen 2025','olshansky2017':'Olshansky y Hayflick 2017'}
 import re as _re
 SHORT.update(FT_SHORT)
+SHORT.update(CRIT_SHORT)
 SHORT.update({'andersson2025s':'Suplemento de Andersson 2025','mitteldorf2026':'Mitteldorf y Hooker 2026','hulscher2026':'Hulscher 2026 (blog)','hulscher2026r':'Hulscher y otros 2026 (revisión)','jim2026':'Journal of Independent Medicine','ima2026':'IMA 2026','defender2026':'The Defender 2026','sciencefeedback2025b':'Science Feedback 2025 (Mawson)','hooker2020':'Hooker y Miller 2020','andersson2025c':'Corrección de Andersson 2025','annals2025':'Comentarios y respuestas en Annals','jablonowski2026':'Jablonowski y Hooker 2026','wakefield1998':'Wakefield 1998 (retirado)'})
 SHORT.update({'aep%d'%n:'AEP, manual cap. %d'%n for n in (21,27,29,30,31,32,33,35,36,37,38,39,41,42,43)})
 SHORT.update({'who_hepb':'OMS 2026 (hepatitis B)','who_rub':'OMS 2026 (rubéola)','who_sar':'OMS 2026 (sarampión)','dipietrantonj2021':'Di Pietrantonj 2021 (Cochrane)','arbyn2018':'Arbyn 2018 (Cochrane)'})

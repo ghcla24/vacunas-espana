@@ -40,6 +40,7 @@ FT = {
  'bexsero': ('Bexsero', 'https://cima.aemps.es/cima/dochtml/ft/112812001/FT_112812001.html'),
  'rotarix': ('Rotarix', 'https://cima.aemps.es/cima/dochtml/ft/05330009/FT_05330009.html'),
  'priorix': ('Priorix', 'https://cima.aemps.es/cima/dochtml/ft/62314/FT_62314.html'),
+ 'mmrvaxpro': ('M-M-RVaxPro', 'https://cima.aemps.es/cima/dochtml/ft/06337011/FT_06337011.html'),
  'varivax': ('Varivax', 'https://cima.aemps.es/cima/dochtml/ft/65709/FT_65709.html'),
  'varilrix': ('Varilrix', 'https://cima.aemps.es/cima/dochtml/ft/61671/FT_61671.html'),
  'gardasil9': ('Gardasil 9', 'https://cima.aemps.es/cima/dochtml/ft/1151007002/FT_1151007002.html'),
@@ -66,12 +67,13 @@ def CV(texto, refs, deb=(), ing=()):
 ABIERTO = 0  # b=0: «o menos» (sin límite inferior conocido)
 
 RB_INTRO = [
- DT('En cada enfermedad verás lo que puede pasar si te contagias, cómo está en España, qué consigue la vacuna, sus riesgos graves conocidos, qué dicen las voces críticas y la valoración oficial. Cada cifra lleva su fuente y su fecha. Esta web no da un veredicto.', []),
- DT('Según el Comité Asesor de Vacunas de la AEP, la aprobación de cualquier vacuna está condicionada a que las agencias reguladoras (como la EMA o la FDA) comprueben los estudios y hagan «una evaluación final del cociente beneficio/riesgo». Esa evaluación es la valoración oficial de la que hablamos en cada ficha.', ['aep3']),
+ DT('En cada enfermedad verás lo que puede pasar si te contagias, cómo está en España, qué consigue la vacuna, sus riesgos graves conocidos, las críticas y lo que dicen los datos sobre ellas, y en qué edades la pone el calendario. Cada cifra lleva su fuente y su fecha. Esta web no da un veredicto.', []),
+ DT('Según el Comité Asesor de Vacunas de la AEP, una vacuna se autoriza cuando las agencias reguladoras (como la EMA o la FDA) revisan los estudios y hacen «una evaluación final del cociente beneficio/riesgo». Esos estudios los presenta el propio fabricante que pide la autorización. Aquí no reproducimos esa valoración oficial: ponemos los datos de un lado y de otro para que los compares tú.', ['aep3']),
+ DT('Para quien decida no vacunar, la pestaña «Si no vacunas» explica las señales de alarma de cada enfermedad y qué tratamientos funcionan.', []),
 ]
 RB_CAVEAT = 'Cómo leer el gráfico: el riesgo de la enfermedad es lo que puede pasar si te contagias; el de la vacuna es por dosis o por persona vacunada. No se pueden comparar directamente: falta la probabilidad de contagiarte, que depende de cuánto circule la enfermedad, de tu edad y de tu situación. La escala va de «1 de cada 1» (todos) a «1 de cada 10 millones»; cada marca es diez veces más rara que la anterior.'
 RB_GENERAL = [
- CV('Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Debates. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.', [], deb=['placebo', 'notificacion', 'causalidad', 'calendario', 'henryford', 'florida', 'simultaneas']),
+ CV('Hay críticas que afectan a todas las vacunas por igual: con qué se comparan en los ensayos, cuántos efectos adversos no se notifican, lo que aún no se sabe sobre algunos efectos, si se ha estudiado el calendario completo, el estudio de Henry Ford, el de Medicaid de Florida y poner varias vacunas el mismo día. Están explicadas en la pestaña Análisis crítico. Quién firma y quién paga cada estudio citado está en la pestaña Quién paga.', [], deb=['placebo', 'notificacion', 'causalidad', 'calendario', 'henryford', 'florida', 'simultaneas']),
 ]
 RB_CIERRE = 'La decisión depende de tu situación: coméntala con tu médico, enfermera o farmacéutico.'
 
@@ -98,6 +100,21 @@ TV_C = [
  C('vac', 10000000, ABIERTO, 'Encefalitis notificada tras Priorix (por dosis)', ['ft_priorix']),
 ]
 
+# Fuentes que usan la ficha del sarampión y los temas de Análisis crítico
+# (definidas aquí porque rb_data.py se ejecuta antes que critica_data.py).
+ref('navarro2002', 'Navarro García R (dir.), 2002. Análisis de la sanidad en España a lo largo del siglo XX. Instituto de Salud Carlos III, Fondo de Investigaciones Sanitarias (proyecto 99/0208). Leído completo. Incluye 33 tablas de mortalidad (datos del INE, 1900-1997) y 34 de morbilidad (casos de declaración obligatoria, 1940-1999), y una tabla de las vacunas puestas cada año de 1945 a 1990.', 'https://repositorioinstitucional.ceu.es/handle/10637/2177', 'Informe de investigación (financiado por el ISCIII)')
+ref('infosar', '«7 evidencias sobre el sarampión que no quieren que sepas». Infografía de 12 páginas en PDF, firmada por la cuenta @inma.fernandez.diaz, la web La voz de los padres y las cuentas @autismo_integral y @por_que_callar. Leída completa.', '', 'Infografía crítica con las vacunas')
+ref('sanidad_sar2026', 'Ministerio de Sanidad, Centro de Coordinación de Alertas y Emergencias Sanitarias. Evaluación de riesgo: aumento de casos y brotes de sarampión a nivel global. Restablecimiento de la circulación de sarampión en España. 2.ª actualización, 6 de abril de 2026. Leído completo.', 'https://www.sanidad.gob.es/areas/alertasEmergenciasSanitarias/alertasActuales/sarampionyrubeola/docs/20260406_Sarampion_ERR_v2.pdf', 'Organismo oficial (España)')
+ref('ine_censo2025', 'Instituto Nacional de Estadística. Censo Anual de Población 2025: 49.128.297 residentes en España a 1 de enero de 2025. Nota de prensa del 2 de diciembre de 2025.', 'https://www.ine.es/dyngs/Prensa/CensoVariables2025.htm', 'Organismo oficial (España)')
+ref('aep_cronosar', 'Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Sarampión (vacuna triple vírica): cronología de la vacunación en España, 1965-2024. Versión 6, mayo de 2024.', 'https://vacunasaep.org/sites/vacunasaep.org/files/sarampion-cronologia-vacunacion-espana-1965-2024-v6-may2024.pdf', 'Sociedad científica (España)')
+ref('iom2002', 'Institute of Medicine (EE. UU.), 2002. Immunization Safety Review: Multiple Immunizations and Immune Dysfunction. National Academies Press. doi:10.17226/10306. Su web bloquea el acceso automático: el contexto de la frase citada se ha comprobado en el resumen del informe y en resultados de búsqueda, no en el texto completo.', 'https://doi.org/10.17226/10306', 'Informe de un comité científico (EE. UU.)')
+ref('kubota2015', 'Kubota Y, Iso H, Tamakoshi A, 2015. Association of measles and mumps with cardiovascular disease: The Japan Collaborative Cohort (JACC) study. Atherosclerosis.', PM % '26122188', 'Estudio de cohortes (103.836 adultos, Japón)')
+ref('montella2006', 'Montella M y otros, 2006. Do childhood diseases affect NHL and HL risk? A case-control study from northern and southern Italy. Leuk Res.', PM % '16406019', 'Estudio de casos y controles (Italia)')
+ref('mina2015', 'Mina MJ y otros, 2015. Long-term measles-induced immunomodulation increases overall childhood infectious disease mortality. Science.', PM % '25954009', 'Análisis de datos de población (países ricos)')
+ref('mina2019', 'Mina MJ y otros, 2019. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. Science.', PM % '31672891', 'Estudio de laboratorio (77 niños no vacunados y macacos)')
+ref('greenwood2016', 'Greenwood KP y otros, 2016. A systematic review of human-to-human transmission of measles vaccine virus. Vaccine.', PM % '27083423', 'Revisión sistemática (773 artículos)')
+ref('roy2017', 'Roy F y otros, 2017. Rapid identification of measles virus vaccine genotype by real-time PCR. J Clin Microbiol.', PM % '27852670', 'Estudio de laboratorio (Canadá, EE. UU. y Alemania)')
+
 RB = []
 
 RB.append({'id': 'difteria', 'h': 'Difteria',
@@ -121,7 +138,7 @@ RB.append({'id': 'difteria', 'h': 'Difteria',
  'crit': [
   CV('Los libros críticos sostienen que la mortalidad por infecciones bajó sobre todo antes de las vacunas. «Tortugas hasta el final» reconoce que la difteria, la tosferina y el sarampión bajaron considerablemente gracias a las vacunas.', ['desv', 'tortugas'], deb=['historia'], ing=['aluminio']),
  ],
- 'of': [HEXA_OF],
+ 'cal': [HEXA_OF],
  'pend': ['Número de casos de difteria en España en los últimos años: el manual de la AEP remite a una tabla de la RENAVE (2014-2024) que no está en el texto.'],
 })
 
@@ -145,7 +162,7 @@ RB.append({'id': 'tetanos', 'h': 'Tétanos',
  'crit': [
   CV('No hemos encontrado críticas específicas al tétanos en los libros; aplican las generales y las del aluminio como adyuvante.', [], ing=['aluminio']),
  ],
- 'of': [HEXA_OF, DT('El calendario incluye además recuerdos a los 6 y 14 años y una dosis hacia los 65 años.', ['calendario'])],
+ 'cal': [HEXA_OF, DT('El calendario incluye además recuerdos a los 6 y 14 años y una dosis hacia los 65 años.', ['calendario'])],
  'pend': [],
 })
 
@@ -160,7 +177,7 @@ RB.append({'id': 'tosferina', 'h': 'Tosferina',
  'logra': [
   DT('La eficacia de las vacunas acelulares actuales se estima en el 85 % para los cuadros típicos y en el 71-78 % para las formas leves.', ['aep39']),
   DT('Vacunar a la embarazada reduce la hospitalización por tosferina en un 75-88 % en bebés menores de 2 meses (registro europeo PERTINENT). Un estudio español de 2020 halló una eficacia del 65 % frente a la enfermedad leve y del 71 % frente a la grave con hospitalización en menores de 3 meses.', ['aep39']),
-  DT('La protección de la vacuna acelular baja con los años: un metaanálisis calculó que la probabilidad de tosferina aumenta un 33 % por cada año desde la última dosis (ver Debates).', ['mcgirr2015']),
+  DT('La protección de la vacuna acelular baja con los años: un metaanálisis calculó que la probabilidad de tosferina aumenta un 33 % por cada año desde la última dosis (ver Análisis crítico).', ['mcgirr2015']),
  ],
  'riesgo': HEXA_R + [
   DT('En el embarazo se usa la dTpa. Una revisión sistemática de 22 estudios vio más fiebre y más diagnósticos de corioamnionitis (infección de las membranas) en las vacunadas, pero no más partos prematuros ni ingresos en cuidados intensivos neonatales; la calidad de la evidencia iba de moderada a muy baja.', ['vygen2020']),
@@ -172,7 +189,7 @@ RB.append({'id': 'tosferina', 'h': 'Tosferina',
  'crit': [
   CV('«Desvaneciendo ilusiones» sostiene que la inmunidad de la vacuna no es permanente y que hay brotes en niños bien vacunados. Los estudios médicos confirman que la protección de la vacuna acelular se pierde en pocos años; la discrepancia está en qué hacer.', ['desv', 'klein2012', 'mcgirr2015'], deb=['tosferina', 'historia']),
  ],
- 'of': [HEXA_OF, DT('El calendario 2026 incluye una dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28, y un recuerdo a los 6 años.', ['calendario'])],
+ 'cal': [HEXA_OF, DT('El calendario 2026 incluye una dosis de dTpa en cada embarazo, preferentemente en las semanas 27 o 28, y un recuerdo a los 6 años.', ['calendario'])],
  'pend': [],
 })
 
@@ -196,7 +213,7 @@ RB.append({'id': 'poliomielitis', 'h': 'Poliomielitis',
  'crit': [
   CV('«Desvaneciendo ilusiones» recuerda que el virus de mono SV40 contaminó vacunas de la polio fabricadas hace décadas en células de riñón de mono. La contaminación está reconocida; no se ha demostrado que causara enfermedad en personas.', ['desv', 'shah2007'], deb=['contaminacion', 'historia']),
  ],
- 'of': [HEXA_OF, DT('Y un recuerdo con DTPa/VPI a los 6 años.', ['calendario'])],
+ 'cal': [HEXA_OF, DT('Y un recuerdo con DTPa/VPI a los 6 años.', ['calendario'])],
  'pend': [],
 })
 
@@ -220,7 +237,7 @@ RB.append({'id': 'haemophilusB', 'h': 'Haemophilus influenzae tipo b (Hib)',
  'crit': [
   CV('No hemos encontrado críticas específicas al Hib en los libros; aplican las generales y las del aluminio como adyuvante.', [], ing=['aluminio']),
  ],
- 'of': [HEXA_OF],
+ 'cal': [HEXA_OF],
  'pend': ['Casos de Hib (solo tipo b) en niños españoles en 2024: el manual da el total de H. influenzae de todos los tipos.'],
 })
 
@@ -248,7 +265,7 @@ RB.append({'id': 'hepatitisB', 'h': 'Hepatitis B',
   CV('Aplican las críticas generales y las del aluminio como adyuvante.', [], ing=['aluminio']),
   CV('Un estudio de 2026 con datos de Medicaid de Florida asocia la vacuna de la hepatitis B combinada con la triple vírica con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.', ['mitteldorf2026'], deb=['florida']),
  ],
- 'of': [HEXA_OF],
+ 'cal': [HEXA_OF],
  'pend': [],
 })
 
@@ -272,7 +289,7 @@ RB.append({'id': 'enfNeumococicaInvasiva', 'h': 'Neumococo',
  'crit': [
   CV('Aplican las críticas generales, la de varias vacunas el mismo día (la fiebre aumenta al poner la hexavalente con Prevenar) y las del aluminio como adyuvante.', [], deb=['simultaneas'], ing=['aluminio']),
  ],
- 'of': [DT('El calendario común 2026 incluye la vacuna conjugada frente al neumococo a los 2, 4 y 11 meses.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye la vacuna conjugada frente al neumococo a los 2, 4 y 11 meses.', ['calendario'])],
  'pend': ['Mortalidad de la enfermedad neumocócica invasora en niños en España (letalidad «1 de cada X»): no la hemos encontrado en el manual de la AEP. Por eso el gráfico no tiene dato de la enfermedad.'],
 })
 
@@ -300,10 +317,10 @@ RB.append({'id': 'enfMeningococicaInvasiva', 'h': 'Meningococo (B, C, ACWY)',
  ],
  'crit': [
   CV('Aplican las críticas generales, en especial la de varias vacunas el mismo día: la fiebre aumenta al combinar el meningococo B con las demás.', [], deb=['simultaneas']),
+  CV('Su inclusión no se decidió por coste-efectividad: la Comisión de Salud Pública concluyó en 2022, en su análisis para España, que vacunar frente al meningococo B no era coste-efectivo al precio de la vacuna, y la recomendó por la gravedad de la enfermedad, la demanda social y la equidad.', ['aep30']),
  ],
- 'of': [
+ 'cal': [
   DT('El calendario común 2026 incluye el meningococo B a los 2, 4 y 12 meses, el C a los 4 y 12 meses y el ACWY a los 12 años.', ['calendario']),
-  DT('La Comisión de Salud Pública concluyó en 2022, en su análisis específico para España, que la vacunación frente al meningococo B no resultaba coste-efectiva al precio de la vacuna, pero recomendó incluirla por la gravedad y las secuelas de la enfermedad, la demanda social y la equidad.', ['aep30']),
  ],
  'pend': [],
 })
@@ -332,9 +349,8 @@ RB.append({'id': 'rotavirus', 'h': 'Rotavirus',
  'crit': [
   CV('«Tortugas hasta el final» critica que en el ensayo de Rotarix el «placebo» llevaba todos los componentes de la vacuna menos el virus. «Desvaneciendo ilusiones» recuerda que en 2009 se encontró un circovirus porcino en las dos vacunas del rotavirus; no se ha demostrado que cause enfermedad en personas.', ['tortugas', 'desv'], deb=['placebo', 'contaminacion']),
  ],
- 'of': [
+ 'cal': [
   DT('El calendario común 2026 incluye la vacuna del rotavirus, por boca, a partir de las 6 semanas de vida.', ['calendario']),
-  DT('Sobre el riesgo de invaginación, el manual de la AEP concluye que, si existiera, sería como mucho de un caso por 100.000 vacunados, «siendo el beneficio/riesgo claramente favorable para la vacunación».', ['aep3']),
  ],
  'pend': ['Muertes por rotavirus en España: no las hemos encontrado en el manual de la AEP. Por eso el gráfico no tiene dato de la enfermedad.'],
 })
@@ -343,32 +359,41 @@ RB.append({'id': 'sarampion', 'h': 'Sarampión',
  'enf': [
   DT('Una de cada 3.000 personas que enferman muere y una de cada 1.000 sufre una encefalitis, que puede dejar secuelas neurológicas. En 1 de cada 100.000 casos aparece años después una panencefalitis esclerosante subaguda, progresiva y mortal.', ['aep37']),
   DT('Las complicaciones son más frecuentes en menores de 5 años y en mayores de 30. El sarampión también debilita el sistema inmunitario.', ['who_sar']),
+  DT('Datos de España: en 1977, el año antes de que la vacuna entrara en el calendario, se declararon 129.337 casos y murieron 49 personas, 1 de cada 2.600 casos declarados. Como no se declaraban todos los casos, la proporción real era algo menor.', ['navarro2002']),
+  DT('El sarampión borra parte de las defensas: en 77 niños no vacunados, la infección eliminó entre el 11 y el 73 % de los anticuerpos que tenían contra otras infecciones. No ocurrió en bebés vacunados con la triple vírica.', ['mina2019']),
  ],
  'esp': [
-  DT('En septiembre de 2025 la OMS dejó de considerar a España libre de transmisión endémica del sarampión, por el repunte de casos de 2024, la bajada de coberturas y el aumento de casos importados. En 2024 hubo más de 200 casos, la mayoría importados.', ['aep37']),
+  DT('Casos confirmados en España: 14 en 2023, 229 en 2024 y 401 en 2025, es decir, 1 de cada 120.000 habitantes en 2025; y 86 hasta el 8 de marzo de 2026. De los casos de 2025, el 52 % tenía 30 años o más; el 59 % no estaba vacunado, el 8 % tenía una dosis y el 11,5 % dos, y del 21 % no constaba.', ['sanidad_sar2026', 'ine_censo2025']),
+  DT('El Ministerio de Sanidad considera bajo el riesgo de contagio para la población en general, gracias a la alta vacunación. Pero avisa de que es alto para una persona no inmune que está en contacto con un caso.', ['sanidad_sar2026']),
+  DT('En enero de 2026, el comité europeo de la OMS que verifica la eliminación concluyó, con los datos de 2024, que la transmisión del sarampión se había restablecido en España. El país tenía el certificado de eliminación desde 2016.', ['sanidad_sar2026']),
   DT('En el mundo se estiman 72.000 muertes por sarampión en 2025, sobre todo en menores de 5 años no vacunados o sin la pauta completa.', ['who_sar']),
  ],
  'logra': [
   DT('Revisión Cochrane de 2021: la efectividad para prevenir el sarampión es del 95 % con una dosis y del 96 % con dos (certeza moderada).', ['dipietrantonj2021']),
   DT('Para impedir la transmisión hace falta una cobertura completa igual o superior al 95 %.', ['aep37']),
  ],
- 'riesgo': TV_R,
+ 'riesgo': TV_R + [
+  DT('La propia vacuna puede causar una enfermedad parecida, aunque leve. Según su ficha oficial, la erupción (a veces de tipo sarampión) es frecuente: hasta 1 de cada 10 vacunados. En personas con las defensas muy bajas vacunadas por error, el virus de la vacuna ha causado encefalitis, neumonitis y muertes; por eso está contraindicada en ellas.', ['ft_mmrvaxpro']),
+  DT('El virus de la vacuna del sarampión no se contagia a otras personas: una revisión de 773 artículos no encontró ningún caso confirmado. En los brotes, algunos casos sospechosos resultan ser reacciones a una vacuna reciente, y los laboratorios tienen pruebas para distinguirlos.', ['greenwood2016', 'roy2017']),
+ ],
  'cmp': [
   C('enf', 1000, 1000, 'Encefalitis si enferma', ['aep37']),
   C('enf', 3000, 3000, 'Muerte si enferma', ['aep37']),
+  C('enf', 2600, 2600, 'Muerte por caso declarado en España en 1977', ['navarro2002']),
   C('enf', 100000, 100000, 'Panencefalitis esclerosante subaguda', ['aep37']),
- ] + TV_C,
+ ] + TV_C + [
+  C('vac', 10, 100, 'Erupción, a veces de tipo sarampión (por vacunado)', ['ft_mmrvaxpro']),
+ ],
  'crit': [
+  CV('La infografía «7 evidencias sobre el sarampión que no quieren que sepas» acierta en que las muertes habían caído más de un 99 % antes de la vacuna y en que la primera vacuna se retiró en 1969 por sus reacciones. Lo demás no lo demuestra. La comprobamos punto por punto.', ['infosar'], deb=['infosarampion']),
   CV('«Desvaneciendo ilusiones» sostiene que las madres vacunadas pasan menos anticuerpos a sus bebés. Está confirmado; los estudios concluyen que hay que proteger a los bebés vacunando a tiempo.', ['desv', 'leuridan2010'], deb=['sarampion']),
-  CV('«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Debates.', ['tortugas'], deb=['epidemiologia'], ing=['celulashumanas', 'gelatina']),
+  CV('«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Análisis crítico.', ['tortugas'], deb=['epidemiologia'], ing=['celulashumanas', 'gelatina']),
   CV('Un estudio de 2026 con datos de Medicaid de Florida asocia la triple vírica, sola o con la vacuna de la hepatitis B, con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.', ['mitteldorf2026'], deb=['florida']),
  ],
- 'of': [
+ 'cal': [
   DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario']),
-  DT('Los autores de la revisión Cochrane concluyen que la evidencia sobre seguridad y efectividad apoya su uso en vacunación masiva, y que hacen falta más datos sobre si la protección disminuye con el tiempo.', ['dipietrantonj2021']),
  ],
- 'pend': ['Casos de sarampión en España en 2025 y 2026: el manual no da la cifra; el Centro Nacional de Epidemiología no se ha consultado.',
-          'El manual de la AEP dice en otro párrafo que España mantiene el estatus de eliminación en 2026, lo que contradice el párrafo citado. Damos la fecha y la fuente de la pérdida del estatus.'],
+ 'pend': ['Muertes por sarampión en España en 2024 y 2025: el informe del Ministerio no las da.'],
 })
 
 RB.append({'id': 'rubeola', 'h': 'Rubeola',
@@ -391,7 +416,7 @@ RB.append({'id': 'rubeola', 'h': 'Rubeola',
  'crit': [
   CV('Aplican las críticas generales y las de los estudios sobre la triple vírica; algunos virus de la triple vírica se cultivan en células humanas (ver la ficha de cada vacuna).', [], deb=['epidemiologia'], ing=['celulashumanas']),
  ],
- 'of': [DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario'])],
  'pend': [],
 })
 
@@ -416,7 +441,7 @@ RB.append({'id': 'parotiditis', 'h': 'Paperas (parotiditis)',
  'crit': [
   CV('Aplican las críticas generales y las de los estudios sobre la triple vírica.', [], deb=['epidemiologia'], ing=['gelatina']),
  ],
- 'of': [DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario'])],
  'pend': [],
 })
 
@@ -444,7 +469,7 @@ RB.append({'id': 'varicela', 'h': 'Varicela',
  'crit': [
   CV('Aplican las críticas generales. El virus de la vacuna se cultiva en células humanas (MRC-5) y algunas presentaciones llevan gelatina.', [], ing=['celulashumanas', 'gelatina']),
  ],
- 'of': [DT('El calendario común 2026 incluye la varicela a los 15 meses y a los 3-4 años, y a los 12 años en quien no la pasó ni se vacunó.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye la varicela a los 15 meses y a los 3-4 años, y a los 12 años en quien no la pasó ni se vacunó.', ['calendario'])],
  'pend': [],
 })
 
@@ -471,7 +496,7 @@ RB.append({'id': 'vph', 'h': 'Virus del papiloma humano (VPH)',
  'crit': [
   CV('Hay revisiones que discuten si el aluminio de estas vacunas tiene que ver con algunos síntomas notificados; lo explicamos en la ficha del aluminio.', [], ing=['aluminio']),
  ],
- 'of': [DT('El calendario común 2026 incluye una dosis a los 12 años, para chicos y chicas, y rescate hasta los 18 años.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye una dosis a los 12 años, para chicos y chicas, y rescate hasta los 18 años.', ['calendario'])],
  'pend': ['Riesgo de cáncer por persona infectada («1 de cada X»): no lo hemos encontrado en las fuentes consultadas; por eso esta ficha usa la comparación de los ensayos en lugar del gráfico.'],
 })
 
@@ -498,7 +523,7 @@ RB.append({'id': 'vrs', 'h': 'Virus respiratorio sincitial (VRS) en bebés',
  'crit': [
   CV('Aplican las críticas generales sobre los ensayos y la farmacovigilancia.', [], deb=['placebo', 'notificacion']),
  ],
- 'of': [DT('El calendario común 2026 incluye una dosis del anticuerpo a los nacidos entre el 1 de abril y el 31 de marzo del año siguiente, en menores de 6 meses, antes y durante la temporada de VRS.', ['calendario'])],
+ 'cal': [DT('El calendario común 2026 incluye una dosis del anticuerpo a los nacidos entre el 1 de abril y el 31 de marzo del año siguiente, en menores de 6 meses, antes y durante la temporada de VRS.', ['calendario'])],
  'pend': ['El dato de hospitalización es para todos los bebés en su primer año, no solo para los que se infectan.'],
 })
 
