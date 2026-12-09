@@ -34,7 +34,7 @@ No se reproducen las valoraciones oficiales ni las de los fabricantes. Todo lo d
   - cómo notificar una reacción en notificaram.es;
   - enlaces a la enfermedad y a «Si no vacunas».
 - **Ingredientes**: lo que dicen las fichas técnicas y, en el recuadro morado, la investigación sobre sus riesgos.
-- **Análisis crítico**: 20 temas. Cada tema comprueba las afirmaciones en su fuente original. Los temas:
+- **Análisis crítico**: 21 temas. Cada tema comprueba las afirmaciones en su fuente original. Los temas:
   - el vídeo «Desmitificando la eficacia de las vacunas», revisado gráfico a gráfico y comprobado con las tablas del informe del Instituto de Salud Carlos III en que se basa. Incluye un gráfico interactivo de muertes frente a casos declarados (sarampión, difteria, polio, tétanos y tosferina) con sus datos en tabla;
   - quién responde de los daños en España y EE. UU.;
   - efectos no notificados;
@@ -50,6 +50,7 @@ No se reproducen las valoraciones oficiales ni las de los fabricantes. Todo lo d
   - el VPH;
   - la tosferina;
   - el sarampión;
+  - la infografía «7 evidencias sobre el sarampión que no quieren que sepas», comprobada punto por punto;
   - críticas a estudios de seguridad;
   - la historia del descenso de las infecciones;
   - la contaminación de vacunas.

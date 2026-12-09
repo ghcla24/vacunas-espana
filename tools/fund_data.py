@@ -146,7 +146,7 @@ F('fda', 'of', 'FDA, agencia del medicamento de EE. UU.', 'Gobierno de EE. UU.',
 F('min_tio', 'of', 'Ministerio de Sanidad de España.', 'Gobierno de España.', 'No aplica.')
 F('calendario', 'of', 'Ministerio de Sanidad de España.', 'Gobierno de España.', 'No aplica.')
 F('fichas', 'of', 'Fichas técnicas aprobadas y publicadas por la AEMPS en CIMA.', 'Cada ficha corresponde a un titular (laboratorio): ver cada vacuna.', 'No aplica.')
-_FT_TIT = {'hexyon': 'Sanofi Winthrop Industrie', 'infanrixhexa': 'GlaxoSmithKline Biologicals', 'vaxelis': 'MCM Vaccine B.V.', 'prevenar20': 'Pfizer Europe MA EEIG', 'bexsero': 'GlaxoSmithKline Vaccines S.r.l.', 'rotarix': 'GlaxoSmithKline Biologicals', 'priorix': 'GlaxoSmithKline S.A.', 'varivax': 'Schering Plough S.A.', 'varilrix': 'GlaxoSmithKline S.A.', 'gardasil9': 'Merck Sharp & Dohme B.V.', 'beyfortus': 'Sanofi Winthrop Industrie', 'engerixjunior': 'GlaxoSmithKline S.A.'}
+_FT_TIT = {'mmrvaxpro': 'Merck Sharp & Dohme B.V.', 'hexyon': 'Sanofi Winthrop Industrie', 'infanrixhexa': 'GlaxoSmithKline Biologicals', 'vaxelis': 'MCM Vaccine B.V.', 'prevenar20': 'Pfizer Europe MA EEIG', 'bexsero': 'GlaxoSmithKline Vaccines S.r.l.', 'rotarix': 'GlaxoSmithKline Biologicals', 'priorix': 'GlaxoSmithKline S.A.', 'varivax': 'Schering Plough S.A.', 'varilrix': 'GlaxoSmithKline S.A.', 'gardasil9': 'Merck Sharp & Dohme B.V.', 'beyfortus': 'Sanofi Winthrop Industrie', 'engerixjunior': 'GlaxoSmithKline S.A.'}
 for _k, _t in _FT_TIT.items():
     F('ft_' + _k, 'of', 'Ficha técnica publicada por la AEMPS en CIMA.', 'Titular de la autorización (según CIMA): ' + _t + '.', 'No aplica.')
 for _i in ['aep1', 'aep3'] + ['aep%d' % n for n in (21, 27, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 41, 42, 43)]:

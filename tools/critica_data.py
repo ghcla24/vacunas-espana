@@ -10,7 +10,6 @@ WHOES = 'https://www.who.int/es/news-room/fact-sheets/detail/%s'
 ref('perfiles', 'Children\'s Health Defense, 2022. Profiles of the Vaccine-Injured: A Lifetime Price to Pay. Skyhorse Publishing. Prólogo de Robert F. Kennedy Jr. Leído completo.', '', 'Libro crítico con las vacunas')
 ref('unvax', 'Thompson J, Camp E (con Boice J), 2017. The Unvaccinated Child: A Treatment Guide for Parents and Caregivers. Vital Health Publishing. Leído completo.', '', 'Libro de naturopatía (tratar en casa a niños sin vacunar)')
 ref('video', 'Vídeo «Análisis de la Sanidad en España a lo largo del Siglo XX. Desmitificando la eficacia de las Vacunas», canal «Rebelión en la granja», 9 min 55 s. Transcrito completo y revisado fotograma a fotograma.', '', 'Vídeo crítico con las vacunas')
-ref('navarro2002', 'Navarro García R (dir.), 2002. Análisis de la sanidad en España a lo largo del siglo XX. Instituto de Salud Carlos III, Fondo de Investigaciones Sanitarias (proyecto 99/0208). Leído completo. Incluye 33 tablas de mortalidad (datos del INE, 1900-1997) y 34 de morbilidad (casos de declaración obligatoria, 1940-1999), y una tabla de las vacunas puestas cada año de 1945 a 1990.', 'https://repositorioinstitucional.ceu.es/handle/10637/2177', 'Informe de investigación (financiado por el ISCIII)')
 
 # --- España: datos, leyes y tribunales ---
 ref('najera2013', 'Nájera Morrondo R, 2013. La última fase. La eliminación. Rev Esp Salud Pública 87(5) (número dedicado a la polio en España). Serie anual de casos de 1931 a 2012.', '', 'Artículo de historia de la salud pública (España)')
@@ -81,6 +80,9 @@ ref('who_diarrea', 'Organización Mundial de la Salud. Enfermedades diarreicas. 
 ref('who_fa', 'Organización Mundial de la Salud. Fiebre amarilla. Nota descriptiva (consultada el 9/12/2026).', WHOES % 'yellow-fever', 'Organismo internacional (OMS)')
 ref('medhist_viruela', '«A tissue of the most flagrant anomalies»: smallpox vaccination and the centralization of sanitary administration in nineteenth-century London. Medical History (Cambridge University Press). Calcula, con los informes del Registrar-General, que la viruela causó el 4,2 % de todas las muertes de Inglaterra y Gales en 1871-1872.', 'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C7D40EB6DAADE0E3B66FAC394DB39974/S0025727300062694a.pdf/a-tissue-of-the-most-flagrant-anomalies-smallpox-vaccination-and-the-centralization-of-sanitary-administration-in-nineteenth-century-london.pdf', 'Artículo de historia de la medicina')
 
+# --- infografía del sarampión (añadida el 9/12/2026): sus fuentes están en rb_data.py ---
+R['ft_mmrvaxpro']['c'] = 'Ficha técnica de M-M-RVaxPro, secciones 4.3 (contraindicaciones), 4.4 (advertencias, transmisión) y 4.8 (reacciones adversas). CIMA, AEMPS. Consultada el 9/12/2026.'
+
 CRIT_SHORT = {
  'perfiles': 'Profiles of the Vaccine-Injured', 'unvax': 'The Unvaccinated Child', 'video': 'Vídeo «Desmitificando…»',
  'navarro2002': 'ISCIII 2002 (Navarro)', 'najera2013': 'Nájera 2013',
@@ -94,6 +96,8 @@ CRIT_SHORT = {
  'who_tet': 'OMS (tétanos)', 'who_polio': 'OMS (polio)', 'who_menin': 'OMS (meningitis)', 'who_diarrea': 'OMS (diarreas)',
  'who_fa': 'OMS (fiebre amarilla)', 'medhist_viruela': 'Medical History (viruela)', 'jorgensen2018': 'Jørgensen 2018',
  'jorgensen2020': 'Jørgensen 2020', 'schonberger2013': 'Schönberger 2013',
+ 'infosar': 'Infografía «7 evidencias»', 'sanidad_sar2026': 'Ministerio de Sanidad 2026 (sarampión)', 'ine_censo2025': 'INE, censo 2025',
+ 'aep_cronosar': 'AEP, cronología del sarampión', 'iom2002': 'IOM 2002',
 }
 
 # --- quién firma y quién paga (mismo criterio que fund_data.py) ---
@@ -104,6 +108,17 @@ F('video', 'crit', 'Canal «Rebelión en la granja». El vídeo no dice quién l
 F('navarro2002', 'ag', 'Equipo dirigido por R. Navarro García, médico de Sanidad Nacional.', 'Fondo de Investigaciones Sanitarias del Instituto de Salud Carlos III (proyecto 99/0208).', 'No consta.')
 F('najera2013', 'nd', 'Rafael Nájera Morrondo, en un número de la Revista Española de Salud Pública (Ministerio de Sanidad) dedicado a la polio.', 'No consta.', 'No consta.')
 F('dominguez2024', 'ag', 'Universidad de Barcelona, CIBERESP e Instituto de Salud Carlos III.', 'Programa PREVICET del CIBERESP (Instituto de Salud Carlos III).', 'Los autores declaran no tener conflictos de interés.')
+F('infosar', 'crit', 'La cuenta @inma.fernandez.diaz (junto a los libros «El libro negro de las vacunas» y «Vacunas y autismo»), la web La voz de los padres y las cuentas @autismo_integral y @por_que_callar (junto al libro «Entender duele»).', 'No consta.', 'Promociona varios libros críticos con las vacunas.')
+F('sanidad_sar2026', 'of', 'Ministerio de Sanidad (Centro de Coordinación de Alertas y Emergencias Sanitarias), con datos del Centro Nacional de Epidemiología (ISCIII).', 'No aplica.', 'No aplica.')
+F('ine_censo2025', 'of', 'Instituto Nacional de Estadística.', 'No aplica.', 'No aplica.')
+F('aep_cronosar', 'soc', 'Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP), sociedad científica.', 'No consta en el documento.', 'Pendiente: la página de declaraciones de conflictos del CAV-AEP no se pudo abrir.')
+F('iom2002', 'of', 'Instituto de Medicina de EE. UU. (National Academies).', 'No se pudo abrir el informe completo (pendiente).', 'Pendiente.')
+F('kubota2015', 'nd', 'Universidades de Osaka y Hokkaido (Japón).')
+F('montella2006', 'nd', 'Istituto Nazionale Tumori Fondazione G. Pascale (Nápoles) y otros centros de Italia.')
+F('mina2015', 'nd', 'Universidad de Princeton (EE. UU.), Institutos Nacionales de Salud de EE. UU. y Erasmus MC (Países Bajos).')
+F('mina2019', 'mix', 'Harvard Medical School y Brigham and Women\'s Hospital (EE. UU.), Erasmus MC (Países Bajos) y otros centros.', None, 'Dos autores son empleados de Genentech; el autor principal ha sido miembro de un comité asesor de Sanofi sobre tratamientos del VRS, y otra autora, del comité asesor de vacunas de GlaxoSmithKline.')
+F('greenwood2016', 'nd', 'Universidad de Queensland y Queensland Health (Australia).')
+F('roy2017', 'ag', 'Agencia de Salud Pública de Canadá, CDC (EE. UU.) e Instituto Robert Koch (Alemania).')
 F('choo1989', 'nd', 'Chiron Corporation (empresa biotecnológica de EE. UU.) y un investigador de los CDC.', 'PubMed la marca como financiada por una entidad privada o por un gobierno que no es el de EE. UU., sin decir cuál.', NOC)
 for _i, _q in (('boe_ddt1991', 'Gobierno de España (BOE).'), ('ley3_1986', 'Cortes Generales (BOE).'),
                ('granada2010', 'Juzgado de lo Contencioso-Administrativo n.º 5 de Granada.'), ('sts61_2026', 'Tribunal Supremo y Consejo General del Poder Judicial.'),
@@ -298,8 +313,43 @@ for _d in DEB:
          DT('En el brote de 2023-2024 en España hubo 13 muertes: 6 bebés de menos de 4 meses y 7 adultos de más de 70 años.', ['renave_tos2024']),
         ])
 
+DEB.append({
+ 'id': 'infosarampion',
+ 'h': 'Infografía «7 evidencias sobre el sarampión que no quieren que sepas»',
+ 'q': '¿Se sostienen sus siete puntos? Los comprobamos uno a uno, con los datos de España.',
+ 'libroLab': 'Lo que dice la infografía',
+ 'libro': [
+  DT('1. La mortalidad por sarampión había bajado más de un 99 % antes de la vacuna, que en España empezó en 1978. Lo muestra con un gráfico de España, hecho con datos del estudio del Instituto de Salud Carlos III, y con gráficos de otros diez países y ciudades.', ['infosar']),
+  DT('2. Los estudios que dicen que las vacunas han salvado millones de vidas usan modelos y datos manipulados. Cita al Instituto de Medicina de EE. UU.: «El nº de infecciones prevenidas por la inmunización es en realidad bastante pequeño comparado con otras intervenciones higiénicas como el agua potable, alimentación, condiciones de vida».', ['infosar']),
+  DT('3. La primera vacuna del sarampión se autorizó en España en 1965 y se retiró en 1969 por reacciones adversas graves, entre ellas encefalitis. La de 1975 entró en el calendario en 1978, pero se aceptó poco: ese año la cobertura no pasó del 4 %.', ['infosar']),
+  DT('4. La vacuna se fabrica con células de fetos abortados (WI-38 y MRC-5) «y otros tóxicos». Enumera los ingredientes de ProQuad (sarampión, rubeola, paperas y varicela).', ['infosar']),
+  DT('5. Cita a la doctora Theresa Deisher: el ADN fetal de las vacunas podría integrarse en el ADN del niño («mutagénesis insercional») o causar enfermedades autoinmunes. Muestra dos gráficos que relacionan el autismo con la triple vírica y la varicela, y remite a los testimonios de padres de los documentales «Vaxxed».', ['infosar']),
+  DT('6. Pasar el sarampión protege de otras enfermedades: cita un estudio japonés (menos muertes cardiovasculares) y uno italiano (menos linfomas).', ['infosar']),
+  DT('7. Se han exagerado sus peligros: en 1977, el año antes de la vacuna, murieron de sarampión 49 personas en España, frente a 1.004 por accidentes de tráfico, 2.994 por atragantamiento o 113.662 por tumores en 2021.', ['infosar']),
+ ],
+ 'comp': [
+  DT('1. Las muertes, cierto. Según el estudio del Instituto de Salud Carlos III, en 1901 murieron de sarampión 18.463 personas y en 1977, 49: un 99,7 % menos, antes de la vacuna. Pero la infografía solo enseña las muertes. Los casos declarados no bajaron: entre 93.000 y 182.000 al año en los años setenta, y 220.096 todavía en 1986. Bajaron cuando subió la vacunación, que llegó al 80 % en 1985 y pasó del 90 % en 1993: 21.650 casos en 1990 y 244 en 1999. El gráfico del tema del vídeo muestra las dos líneas.', ['navarro2002', 'aep_cronosar']),
+  DT('Los gráficos de otros países no los hemos comprobado uno a uno. Un estudio clásico de EE. UU. muestra lo mismo para las muertes: bajaron mucho antes de la vacuna. Pero tampoco esos gráficos enseñan los casos.', ['mckinlay1977']),
+  DT('2. La frase existe: está en un informe de 2002 del Instituto de Medicina sobre la aplicación de varias vacunas y las defensas. Pero el contexto es otro. El comité discutía la «hipótesis de la higiene», es decir, si al evitar infecciones las vacunas podían aumentar las alergias o las enfermedades autoinmunes. Dice que las vacunas evitan pocas infecciones comparadas con todas las que evitan el agua potable o la alimentación; no habla de cuántos casos o muertes de sarampión evita la vacuna. El mismo informe concluye que las pruebas favorecen rechazar que varias vacunas aumenten el riesgo de infecciones o de diabetes tipo 1. Sobre los «datos manipulados», la infografía no dice qué estudio ni qué dato: remite a un libro.', ['iom2002']),
+  DT('3. En lo esencial, cierto. Según el Comité Asesor de Vacunas de la AEP, en 1965 se autorizó una vacuna de la cepa Beckenham 31; en 1968 se usó en una campaña en 11 provincias con niños de 9 a 24 meses, y en 1969 se suspendió «por su reactogenicidad», es decir, por las reacciones que causaba. La que entró en el calendario en 1978, a los 9 meses, era otra, de la cepa Schwarz.', ['aep_cronosar']),
+  DT('4. Que se fabrican con esas células, cierto. Según las fichas oficiales, el virus de la rubeola de M-M-RVaxPro y ProQuad se produce en células WI-38; el de la varicela de ProQuad y el de la rubeola de Priorix, en células MRC-5. Son líneas celulares de dos fetos abortados en los años sesenta. La lista de ingredientes coincide con la ficha de ProQuad. Pero que sean «tóxicos» no está demostrado: son sales, azúcares, gelatina, un antibiótico en trazas y líquidos de cultivo. Los riesgos conocidos son las alergias, sobre todo a la gelatina y a la neomicina.', ['fichas', 'kelso1993']),
+  DT('5. El estudio de Deisher existe (2015). Midió en un vial de la vacuna de la rubeola de MSD unos 142 nanogramos de ADN de cadena sencilla y 35 de doble cadena, en fragmentos de unos 215 pares de bases, y vio que unas células de laboratorio lo absorbían. No demostró que ese ADN se integre en el de ningún niño vacunado: la mutagénesis insercional y la autoinmunidad son hipótesis. Sus gráficos del autismo son ecológicos: comparan medias de países por año de nacimiento, no niños concretos. Un estudio que siguió uno a uno a 657.461 niños daneses no encontró más autismo en los vacunados con triple vírica. Los testimonios de «Vaxxed» son relatos de casos: no permiten saber si el autismo habría aparecido igual sin la vacuna.', ['deisher2015', 'hviid2019']),
+  DT('6. Los dos estudios existen y dicen eso. En Japón, entre 103.836 adultos de 40 a 79 años, quienes recordaban haber pasado el sarampión y las paperas murieron menos de enfermedades cardiovasculares: entre un 17 y un 20 % menos. En Italia, los enfermos de linfoma habían pasado el sarampión con menos frecuencia que los demás. Los dos son observacionales y se basan en lo que cada persona recordaba de su infancia. Los autores italianos dicen que el efecto puede deberse a «alguna otra exposición temprana».', ['kubota2015', 'montella2006']),
+  DT('Lo que no cuenta la infografía: el sarampión también debilita las defensas. En 77 niños no vacunados, la infección borró entre el 11 y el 73 % de los anticuerpos que tenían contra otras infecciones; no pasó en bebés vacunados con la triple vírica. Y en los países ricos, las muertes por otras infecciones subían y bajaban con los casos de sarampión de los dos o tres años anteriores.', ['mina2019', 'mina2015']),
+  DT('7. La cifra de 1977 es correcta: 49 muertes. Pero ese año se declararon 129.337 casos, así que murió 1 de cada 2.600 casos declarados. Comparar ese total con las muertes de cáncer o de tráfico de 2021 mezcla cosas distintas. Para decidir importan el riesgo de quien se contagia y lo probable que es contagiarse, no el total de muertes del país.', ['navarro2002']),
+ ],
+ 'otros': [
+  DT('La propia vacuna puede causar una enfermedad parecida, aunque leve. Según su ficha oficial, la erupción (a veces de tipo sarampión) es frecuente: hasta 1 de cada 10 vacunados. En personas con las defensas muy bajas vacunadas por error, el virus de la vacuna ha causado encefalitis, neumonitis y muertes; por eso está contraindicada en ellas.', ['ft_mmrvaxpro']),
+  DT('Ese virus de la vacuna no se contagia: una revisión de 773 artículos no encontró ningún caso confirmado de transmisión de un vacunado a otra persona. En los brotes, algunos casos sospechosos resultan ser reacciones a una vacuna reciente, y los laboratorios tienen pruebas para distinguirlos.', ['greenwood2016', 'roy2017']),
+  DT('Hoy el riesgo de contagio en España es bajo: 401 casos confirmados en 2025 en un país de 49,1 millones de habitantes, 1 de cada 120.000. El Ministerio lo atribuye a la alta vacunación y avisa de que, para una persona no inmune en contacto con un caso, el riesgo es alto. De los casos de 2025, el 59 % no estaba vacunado, el 8 % tenía una dosis y el 11,5 % dos; del 21 % no constaba.', ['sanidad_sar2026', 'ine_censo2025']),
+ ],
+ 'balance': 'La infografía acierta en tres cosas: las muertes por sarampión habían caído más de un 99 % antes de la vacuna; la primera vacuna se retiró en 1969 por sus reacciones; y varias vacunas se fabrican con líneas celulares de dos fetos abortados. También es cierto que la vacuna puede dar una erupción parecida al sarampión y que es peligrosa para quien tiene las defensas muy bajas. Lo demás no lo demuestra. Enseña las muertes pero no los casos, que siguieron por encima de los 100.000 al año casi todos los años hasta 1986. La cita del Instituto de Medicina está sacada de su contexto. El gráfico del autismo es una correlación entre países que el seguimiento de 657.461 niños no confirma. Y los estudios de «protección» son observacionales, mientras que otros muestran que el sarampión borra parte de las defensas.',
+ 'pend': ['No hemos podido leer el artículo de 1999 de la Revista Española de Salud Pública que cita la infografía, porque su web bloquea el acceso automático. Quedan sin comprobar los casos de encefalitis de la vacuna de 1965 y la cobertura del 4 % en 1978.',
+          'Tampoco hemos leído el libro «Entender duele», al que remite el punto 2, ni comprobado las cifras de causas de muerte de 2021 del punto 7.'],
+})
+
 ORDEN_DEB = ['video', 'responsabilidad', 'notificacion', 'retiradas', 'placebo', 'causalidad', 'calendario', 'perfiles', 'covid',
-             'henryford', 'florida', 'aluminiodk', 'simultaneas', 'gripemayores', 'vph', 'tosferina', 'sarampion',
+             'henryford', 'florida', 'aluminiodk', 'simultaneas', 'gripemayores', 'vph', 'tosferina', 'sarampion', 'infosarampion',
              'epidemiologia', 'historia', 'contaminacion']
 assert sorted(ORDEN_DEB) == sorted(d['id'] for d in DEB), sorted(d['id'] for d in DEB)
 DEB.sort(key=lambda d: ORDEN_DEB.index(d['id']))

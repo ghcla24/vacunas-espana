@@ -40,6 +40,7 @@ FT = {
  'bexsero': ('Bexsero', 'https://cima.aemps.es/cima/dochtml/ft/112812001/FT_112812001.html'),
  'rotarix': ('Rotarix', 'https://cima.aemps.es/cima/dochtml/ft/05330009/FT_05330009.html'),
  'priorix': ('Priorix', 'https://cima.aemps.es/cima/dochtml/ft/62314/FT_62314.html'),
+ 'mmrvaxpro': ('M-M-RVaxPro', 'https://cima.aemps.es/cima/dochtml/ft/06337011/FT_06337011.html'),
  'varivax': ('Varivax', 'https://cima.aemps.es/cima/dochtml/ft/65709/FT_65709.html'),
  'varilrix': ('Varilrix', 'https://cima.aemps.es/cima/dochtml/ft/61671/FT_61671.html'),
  'gardasil9': ('Gardasil 9', 'https://cima.aemps.es/cima/dochtml/ft/1151007002/FT_1151007002.html'),
@@ -98,6 +99,21 @@ TV_C = [
  C('vac', 40000, 40000, 'Bajada de plaquetas (PTI) por la triple vírica (por dosis)', ['dipietrantonj2021']),
  C('vac', 10000000, ABIERTO, 'Encefalitis notificada tras Priorix (por dosis)', ['ft_priorix']),
 ]
+
+# Fuentes que usan la ficha del sarampión y los temas de Análisis crítico
+# (definidas aquí porque rb_data.py se ejecuta antes que critica_data.py).
+ref('navarro2002', 'Navarro García R (dir.), 2002. Análisis de la sanidad en España a lo largo del siglo XX. Instituto de Salud Carlos III, Fondo de Investigaciones Sanitarias (proyecto 99/0208). Leído completo. Incluye 33 tablas de mortalidad (datos del INE, 1900-1997) y 34 de morbilidad (casos de declaración obligatoria, 1940-1999), y una tabla de las vacunas puestas cada año de 1945 a 1990.', 'https://repositorioinstitucional.ceu.es/handle/10637/2177', 'Informe de investigación (financiado por el ISCIII)')
+ref('infosar', '«7 evidencias sobre el sarampión que no quieren que sepas». Infografía de 12 páginas en PDF, firmada por la cuenta @inma.fernandez.diaz, la web La voz de los padres y las cuentas @autismo_integral y @por_que_callar. Leída completa.', '', 'Infografía crítica con las vacunas')
+ref('sanidad_sar2026', 'Ministerio de Sanidad, Centro de Coordinación de Alertas y Emergencias Sanitarias. Evaluación de riesgo: aumento de casos y brotes de sarampión a nivel global. Restablecimiento de la circulación de sarampión en España. 2.ª actualización, 6 de abril de 2026. Leído completo.', 'https://www.sanidad.gob.es/areas/alertasEmergenciasSanitarias/alertasActuales/sarampionyrubeola/docs/20260406_Sarampion_ERR_v2.pdf', 'Organismo oficial (España)')
+ref('ine_censo2025', 'Instituto Nacional de Estadística. Censo Anual de Población 2025: 49.128.297 residentes en España a 1 de enero de 2025. Nota de prensa del 2 de diciembre de 2025.', 'https://www.ine.es/dyngs/Prensa/CensoVariables2025.htm', 'Organismo oficial (España)')
+ref('aep_cronosar', 'Comité Asesor de Vacunas e Inmunizaciones (CAV-AEP). Sarampión (vacuna triple vírica): cronología de la vacunación en España, 1965-2024. Versión 6, mayo de 2024.', 'https://vacunasaep.org/sites/vacunasaep.org/files/sarampion-cronologia-vacunacion-espana-1965-2024-v6-may2024.pdf', 'Sociedad científica (España)')
+ref('iom2002', 'Institute of Medicine (EE. UU.), 2002. Immunization Safety Review: Multiple Immunizations and Immune Dysfunction. National Academies Press. doi:10.17226/10306. Su web bloquea el acceso automático: el contexto de la frase citada se ha comprobado en el resumen del informe y en resultados de búsqueda, no en el texto completo.', 'https://doi.org/10.17226/10306', 'Informe de un comité científico (EE. UU.)')
+ref('kubota2015', 'Kubota Y, Iso H, Tamakoshi A, 2015. Association of measles and mumps with cardiovascular disease: The Japan Collaborative Cohort (JACC) study. Atherosclerosis.', PM % '26122188', 'Estudio de cohortes (103.836 adultos, Japón)')
+ref('montella2006', 'Montella M y otros, 2006. Do childhood diseases affect NHL and HL risk? A case-control study from northern and southern Italy. Leuk Res.', PM % '16406019', 'Estudio de casos y controles (Italia)')
+ref('mina2015', 'Mina MJ y otros, 2015. Long-term measles-induced immunomodulation increases overall childhood infectious disease mortality. Science.', PM % '25954009', 'Análisis de datos de población (países ricos)')
+ref('mina2019', 'Mina MJ y otros, 2019. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. Science.', PM % '31672891', 'Estudio de laboratorio (77 niños no vacunados y macacos)')
+ref('greenwood2016', 'Greenwood KP y otros, 2016. A systematic review of human-to-human transmission of measles vaccine virus. Vaccine.', PM % '27083423', 'Revisión sistemática (773 artículos)')
+ref('roy2017', 'Roy F y otros, 2017. Rapid identification of measles virus vaccine genotype by real-time PCR. J Clin Microbiol.', PM % '27852670', 'Estudio de laboratorio (Canadá, EE. UU. y Alemania)')
 
 RB = []
 
@@ -343,22 +359,33 @@ RB.append({'id': 'sarampion', 'h': 'Sarampión',
  'enf': [
   DT('Una de cada 3.000 personas que enferman muere y una de cada 1.000 sufre una encefalitis, que puede dejar secuelas neurológicas. En 1 de cada 100.000 casos aparece años después una panencefalitis esclerosante subaguda, progresiva y mortal.', ['aep37']),
   DT('Las complicaciones son más frecuentes en menores de 5 años y en mayores de 30. El sarampión también debilita el sistema inmunitario.', ['who_sar']),
+  DT('Datos de España: en 1977, el año antes de que la vacuna entrara en el calendario, se declararon 129.337 casos y murieron 49 personas, 1 de cada 2.600 casos declarados. Como no se declaraban todos los casos, la proporción real era algo menor.', ['navarro2002']),
+  DT('El sarampión borra parte de las defensas: en 77 niños no vacunados, la infección eliminó entre el 11 y el 73 % de los anticuerpos que tenían contra otras infecciones. No ocurrió en bebés vacunados con la triple vírica.', ['mina2019']),
  ],
  'esp': [
-  DT('En septiembre de 2025 la OMS dejó de considerar a España libre de transmisión endémica del sarampión, por el repunte de casos de 2024, la bajada de coberturas y el aumento de casos importados. En 2024 hubo más de 200 casos, la mayoría importados.', ['aep37']),
+  DT('Casos confirmados en España: 14 en 2023, 229 en 2024 y 401 en 2025, es decir, 1 de cada 120.000 habitantes en 2025; y 86 hasta el 8 de marzo de 2026. De los casos de 2025, el 52 % tenía 30 años o más; el 59 % no estaba vacunado, el 8 % tenía una dosis y el 11,5 % dos, y del 21 % no constaba.', ['sanidad_sar2026', 'ine_censo2025']),
+  DT('El Ministerio de Sanidad considera bajo el riesgo de contagio para la población en general, gracias a la alta vacunación. Pero avisa de que es alto para una persona no inmune que está en contacto con un caso.', ['sanidad_sar2026']),
+  DT('En enero de 2026, el comité europeo de la OMS que verifica la eliminación concluyó, con los datos de 2024, que la transmisión del sarampión se había restablecido en España. El país tenía el certificado de eliminación desde 2016.', ['sanidad_sar2026']),
   DT('En el mundo se estiman 72.000 muertes por sarampión en 2025, sobre todo en menores de 5 años no vacunados o sin la pauta completa.', ['who_sar']),
  ],
  'logra': [
   DT('Revisión Cochrane de 2021: la efectividad para prevenir el sarampión es del 95 % con una dosis y del 96 % con dos (certeza moderada).', ['dipietrantonj2021']),
   DT('Para impedir la transmisión hace falta una cobertura completa igual o superior al 95 %.', ['aep37']),
  ],
- 'riesgo': TV_R,
+ 'riesgo': TV_R + [
+  DT('La propia vacuna puede causar una enfermedad parecida, aunque leve. Según su ficha oficial, la erupción (a veces de tipo sarampión) es frecuente: hasta 1 de cada 10 vacunados. En personas con las defensas muy bajas vacunadas por error, el virus de la vacuna ha causado encefalitis, neumonitis y muertes; por eso está contraindicada en ellas.', ['ft_mmrvaxpro']),
+  DT('El virus de la vacuna del sarampión no se contagia a otras personas: una revisión de 773 artículos no encontró ningún caso confirmado. En los brotes, algunos casos sospechosos resultan ser reacciones a una vacuna reciente, y los laboratorios tienen pruebas para distinguirlos.', ['greenwood2016', 'roy2017']),
+ ],
  'cmp': [
   C('enf', 1000, 1000, 'Encefalitis si enferma', ['aep37']),
   C('enf', 3000, 3000, 'Muerte si enferma', ['aep37']),
+  C('enf', 2600, 2600, 'Muerte por caso declarado en España en 1977', ['navarro2002']),
   C('enf', 100000, 100000, 'Panencefalitis esclerosante subaguda', ['aep37']),
- ] + TV_C,
+ ] + TV_C + [
+  C('vac', 10, 100, 'Erupción, a veces de tipo sarampión (por vacunado)', ['ft_mmrvaxpro']),
+ ],
  'crit': [
+  CV('La infografía «7 evidencias sobre el sarampión que no quieren que sepas» acierta en que las muertes habían caído más de un 99 % antes de la vacuna y en que la primera vacuna se retiró en 1969 por sus reacciones. Lo demás no lo demuestra. La comprobamos punto por punto.', ['infosar'], deb=['infosarampion']),
   CV('«Desvaneciendo ilusiones» sostiene que las madres vacunadas pasan menos anticuerpos a sus bebés. Está confirmado; los estudios concluyen que hay que proteger a los bebés vacunando a tiempo.', ['desv', 'leuridan2010'], deb=['sarampion']),
   CV('«Tortugas hasta el final» acusa de manipulación al estudio danés de 2002 sobre la triple vírica y el autismo. Lo explicamos en Análisis crítico.', ['tortugas'], deb=['epidemiologia'], ing=['celulashumanas', 'gelatina']),
   CV('Un estudio de 2026 con datos de Medicaid de Florida asocia la triple vírica, sola o con la vacuna de la hepatitis B, con más diagnósticos de autismo. Sus autores lo llaman «sugerente, no definitivo»; solo hemos podido leer el resumen.', ['mitteldorf2026'], deb=['florida']),
@@ -366,8 +393,7 @@ RB.append({'id': 'sarampion', 'h': 'Sarampión',
  'cal': [
   DT('El calendario común 2026 incluye la triple vírica a los 12 meses y a los 3-4 años.', ['calendario']),
  ],
- 'pend': ['Casos de sarampión en España en 2025 y 2026: el manual no da la cifra; el Centro Nacional de Epidemiología no se ha consultado.',
-          'El manual de la AEP dice en otro párrafo que España mantiene el estatus de eliminación en 2026, lo que contradice el párrafo citado. Damos la fecha y la fuente de la pérdida del estatus.'],
+ 'pend': ['Muertes por sarampión en España en 2024 y 2025: el informe del Ministerio no las da.'],
 })
 
 RB.append({'id': 'rubeola', 'h': 'Rubeola',
